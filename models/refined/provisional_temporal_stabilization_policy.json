@@ -1,0 +1,48 @@
+{
+    "artifact_version": "2.0-provisional",
+    "source_phase": "12.9.6",
+    "selected_configuration": {
+        "configuration_id": "TS002",
+        "window_size": 3,
+        "voting_method": "uniform",
+        "confirmation_frames": 3,
+        "minimum_vote_share": 0.6,
+        "maximum_frame_gap_seconds": 1.0
+    },
+    "synthetic_candidate_accepted": true,
+    "enabled_for_experimental_testing": true,
+    "enabled_for_final_deployment": false,
+    "reset_on_pose_loss": true,
+    "reset_on_quality_rejection": true,
+    "reset_on_asana_uncertainty": true,
+    "reset_on_session_change": true,
+    "preserve_current_correctness_uncertainty": true,
+    "allow_historical_right_override": false,
+    "allow_stale_asana_prediction": false,
+    "supported_correctness_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "previous_correctness_policy_sha256": "3ce6bc45f45e3ee6e5e331a55be5dd6c89d98c7289fe1e1d6bb7dce80ad6ac14",
+    "real_webcam_sessions_replayed": 0,
+    "real_temporal_accuracy_validated": false,
+    "full_refined_pipeline_replay_completed": false,
+    "clinical_safety_validated": false,
+    "acceptance_criteria": {
+        "candidate_available": true,
+        "no_blocked_input_violations": true,
+        "no_new_right_violations": true,
+        "no_stale_asana_violations": true,
+        "false_acceptance_not_increased": true,
+        "asana_coverage_retention": true,
+        "correctness_coverage_retention": true,
+        "transition_delay_within_five_frames": true,
+        "synthetic_benefit_observed": true
+    }
+}

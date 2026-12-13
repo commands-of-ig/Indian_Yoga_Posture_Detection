@@ -1,0 +1,57 @@
+{
+    "artifact_version": "2.0-provisional",
+    "source_phase": "12.9.5",
+    "asana_candidate_id": "SC001",
+    "correctness_candidate_id": "CH001",
+    "reference_method": "nearest_step_reference",
+    "reference_asana_source": "predicted_asana",
+    "experimental_thresholds": {
+        "Anantasana": null,
+        "Ardhakati Chakrasana": null,
+        "Bhujangasana": null,
+        "Kati Chakrasana": null,
+        "Marjariasana": null,
+        "Parvatasana": null,
+        "Tadasana": 1.5,
+        "Vajrasana": null
+    },
+    "recommended_thresholds": {
+        "Anantasana": null,
+        "Ardhakati Chakrasana": null,
+        "Bhujangasana": null,
+        "Kati Chakrasana": null,
+        "Marjariasana": null,
+        "Parvatasana": null,
+        "Tadasana": null,
+        "Vajrasana": null
+    },
+    "candidate_accepted": false,
+    "acceptance_criteria": {
+        "false_acceptance_improved": false,
+        "coverage_loss_within_5_percentage_points": true,
+        "right_recall_loss_within_5_percentage_points": true,
+        "macro_f1_loss_within_2_percentage_points": true
+    },
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "missing_reference_action": "retain_baseline",
+    "geometric_disagreement_action": "Uncertain",
+    "unsupported_asana_action": "Uncertain",
+    "reference_profile_path": "models/refined/step_geometric_reference_profiles.csv",
+    "reference_profile_sha256": "16458ab9ee7d25f632e826ab286c41c4e4a33c9b12fd752c7ab2579ddc6ffe4a",
+    "frozen_decision_policy_sha256": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda",
+    "deployment_approved": false,
+    "clinical_safety_validated": false
+}

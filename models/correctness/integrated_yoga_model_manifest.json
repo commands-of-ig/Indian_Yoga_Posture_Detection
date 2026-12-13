@@ -1,0 +1,41 @@
+{
+    "manifest_version": "1.0",
+    "source_phase": "11.7",
+    "artifact_status": "preliminary_integration_candidate",
+    "created_at_utc": "2026-12-13T13:53:40.821918+00:00",
+    "asana_candidate_id": "SC001",
+    "asana_model_path": "models/asana/asana_candidate_SC001.joblib",
+    "asana_model_sha256": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+    "correctness_candidate_id": "CH001",
+    "correctness_model_path": "models/correctness/correctness_candidate_CH001.joblib",
+    "correctness_model_sha256": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+    "conditioning_mode": "pooled",
+    "raw_predictors": 250,
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "minimum_available_features": 1,
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "target_encoding": {
+        "Wrong": 0,
+        "Right": 1
+    },
+    "abstention_label": -1,
+    "maximum_threads": 2,
+    "probabilities_are_calibrated": false,
+    "clinical_safety_validated": false,
+    "final_model_frozen": false,
+    "test_records_analyzed": 0
+}

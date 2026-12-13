@@ -1,0 +1,26 @@
+{
+    "artifact_version": "2.0-provisional",
+    "source_phase": "12.9.3",
+    "configuration": {
+        "configuration_id": "QG001",
+        "minimum_available_features": 1,
+        "minimum_reliable_landmarks": 0,
+        "minimum_asana_confidence": 0.0,
+        "require_reliable_torso": false,
+        "require_upper_and_lower_body": false
+    },
+    "selection_status": "training_selected",
+    "selection_split": "train",
+    "evaluation_split": "validation",
+    "recovery_policy": "AP000",
+    "validation_constraints_satisfied": true,
+    "partial_cache_constraints_satisfied": true,
+    "recommend_further_validation": false,
+    "torso_gate_validated": false,
+    "body_coverage_gate_validated": false,
+    "normal_quality_control_validated": false,
+    "baseline_inference_parity_verified": false,
+    "deployment_approved": false,
+    "frozen_version_1_policy_modified": false,
+    "clinical_safety_validated": false
+}

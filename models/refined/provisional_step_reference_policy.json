@@ -1,0 +1,23 @@
+{
+    "artifact_version": "2.0-provisional",
+    "source_phase": "12.9.4",
+    "profile_path": "models/refined/step_geometric_reference_profiles.csv",
+    "profile_sha256": "16458ab9ee7d25f632e826ab286c41c4e4a33c9b12fd752c7ab2579ddc6ffe4a",
+    "reference_construction_split": "train",
+    "reference_correctness_label": "Right",
+    "minimum_similarity_groups_per_feature": 5,
+    "minimum_comparable_features": 10,
+    "group_balanced_statistics": true,
+    "deviation_aggregation": "median",
+    "supported_reference_types": [
+        "asana",
+        "step"
+    ],
+    "correctness_threshold_selected": false,
+    "final_pose_step_verified": false,
+    "camera_view_compatibility_validated": false,
+    "predicted_asana_reference_validated": false,
+    "reference_only_wrong_examples_validated": false,
+    "deployment_approved": false,
+    "clinical_safety_validated": false
+}

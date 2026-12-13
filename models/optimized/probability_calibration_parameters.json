@@ -1,0 +1,69 @@
+{
+    "artifact_version": "1.0",
+    "source_phase": "12.2",
+    "artifact_status": "validation_selected_calibration_candidate",
+    "asana_candidate_id": "SC001",
+    "correctness_candidate_id": "CH001",
+    "asana_model_sha256": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+    "correctness_model_sha256": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+    "asana_classes": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Sarvangasana",
+        "Tadasana",
+        "Vajrasana",
+        "Viparita Karani"
+    ],
+    "correctness_classes": [
+        "Wrong",
+        "Right"
+    ],
+    "asana": {
+        "method": "temperature_scaling",
+        "temperature": 1.107571587987478,
+        "fitting_records": 974,
+        "original_nll": 0.45011305798701123,
+        "calibrated_nll": 0.4463066324831906,
+        "optimizer_evaluations": 11,
+        "task": "asana",
+        "selected_using": "group_aware_cross_fitted_nll",
+        "calibration_folds": 3,
+        "deployment_temperature_fitted_on": "eligible_validation_records",
+        "uncalibrated_cross_fitted_nll": 0.45011305798701123,
+        "selected_cross_fitted_nll": 0.44868816711754456,
+        "selected_cross_fitted_brier": 0.20661416850154266,
+        "selected_cross_fitted_ece": 0.020430540553827203,
+        "final_calibrator_fits": 1
+    },
+    "correctness": {
+        "method": "temperature_scaling",
+        "temperature": 0.6931364637780232,
+        "fitting_records": 951,
+        "original_nll": 0.5395488430889706,
+        "calibrated_nll": 0.5284356545924618,
+        "optimizer_evaluations": 14,
+        "task": "supervised_correctness",
+        "selected_using": "group_aware_cross_fitted_nll",
+        "calibration_folds": 3,
+        "deployment_temperature_fitted_on": "eligible_validation_records",
+        "uncalibrated_cross_fitted_nll": 0.5395488430889706,
+        "selected_cross_fitted_nll": 0.5291071098549215,
+        "selected_cross_fitted_brier": 0.3563491469688012,
+        "selected_cross_fitted_ece": 0.014963745150852062,
+        "final_calibrator_fits": 1
+    },
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "calibration_cross_fitted": true,
+    "threshold_selection_uses_cross_fitted_scores": true,
+    "final_calibrator_fits": 2,
+    "final_models_frozen": false,
+    "clinical_safety_validated": false,
+    "test_records_analyzed": 0
+}

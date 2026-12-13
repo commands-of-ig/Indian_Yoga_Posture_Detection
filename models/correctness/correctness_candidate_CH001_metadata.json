@@ -1,0 +1,106 @@
+{
+    "phase": "11.7",
+    "model_information": {
+        "asana_model": {
+            "experiment_id": "SC001",
+            "family": "HGB",
+            "pipeline_id": "P02",
+            "raw_predictors": 250,
+            "transformed_predictors": 125,
+            "class_names": [
+                "Anantasana",
+                "Ardhakati Chakrasana",
+                "Bhujangasana",
+                "Kati Chakrasana",
+                "Marjariasana",
+                "Parvatasana",
+                "Sarvangasana",
+                "Tadasana",
+                "Vajrasana",
+                "Viparita Karani"
+            ],
+            "minimum_available_features": 1,
+            "artifact_version": "1.0"
+        },
+        "correctness_model": {
+            "experiment_id": "CH001",
+            "classifier_family": "HGB",
+            "pipeline_id": "P02",
+            "conditioning_mode": "pooled",
+            "raw_predictors": 250,
+            "transformed_predictors": 125,
+            "class_names": [
+                "Wrong",
+                "Right"
+            ],
+            "supported_asanas": [
+                "Anantasana",
+                "Ardhakati Chakrasana",
+                "Bhujangasana",
+                "Kati Chakrasana",
+                "Marjariasana",
+                "Parvatasana",
+                "Tadasana",
+                "Vajrasana"
+            ],
+            "reference_only_asanas": [
+                "Sarvangasana",
+                "Viparita Karani"
+            ],
+            "minimum_available_features": 1,
+            "artifact_version": "1.0",
+            "artifact_status": "validation_selected_candidate",
+            "final_model_frozen": false
+        },
+        "raw_predictors": 250,
+        "geometric_features": 125,
+        "availability_masks": 125,
+        "probabilities_are_calibrated": false,
+        "clinical_safety_validated": false
+    },
+    "model_path": "models/correctness/correctness_candidate_CH001.joblib",
+    "model_sha256": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+    "model_size_bytes": 145237,
+    "model_size_kib": 141.8330078125,
+    "serialization_seconds": 0.03235960000893101,
+    "reload_seconds": 0.019352000002982095,
+    "source_checkpoint_path": "results/checkpoints/correctness/validation/CH001_validation_candidate.joblib",
+    "source_checkpoint_sha256": "88d91311d1cd4a7dabf75afce4ed3f837ba3a1167862ff4f9b553e85e9cec6e3",
+    "validation_metrics": {
+        "validation_accuracy": 0.7214659685863875,
+        "validation_macro_f1": 0.7213304074123332,
+        "validation_balanced_accuracy": 0.7197448594356354,
+        "validation_wrong_recall": 0.6630669546436285,
+        "validation_right_recall": 0.7764227642276422,
+        "validation_false_acceptance_rate": 0.3369330453563715,
+        "validation_prediction_coverage": 0.9958115183246073,
+        "joint_asana_correctness_accuracy": 0.6450261780104712
+    },
+    "latency_metrics": {
+        "single_record_benchmark_records": 30,
+        "single_record_mean_ms": 17.624033330745686,
+        "single_record_median_ms": 17.07529998384416,
+        "single_record_p95_ms": 21.8044400011422,
+        "single_record_max_ms": 24.731399986194447,
+        "validation_batch_records": 955,
+        "validation_batch_total_ms": 112.55409999284893,
+        "validation_batch_ms_per_record": 0.11785769632759051,
+        "estimated_model_only_predictions_per_second": 56.74070068032998,
+        "maximum_threads": 2,
+        "includes_mediapipe": false,
+        "includes_webcam_capture": false
+    },
+    "software_environment": {
+        "python": "3.11.9",
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.9.1",
+        "joblib": "1.6.0"
+    },
+    "additional_classifier_fits": 0,
+    "additional_preprocessing_fits": 0,
+    "probabilities_are_calibrated": false,
+    "clinical_safety_validated": false,
+    "final_model_frozen": false,
+    "test_records_analyzed": 0
+}
