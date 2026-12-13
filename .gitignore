@@ -1,0 +1,68 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+dataset/raw/
+dataset/processed/
+dataset/custom/
+
+data/landmarks/
+data/features/
+
+models/pretrained/
+models/trained/
+
+database/*.db
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Python and Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Backup files
+*.bak
+*.backup
+*.original.bak
+*_backup
+*.tmp
+*.log
+
+# Raw dataset
+dataset/raw/
+*.zip
+*.7z
+*.rar
+
+# Large generated datasets
+data/landmarks/
+data/features/
+data/model_preparation/separated/
+
+# Downloaded MediaPipe model
+models/mediapipe/*.task
+
+# Local testing images and videos
+data/webcam_testing/images/
+data/webcam_testing/videos/
+data/model_refinement/final_testing/images/
+data/model_refinement/final_testing/videos/
+
+# Checkpoints
+**/checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
