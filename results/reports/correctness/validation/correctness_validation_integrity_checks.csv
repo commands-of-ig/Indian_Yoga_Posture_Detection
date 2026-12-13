@@ -1,0 +1,95 @@
+check_name,status
+Correct previous phase,PASS
+Conditioning comparison completed,PASS
+Ready for Phase 11.6,PASS
+Correct handover destination,PASS
+Optimized roadmap preserved,PASS
+Correct training records,PASS
+Correct training groups,PASS
+Thirty-three historical classifier fits,PASS
+Nine eligible CV candidates,PASS
+Previous integrity checks passed,PASS
+Previous protected artifacts unchanged,PASS
+Frozen CV assignments preserved,PASS
+No previous validation analysis,PASS
+No previous test analysis,PASS
+Correct target encoding,PASS
+Supported asanas preserved,PASS
+Reference-only asanas preserved,PASS
+Predicted-asana validation required,PASS
+Historical artifact hashes verified,PASS
+Two shortlisted candidates,PASS
+Both architectures represented,PASS
+Training dimensions verified,PASS
+Validation dimensions verified,PASS
+Training target distribution verified,PASS
+Both validation target classes present,PASS
+Training groups verified,PASS
+No train-validation group overlap,PASS
+No train-validation image overlap,PASS
+Training split identity preserved,PASS
+Validation split identity preserved,PASS
+Unique training image identifiers,PASS
+Unique validation image identifiers,PASS
+Identical predictor schemas,PASS
+Supported training asanas,PASS
+Supported validation asanas,PASS
+Training availability masks verified,PASS
+Validation availability masks verified,PASS
+Existing asana model available,PASS
+Existing asana model hash verified,PASS
+SC001 asana candidate loaded,PASS
+Ten asana recognition classes,PASS
+Complete asana validation predictions,PASS
+Asana zero-feature abstention preserved,PASS
+Two fitted candidate artifacts,PASS
+Two completed or resumed classifier fits,PASS
+Preprocessing fit budget respected,PASS
+Four evaluation scenarios,PASS
+Two eligible deployment scenarios,PASS
+Complete validation prediction records,PASS
+Unique scenario-image predictions,PASS
+Thirty-two per-asana metric rows,PASS
+Twenty-four confusion matrix cells,PASS
+Only valid prediction labels,PASS
+No oracle model selected,PASS
+Deployment model checkpoint available,PASS
+Identical deployment eligibility gates,PASS
+CONDITIONED_DEPLOYMENT: complete cohort,PASS
+CONDITIONED_DEPLOYMENT: zero-feature abstention,PASS
+CONDITIONED_DEPLOYMENT: confusion matrix accounting,PASS
+CONDITIONED_DEPLOYMENT: verified accuracy,PASS
+CONDITIONED_DEPLOYMENT: verified macro_f1,PASS
+CONDITIONED_DEPLOYMENT: verified balanced_accuracy,PASS
+CONDITIONED_DEPLOYMENT: verified wrong_recall,PASS
+CONDITIONED_DEPLOYMENT: verified false_acceptance_rate,PASS
+CONDITIONED_DEPLOYMENT: verified prediction_coverage,PASS
+CONDITIONED_ORACLE: complete cohort,PASS
+CONDITIONED_ORACLE: zero-feature abstention,PASS
+CONDITIONED_ORACLE: confusion matrix accounting,PASS
+CONDITIONED_ORACLE: verified accuracy,PASS
+CONDITIONED_ORACLE: verified macro_f1,PASS
+CONDITIONED_ORACLE: verified balanced_accuracy,PASS
+CONDITIONED_ORACLE: verified wrong_recall,PASS
+CONDITIONED_ORACLE: verified false_acceptance_rate,PASS
+CONDITIONED_ORACLE: verified prediction_coverage,PASS
+GLOBAL_DEPLOYMENT: complete cohort,PASS
+GLOBAL_DEPLOYMENT: zero-feature abstention,PASS
+GLOBAL_DEPLOYMENT: confusion matrix accounting,PASS
+GLOBAL_DEPLOYMENT: verified accuracy,PASS
+GLOBAL_DEPLOYMENT: verified macro_f1,PASS
+GLOBAL_DEPLOYMENT: verified balanced_accuracy,PASS
+GLOBAL_DEPLOYMENT: verified wrong_recall,PASS
+GLOBAL_DEPLOYMENT: verified false_acceptance_rate,PASS
+GLOBAL_DEPLOYMENT: verified prediction_coverage,PASS
+GLOBAL_STANDALONE: complete cohort,PASS
+GLOBAL_STANDALONE: zero-feature abstention,PASS
+GLOBAL_STANDALONE: confusion matrix accounting,PASS
+GLOBAL_STANDALONE: verified accuracy,PASS
+GLOBAL_STANDALONE: verified macro_f1,PASS
+GLOBAL_STANDALONE: verified balanced_accuracy,PASS
+GLOBAL_STANDALONE: verified wrong_recall,PASS
+GLOBAL_STANDALONE: verified false_acceptance_rate,PASS
+GLOBAL_STANDALONE: verified prediction_coverage,PASS
+Protected artifacts remain unchanged,PASS
+Fitted candidate checkpoints verified,PASS

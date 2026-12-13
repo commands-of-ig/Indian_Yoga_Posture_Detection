@@ -1,0 +1,36 @@
+reference_id,asana,step,reference_type,training_records,training_groups,supported_features,usable_reference
+Anantasana|asana|ALL,Anantasana,ALL,asana,167,152,125,True
+Ardhakati Chakrasana|asana|ALL,Ardhakati Chakrasana,ALL,asana,282,124,125,True
+Bhujangasana|asana|ALL,Bhujangasana,ALL,asana,228,198,125,True
+Kati Chakrasana|asana|ALL,Kati Chakrasana,ALL,asana,156,116,125,True
+Marjariasana|asana|ALL,Marjariasana,ALL,asana,410,373,125,True
+Parvatasana|asana|ALL,Parvatasana,ALL,asana,693,519,125,True
+Sarvangasana|asana|ALL,Sarvangasana,ALL,asana,42,40,113,True
+Tadasana|asana|ALL,Tadasana,ALL,asana,269,256,125,True
+Vajrasana|asana|ALL,Vajrasana,ALL,asana,33,33,125,True
+Viparita Karani|asana|ALL,Viparita Karani,ALL,asana,57,55,101,True
+Anantasana|step|2,Anantasana,2,step,85,75,125,True
+Anantasana|step|3,Anantasana,3,step,82,77,125,True
+Ardhakati Chakrasana|step|1,Ardhakati Chakrasana,1,step,101,93,125,True
+Ardhakati Chakrasana|step|2,Ardhakati Chakrasana,2,step,56,2,0,False
+Ardhakati Chakrasana|step|3,Ardhakati Chakrasana,3,step,47,28,123,True
+Ardhakati Chakrasana|step|4,Ardhakati Chakrasana,4,step,28,5,23,True
+Ardhakati Chakrasana|step|5,Ardhakati Chakrasana,5,step,50,5,41,True
+Bhujangasana|step|2,Bhujangasana,2,step,120,115,125,True
+Kati Chakrasana|step|1,Kati Chakrasana,1,step,30,14,113,True
+Kati Chakrasana|step|2,Kati Chakrasana,2,step,39,18,125,True
+Kati Chakrasana|step|3,Kati Chakrasana,3,step,49,48,125,True
+Kati Chakrasana|step|4,Kati Chakrasana,4,step,38,37,125,True
+Marjariasana|step|1,Marjariasana,1,step,84,79,107,True
+Marjariasana|step|2,Marjariasana,2,step,171,147,125,True
+Marjariasana|step|3,Marjariasana,3,step,73,72,125,True
+Marjariasana|step|4,Marjariasana,4,step,82,78,125,True
+Parvatasana|step|1,Parvatasana,1,step,112,99,125,True
+Parvatasana|step|2,Parvatasana,2,step,229,160,125,True
+Parvatasana|step|3,Parvatasana,3,step,219,153,125,True
+Parvatasana|step|4,Parvatasana,4,step,133,107,125,True
+Sarvangasana|step|2,Sarvangasana,2,step,42,40,113,True
+Tadasana|step|3,Tadasana,3,step,95,88,125,True
+Vajrasana|step|1,Vajrasana,1,step,15,15,125,True
+Vajrasana|step|2,Vajrasana,2,step,18,18,77,True
+Viparita Karani|step|2,Viparita Karani,2,step,57,55,101,True

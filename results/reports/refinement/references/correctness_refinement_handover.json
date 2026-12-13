@@ -1,0 +1,41 @@
+{
+    "source_phase": "12.9.4",
+    "destination_phase": "12.9.5",
+    "destination_task": "asana_conditioned_correctness_refinement",
+    "reference_policy_path": "models/refined/provisional_step_reference_policy.json",
+    "reference_profile_path": "models/refined/step_geometric_reference_profiles.csv",
+    "validation_reference_score_path": "data/model_refinement/references/validation_geometric_reference_scores.csv",
+    "minimum_comparable_features": 10,
+    "require_predicted_asana_evaluation": true,
+    "require_group_aware_threshold_selection": true,
+    "require_reference_score_coverage": true,
+    "require_false_acceptance_analysis": true,
+    "require_reference_only_asana_abstention": true,
+    "allow_test_records": false,
+    "allow_frozen_model_modification": false,
+    "reference_policy_deployed": false,
+    "maximum_threads": 2,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "reference_artifact_sha256": {
+        "results/reports/refinement/references/geometric_reference_support.csv": "b4c2e541262f1a04c7e761323d297a77857af27c7d867d27830dafe67fa96924",
+        "results/reports/refinement/references/geometric_score_coverage.csv": "9a276ac8fe42f176770a9f13d73534b4afc965292e6ecf42ad056ba4d2a0b136",
+        "results/reports/refinement/references/nearest_step_agreement.csv": "477c0fa62f560ca17762321edc470490de2a0479bcc81164c2098a8f5030c2dd",
+        "results/reports/refinement/references/paired_reference_discrimination.csv": "623fe08f810deabb10847290bcaff62ced1287b7ed4ae9de6e9920740bc360b6",
+        "results/reports/refinement/references/reference_dataset_coverage.csv": "4be4939601db67babd2fa7ce168fd5922c8890c0aed46c1a7a9a7c2b9af319ed",
+        "results/reports/refinement/references/reference_discrimination_by_asana.csv": "b700abfb00abbf1142a84f02e9b64d8993bdc209a00c5a04ca49f355692a4e77",
+        "results/reports/refinement/references/reference_method_comparison.csv": "c226520200f09de19ab4ab4bda95378a5d4ee08a717e4dc01389bc7e2db1b76d",
+        "results/reports/refinement/references/reference_only_asana_coverage.csv": "bda7d36d0d473b6b0b35d7e1e0604e936cd0692caa2b22b1f4013befa4a8c53f",
+        "results/reports/refinement/references/reference_verification_integrity.csv": "37b7ce076b3eea5288809661f106d551a2b8acd132e4e26eace5a7ed0ab34403",
+        "results/reports/refinement/references/right_wrong_deviation_distribution.csv": "73b8f32e2e7a24a9d92ac45ca31b0e11fa51e5ac1a6e4d27f1474a9248a08b5f",
+        "models/refined/step_geometric_reference_profiles.csv": "16458ab9ee7d25f632e826ab286c41c4e4a33c9b12fd752c7ab2579ddc6ffe4a",
+        "data/model_refinement/references/validation_geometric_reference_scores.csv": "cf6485dac57c248a6abbaccc97b05c19cd2b42a7315339d3438343555c42f3d1",
+        "models/refined/provisional_step_reference_policy.json": "000c5a84d116fa7d38692f8f1ef2d507828d21ef95bc044e21b6fa044343f258"
+    },
+    "clinical_safety_validated": false,
+    "ready_for_phase_12_9_5": true
+}

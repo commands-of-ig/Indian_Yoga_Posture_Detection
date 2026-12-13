@@ -1,0 +1,66 @@
+check_name,status
+Phase 12.4 completion summary exists,PASS
+Phase 12.4 handover exists,PASS
+Frozen manifest exists,PASS
+Correct previous phase,PASS
+Final model freezing completed,PASS
+Ready for Phase 12.5,PASS
+Correct handover destination,PASS
+Previous integrity checks passed,PASS
+Final models frozen,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+Test records untouched before freezing,PASS
+No test-based model selection,PASS
+No previous final test evaluation,PASS
+Provisional policy acknowledged if necessary,PASS
+Frozen manifest hash verified,PASS
+Historical and frozen artifacts verified,PASS
+Master image identities unique,PASS
+Master split identities complete,PASS
+Master split labels valid,PASS
+No similarity group crosses dataset splits,PASS
+Test and development groups disjoint,PASS
+Frozen engine loaded successfully,PASS
+Ten asana classes available,PASS
+Eight supervised correctness asanas,PASS
+Two reference-only asanas,PASS
+939 asana test records,PASS
+915 correctness test records,PASS
+asana: 250 raw predictors,PASS
+asana: unique test identities,PASS
+asana: every record assigned to test,PASS
+asana: similarity groups aligned,PASS
+correctness: 250 raw predictors,PASS
+correctness: unique test identities,PASS
+correctness: every record assigned to test,PASS
+correctness: similarity groups aligned,PASS
+Asana target encoding valid,PASS
+Correctness target encoding valid,PASS
+Correctness images have asana targets,PASS
+Correctness cohort contains supported asanas,PASS
+asana: prediction IDs valid,PASS
+asana: accepted classes unchanged,PASS
+asana: original abstentions preserved,PASS
+integrated asana: prediction IDs valid,PASS
+integrated asana: accepted classes unchanged,PASS
+integrated asana: original abstentions preserved,PASS
+correctness: prediction IDs valid,PASS
+correctness: accepted classes unchanged,PASS
+correctness: original abstentions preserved,PASS
+Accepted correctness requires accepted asana,PASS
+Accepted correctness only for supported asanas,PASS
+Frozen feature threshold enforced,PASS
+Probability rows normalized,PASS
+Probability rows normalized,PASS
+Probability rows normalized,PASS
+Final asana: confusion matrix accounting,PASS
+Final correctness: confusion matrix accounting,PASS
+Raw asana: confusion matrix accounting,PASS
+Raw correctness: confusion matrix accounting,PASS
+Asana outcome accounting correct,PASS
+Correctness outcome accounting correct,PASS
+Asana class records accounted for,PASS
+Correctness per-asana records accounted for,PASS
+Joint successes do not exceed correctness successes,PASS
+Frozen artifacts unchanged after test evaluation,PASS

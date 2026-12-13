@@ -1,0 +1,8 @@
+family,name,native_nan_support,diagnostic_only
+DUMMY,Dummy Classifier,False,True
+LR,Logistic Regression,False,False
+RF,Random Forest,False,False
+ET,Extra Trees,False,False
+SVM,Support Vector Machine,False,False
+HGB,Histogram Gradient Boosting,True,False
+XGB,XGBoost,True,False

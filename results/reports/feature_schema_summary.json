@@ -1,0 +1,89 @@
+{
+    "phase": "8.1",
+    "phase_name": "Feature Engineering Schema and Requirements",
+    "schema_version": "1.0",
+    "primary_dataset_images": 6920,
+    "primary_split_distribution": {
+        "train": 4846,
+        "validation": 1058,
+        "test": 1016
+    },
+    "protected_input_files_verified": 6,
+    "input_csv_datasets_inspected": 5,
+    "input_column_counts": {
+        "baseline_image_landmarks": 176,
+        "baseline_world_landmarks": 169,
+        "normalized_image_landmarks": 237,
+        "normalized_world_landmarks": 237,
+        "normalization_metadata": 19
+    },
+    "landmarks_per_representation": 33,
+    "attributes_per_landmark": 5,
+    "baseline_attributes_per_representation": 165,
+    "training_images_analyzed": 4846,
+    "training_attribute_summary": {
+        "image": {
+            "training_images": 4846,
+            "array_shape": [
+                4846,
+                33,
+                5
+            ],
+            "coordinate_attributes_per_image": 99,
+            "confidence_attributes_per_image": 66,
+            "total_landmark_instances": 159918,
+            "reliable_landmark_instances": 121246,
+            "unreliable_landmark_instances": 38672,
+            "reliable_landmark_percentage": 75.81760652334322,
+            "mean_reliable_landmarks": 25.01981015270326,
+            "minimum_coordinate_value": -2.1650733947753906,
+            "maximum_coordinate_value": 2.8367059230804443,
+            "all_attributes_finite": true,
+            "confidence_values_valid": true
+        },
+        "world": {
+            "training_images": 4846,
+            "array_shape": [
+                4846,
+                33,
+                5
+            ],
+            "coordinate_attributes_per_image": 99,
+            "confidence_attributes_per_image": 66,
+            "total_landmark_instances": 159918,
+            "reliable_landmark_instances": 121246,
+            "unreliable_landmark_instances": 38672,
+            "reliable_landmark_percentage": 75.81760652334322,
+            "mean_reliable_landmarks": 25.01981015270326,
+            "minimum_coordinate_value": -1.1512371301651,
+            "maximum_coordinate_value": 1.131838083267212,
+            "all_attributes_finite": true,
+            "confidence_values_valid": true
+        }
+    },
+    "image_world_confidence_match": true,
+    "proposed_feature_families": 7,
+    "proposed_2d_angle_features": 10,
+    "proposed_3d_angle_features": 10,
+    "total_proposed_angle_features": 20,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "proposed_vector_epsilon": 1e-08,
+    "angle_unit": "degrees",
+    "primary_dataset_alignment_verified": true,
+    "original_split_assignments_preserved": true,
+    "similarity_group_leakage": 0,
+    "validation_feature_values_analyzed": 0,
+    "test_feature_values_analyzed": 0,
+    "feature_values_generated": 0,
+    "preprocessing_parameters_fitted": false,
+    "imputation_applied": false,
+    "models_trained": 0,
+    "recovered_landmarks_merged": false,
+    "primary_records_removed": 0,
+    "feature_definitions_frozen": false,
+    "anatomical_accuracy_established": false,
+    "feature_schema_validation_passed": true,
+    "ready_for_joint_angle_definitions": true,
+    "protected_input_files_unchanged": true
+}

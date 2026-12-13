@@ -1,0 +1,16 @@
+{
+    "master_images": 9088,
+    "baseline_successful_detections": 6920,
+    "baseline_failed_detections": 2168,
+    "baseline_detection_rate": 76.144,
+    "training_failures": 1516,
+    "validation_failures": 305,
+    "test_failures": 347,
+    "labeled_training_failures": 1419,
+    "ambiguous_training_failures": 97,
+    "training_failure_asana_classes": 10,
+    "baseline_landmarks_modified": 0,
+    "raw_images_modified": 0,
+    "raw_images_deleted": 0,
+    "failure_analysis_complete": true
+}

@@ -1,0 +1,37 @@
+check,passed
+Previous audit completed,True
+Recovery handover available,True
+Previous audit excluded test refinement,True
+Previous audit performed no classifier fits,True
+Protected artifact registry available,True
+Frozen artifact verified: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact verified: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact verified: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact verified: models/optimized/optimized_decision_policy.json,True
+Recovery candidate manifest registered,True
+Recovery candidate manifest unchanged,True
+Required candidate columns available,True
+Only development splits available,True
+Candidate SHA256 identifiers unique,True
+Candidate group identifiers available,True
+Master split identifiers unique,True
+Master similarity groups isolated,True
+All candidates match development assignment,True
+Supervised correctness labels unique,True
+Training sample available,True
+Validation sample available,True
+Sample size within computational budget,True
+One image per similarity group,True
+Calibration temperatures positive,True
+All evaluated images have three methods,True
+Experiment contains no test records,True
+Experiment contains no duplicate method records,True
+All policies evaluated on training sample,True
+Validation policy results available,True
+Frozen artifact unchanged: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact unchanged: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact unchanged: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact unchanged: models/optimized/optimized_decision_policy.json,True
+Pose model unchanged,True
+Experimental image limit respected,True
+MediaPipe inference budget respected,True

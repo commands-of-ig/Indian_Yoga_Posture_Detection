@@ -1,0 +1,93 @@
+{
+    "phase": "11.5",
+    "experiments": [
+        {
+            "experiment_id": "CC001",
+            "classifier_family": "HGB",
+            "classifier_name": "Histogram Gradient Boosting",
+            "pipeline_id": "P02",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Geometry-only HGB with native missing values",
+            "parameters": {
+                "loss": "log_loss",
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "max_depth": null,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false,
+                "random_state": 42
+            },
+            "parent_experiment_id": "CH001",
+            "conditioning_mode": "one_hot_asana",
+            "conditioning_source": "ground_truth",
+            "conditioning_features": 8
+        },
+        {
+            "experiment_id": "CC002",
+            "classifier_family": "XGB",
+            "classifier_name": "XGBoost",
+            "pipeline_id": "P01",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Lightweight binary XGBoost classifier",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 4,
+                "learning_rate": 0.1,
+                "subsample": 0.9,
+                "colsample_bytree": 0.9,
+                "min_child_weight": 1,
+                "gamma": 0.0,
+                "reg_alpha": 0.0,
+                "reg_lambda": 1.0,
+                "max_bin": 64,
+                "tree_method": "hist",
+                "device": "cpu",
+                "objective": "binary:logistic",
+                "eval_metric": "logloss",
+                "random_state": 42,
+                "n_jobs": 2,
+                "verbosity": 0
+            },
+            "parent_experiment_id": "CX001",
+            "conditioning_mode": "one_hot_asana",
+            "conditioning_source": "ground_truth",
+            "conditioning_features": 8
+        }
+    ],
+    "conditioning_feature_names": [
+        "condition_asana_Anantasana",
+        "condition_asana_Ardhakati_Chakrasana",
+        "condition_asana_Bhujangasana",
+        "condition_asana_Kati_Chakrasana",
+        "condition_asana_Marjariasana",
+        "condition_asana_Parvatasana",
+        "condition_asana_Tadasana",
+        "condition_asana_Vajrasana"
+    ],
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "conditioning_source": "ground_truth",
+    "global_models_retrained": 0,
+    "classifier_fits": 6,
+    "checkpoint_sha256": {
+        "results/checkpoints/correctness/conditioning/CC001_fold_1.npz": "7fbbfae43d41248d91e29bc03cda5271fc1bbc4c8fce0387db30a87cecea8876",
+        "results/checkpoints/correctness/conditioning/CC001_fold_2.npz": "76b7c1c7a05f5f1a68daa8f5c128689bd7537b108a6a18e43a6108893fb23e02",
+        "results/checkpoints/correctness/conditioning/CC001_fold_3.npz": "e049870809d1b491f81d6d6648e2e304e35387f3210220866d96171e1e08d9f8",
+        "results/checkpoints/correctness/conditioning/CC002_fold_1.npz": "5005391120a00011e30d1431cfaf9b2d353ff69e9f7a1e6eb46ff1aec35842fc",
+        "results/checkpoints/correctness/conditioning/CC002_fold_2.npz": "e9ba06d4ec8e38614fa8d3016a493f2e8ebe2c0e8d4b70b199bd944c40937184",
+        "results/checkpoints/correctness/conditioning/CC002_fold_3.npz": "f7a74d9435c4995fd48944f94df782701a0372aa93a81ac74bc0ae7a24a5836c"
+    }
+}

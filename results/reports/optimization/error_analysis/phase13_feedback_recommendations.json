@@ -1,0 +1,47 @@
+{
+    "source_phase": "12.6",
+    "intended_phase": "13",
+    "policy_status": "development_recommendations_only",
+    "frozen_thresholds_modified": false,
+    "test_used_for_model_selection": false,
+    "rules": [
+        {
+            "condition": "asana_abstained",
+            "feedback": "Posture not recognized confidently. Reposition yourself.",
+            "allow_joint_correction": false
+        },
+        {
+            "condition": "insufficient_features",
+            "feedback": "Ensure your full body is visible to the camera.",
+            "allow_joint_correction": false
+        },
+        {
+            "condition": "reference_only_asana",
+            "feedback": "Asana recognized. Correctness assessment unavailable.",
+            "allow_joint_correction": false
+        },
+        {
+            "condition": "correctness_abstained",
+            "feedback": "Unable to assess posture reliably.",
+            "allow_joint_correction": false
+        },
+        {
+            "condition": "predicted_wrong",
+            "feedback": "Your posture may differ from the reference posture.",
+            "allow_joint_correction": "only_after_reference_validation"
+        },
+        {
+            "condition": "predicted_right",
+            "feedback": "Your posture appears consistent with the learned pattern.",
+            "allow_joint_correction": false
+        }
+    ],
+    "required_future_validation": [
+        "Independent participant evaluation",
+        "Reference joint-angle validation",
+        "Camera viewpoint compatibility",
+        "Landmark reliability checks",
+        "Feedback usability testing"
+    ],
+    "clinical_safety_validated": false
+}

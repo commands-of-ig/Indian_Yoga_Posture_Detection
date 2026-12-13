@@ -1,0 +1,266 @@
+{
+    "phase": "8.7",
+    "phase_name": "Bilateral Symmetry Features",
+    "engine_version": "1.0",
+    "extraction_partition": "train",
+    "synthetic_tests_total": 39,
+    "synthetic_tests_passed": 39,
+    "synthetic_tests_failed": 0,
+    "synthetic_test_results": [
+        {
+            "test": "angle_difference_0",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_1",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_2",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_3",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_4",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_5",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_6",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_7",
+            "passed": true
+        },
+        {
+            "test": "angle_difference_8",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_0",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_1",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_2",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_3",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_4",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_5",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_6",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_7",
+            "passed": true
+        },
+        {
+            "test": "length_asymmetry_8",
+            "passed": true
+        },
+        {
+            "test": "image_feature_count",
+            "passed": true
+        },
+        {
+            "test": "image_all_available",
+            "passed": true
+        },
+        {
+            "test": "image_perfect_symmetry",
+            "passed": true
+        },
+        {
+            "test": "image_signed_elbow_difference",
+            "passed": true
+        },
+        {
+            "test": "image_missing_angle_propagation",
+            "passed": true
+        },
+        {
+            "test": "image_unreliable_limb",
+            "passed": true
+        },
+        {
+            "test": "image_independent_limb",
+            "passed": true
+        },
+        {
+            "test": "image_degenerate_limb",
+            "passed": true
+        },
+        {
+            "test": "image_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_feature_count",
+            "passed": true
+        },
+        {
+            "test": "world_all_available",
+            "passed": true
+        },
+        {
+            "test": "world_perfect_symmetry",
+            "passed": true
+        },
+        {
+            "test": "world_signed_elbow_difference",
+            "passed": true
+        },
+        {
+            "test": "world_missing_angle_propagation",
+            "passed": true
+        },
+        {
+            "test": "world_unreliable_limb",
+            "passed": true
+        },
+        {
+            "test": "world_independent_limb",
+            "passed": true
+        },
+        {
+            "test": "world_degenerate_limb",
+            "passed": true
+        },
+        {
+            "test": "world_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_aspect_ratio_correction",
+            "passed": true
+        }
+    ],
+    "training_images_processed": 4846,
+    "training_images_retained": 4846,
+    "asana_labeled_training_images": 4515,
+    "training_images_without_asana_label": 331,
+    "asana_classes_retained": 10,
+    "symmetry_2d_features": 20,
+    "symmetry_3d_features": 20,
+    "joint_angle_symmetry_features": 20,
+    "limb_length_symmetry_features": 20,
+    "total_symmetry_features": 40,
+    "availability_masks": 40,
+    "total_candidate_measurements": 193840,
+    "available_measurements": 75052,
+    "unavailable_measurements": 118788,
+    "availability_percentage": 38.71853074700784,
+    "mean_available_features_per_image": 15.487412298803136,
+    "images_with_all_symmetry_features": 454,
+    "images_without_symmetry_features": 1200,
+    "feature_family_summary": {
+        "image_angle": {
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 18350,
+            "availability_percentage": 37.86628146925299
+        },
+        "image_limb": {
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 19176,
+            "availability_percentage": 39.57078002476269
+        },
+        "world_angle": {
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 18350,
+            "availability_percentage": 37.86628146925299
+        },
+        "world_limb": {
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 19176,
+            "availability_percentage": 39.57078002476269
+        }
+    },
+    "failure_reason_distribution": {
+        "unavailable_bilateral_angles": 60220,
+        "unreliable_required_landmarks": 58568
+    },
+    "feature_dataset_shape": [
+        4846,
+        86
+    ],
+    "availability_report_records": 40,
+    "statistics_report_records": 40,
+    "class_analysis_records": 400,
+    "absolute_signed_consistency_verified": true,
+    "absolute_signed_features_are_redundant": true,
+    "asymmetry_implies_incorrect_posture": false,
+    "torso_normalization_required": false,
+    "aspect_ratio_correction_applied_to_image": true,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "proposed_vector_epsilon": 1e-08,
+    "protected_files_verified": 10,
+    "protected_files_unchanged": true,
+    "protected_file_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalized_image_landmarks": "eeb7cbaf806e921b033f9be04804b340f4c2f3af5c6ed644e2c142e684127555",
+        "normalized_world_landmarks": "d0f5172df47224b73d1766f045156efdeda0732bf4e99687c70f0384db103053",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "final_normalization_policy": "0e35d9c4185f15e19835666852b6a0783f5d1cbdd24da18bef4d365d11e7b25b",
+        "joint_angle_definitions": "054e095bbbe0f254439a29326e40b7f4ca208b7af8c3e74cf1ddf49c2f356179",
+        "2d_angle_dataset": "70b52a90394e10d851d6b3887e8202dcd8261c9af4532c01b62a4af48c7edab3",
+        "3d_angle_dataset": "caba0af6fafac52cf994ae877b71e3e12e3fcf8cae7ed946531bdf47af23dc69",
+        "orientation_dataset": "51f46884b8faa3235240a36c4f57fbf74222f5853b659be4e0cc015d1113f00b"
+    },
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "serialized_dataset_verified": true,
+    "visualization_figures_generated": 7,
+    "validation_images_processed": 0,
+    "test_images_processed": 0,
+    "preprocessing_parameters_fitted": false,
+    "imputation_applied": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "recovered_landmarks_merged": false,
+    "feature_definitions_frozen": false,
+    "anatomical_accuracy_established": false,
+    "output_dataset_sha256": "13388be3d1a31a8fb0476bd44ac84f858fd3670e73d173fb4dc14ca64cf63dae",
+    "independently_verified_features": 75052,
+    "independent_mask_mismatches": 0,
+    "maximum_independent_numerical_error": 0.0,
+    "independent_numerical_validation_passed": true,
+    "symmetry_feature_extraction_completed": true,
+    "ready_for_skeletal_distance_features": true
+}

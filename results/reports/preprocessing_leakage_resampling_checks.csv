@@ -1,0 +1,97 @@
+task,analysis_scope,fold,imbalance_strategy,original_fitting_records,prepared_fitting_records,heldout_records,unique_fitting_sources,duplicate_fitting_sources,sample_weights_used,group_leakage,checks_passed,verification_passed
+asana,overall,1,none,3527,3527,988,3527,0,False,0,8,True
+asana,overall,1,balanced_weights,3527,3527,988,3527,0,True,0,11,True
+asana,overall,1,random_oversampling,3527,11760,988,3527,8233,False,0,8,True
+asana,overall,2,none,3633,3633,882,3633,0,False,0,8,True
+asana,overall,2,balanced_weights,3633,3633,882,3633,0,True,0,11,True
+asana,overall,2,random_oversampling,3633,11760,882,3633,8127,False,0,8,True
+asana,overall,3,none,3633,3633,882,3633,0,False,0,8,True
+asana,overall,3,balanced_weights,3633,3633,882,3633,0,True,0,11,True
+asana,overall,3,random_oversampling,3633,11760,882,3633,8127,False,0,8,True
+asana,overall,4,none,3634,3634,881,3634,0,False,0,8,True
+asana,overall,4,balanced_weights,3634,3634,881,3634,0,True,0,11,True
+asana,overall,4,random_oversampling,3634,11760,881,3634,8126,False,0,8,True
+asana,overall,5,none,3633,3633,882,3633,0,False,0,8,True
+asana,overall,5,balanced_weights,3633,3633,882,3633,0,True,0,11,True
+asana,overall,5,random_oversampling,3633,11760,882,3633,8127,False,0,8,True
+supervised_correctness,overall,1,none,2950,2950,1466,2950,0,False,0,8,True
+supervised_correctness,overall,1,balanced_weights,2950,2950,1466,2950,0,True,0,11,True
+supervised_correctness,overall,1,random_oversampling,2950,2992,1466,2950,42,False,0,8,True
+supervised_correctness,overall,2,none,2951,2951,1465,2951,0,False,0,8,True
+supervised_correctness,overall,2,balanced_weights,2951,2951,1465,2951,0,True,0,11,True
+supervised_correctness,overall,2,random_oversampling,2951,2992,1465,2951,41,False,0,8,True
+supervised_correctness,overall,3,none,2931,2931,1485,2931,0,False,0,8,True
+supervised_correctness,overall,3,balanced_weights,2931,2931,1485,2931,0,True,0,11,True
+supervised_correctness,overall,3,random_oversampling,2931,2968,1485,2931,37,False,0,8,True
+supervised_correctness,Anantasana,1,none,235,235,119,235,0,False,0,8,True
+supervised_correctness,Anantasana,1,balanced_weights,235,235,119,235,0,True,0,11,True
+supervised_correctness,Anantasana,1,random_oversampling,235,248,119,235,13,False,0,8,True
+supervised_correctness,Anantasana,2,none,236,236,118,236,0,False,0,8,True
+supervised_correctness,Anantasana,2,balanced_weights,236,236,118,236,0,True,0,11,True
+supervised_correctness,Anantasana,2,random_oversampling,236,250,118,236,14,False,0,8,True
+supervised_correctness,Anantasana,3,none,237,237,117,237,0,False,0,8,True
+supervised_correctness,Anantasana,3,balanced_weights,237,237,117,237,0,True,0,11,True
+supervised_correctness,Anantasana,3,random_oversampling,237,250,117,237,13,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,1,none,365,365,169,365,0,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,1,balanced_weights,365,365,169,365,0,True,0,11,True
+supervised_correctness,Ardhakati Chakrasana,1,random_oversampling,365,386,169,365,21,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,2,none,365,365,169,365,0,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,2,balanced_weights,365,365,169,365,0,True,0,11,True
+supervised_correctness,Ardhakati Chakrasana,2,random_oversampling,365,386,169,365,21,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,3,none,338,338,196,338,0,False,0,8,True
+supervised_correctness,Ardhakati Chakrasana,3,balanced_weights,338,338,196,338,0,True,0,11,True
+supervised_correctness,Ardhakati Chakrasana,3,random_oversampling,338,356,196,338,18,False,0,8,True
+supervised_correctness,Bhujangasana,1,none,273,273,137,273,0,False,0,8,True
+supervised_correctness,Bhujangasana,1,balanced_weights,273,273,137,273,0,True,0,11,True
+supervised_correctness,Bhujangasana,1,random_oversampling,273,304,137,273,31,False,0,8,True
+supervised_correctness,Bhujangasana,2,none,273,273,137,273,0,False,0,8,True
+supervised_correctness,Bhujangasana,2,balanced_weights,273,273,137,273,0,True,0,11,True
+supervised_correctness,Bhujangasana,2,random_oversampling,273,304,137,273,31,False,0,8,True
+supervised_correctness,Bhujangasana,3,none,274,274,136,274,0,False,0,8,True
+supervised_correctness,Bhujangasana,3,balanced_weights,274,274,136,274,0,True,0,11,True
+supervised_correctness,Bhujangasana,3,random_oversampling,274,304,136,274,30,False,0,8,True
+supervised_correctness,Kati Chakrasana,1,none,191,191,96,191,0,False,0,8,True
+supervised_correctness,Kati Chakrasana,1,balanced_weights,191,191,96,191,0,True,0,11,True
+supervised_correctness,Kati Chakrasana,1,random_oversampling,191,208,96,191,17,False,0,8,True
+supervised_correctness,Kati Chakrasana,2,none,191,191,96,191,0,False,0,8,True
+supervised_correctness,Kati Chakrasana,2,balanced_weights,191,191,96,191,0,True,0,11,True
+supervised_correctness,Kati Chakrasana,2,random_oversampling,191,208,96,191,17,False,0,8,True
+supervised_correctness,Kati Chakrasana,3,none,192,192,95,192,0,False,0,8,True
+supervised_correctness,Kati Chakrasana,3,balanced_weights,192,192,95,192,0,True,0,11,True
+supervised_correctness,Kati Chakrasana,3,random_oversampling,192,208,95,192,16,False,0,8,True
+supervised_correctness,Marjariasana,1,none,528,528,265,528,0,False,0,8,True
+supervised_correctness,Marjariasana,1,balanced_weights,528,528,265,528,0,True,0,11,True
+supervised_correctness,Marjariasana,1,random_oversampling,528,546,265,528,18,False,0,8,True
+supervised_correctness,Marjariasana,2,none,528,528,265,528,0,False,0,8,True
+supervised_correctness,Marjariasana,2,balanced_weights,528,528,265,528,0,True,0,11,True
+supervised_correctness,Marjariasana,2,random_oversampling,528,546,265,528,18,False,0,8,True
+supervised_correctness,Marjariasana,3,none,530,530,263,530,0,False,0,8,True
+supervised_correctness,Marjariasana,3,balanced_weights,530,530,263,530,0,True,0,11,True
+supervised_correctness,Marjariasana,3,random_oversampling,530,548,263,530,18,False,0,8,True
+supervised_correctness,Parvatasana,1,none,980,980,490,980,0,False,0,8,True
+supervised_correctness,Parvatasana,1,balanced_weights,980,980,490,980,0,True,0,11,True
+supervised_correctness,Parvatasana,1,random_oversampling,980,1036,490,980,56,False,0,8,True
+supervised_correctness,Parvatasana,2,none,980,980,490,980,0,False,0,8,True
+supervised_correctness,Parvatasana,2,balanced_weights,980,980,490,980,0,True,0,11,True
+supervised_correctness,Parvatasana,2,random_oversampling,980,1036,490,980,56,False,0,8,True
+supervised_correctness,Parvatasana,3,none,980,980,490,980,0,False,0,8,True
+supervised_correctness,Parvatasana,3,balanced_weights,980,980,490,980,0,True,0,11,True
+supervised_correctness,Parvatasana,3,random_oversampling,980,1036,490,980,56,False,0,8,True
+supervised_correctness,Tadasana,1,none,325,325,164,325,0,False,0,8,True
+supervised_correctness,Tadasana,1,balanced_weights,325,325,164,325,0,True,0,11,True
+supervised_correctness,Tadasana,1,random_oversampling,325,358,164,325,33,False,0,8,True
+supervised_correctness,Tadasana,2,none,326,326,163,326,0,False,0,8,True
+supervised_correctness,Tadasana,2,balanced_weights,326,326,163,326,0,True,0,11,True
+supervised_correctness,Tadasana,2,random_oversampling,326,358,163,326,32,False,0,8,True
+supervised_correctness,Tadasana,3,none,327,327,162,327,0,False,0,8,True
+supervised_correctness,Tadasana,3,balanced_weights,327,327,162,327,0,True,0,11,True
+supervised_correctness,Tadasana,3,random_oversampling,327,360,162,327,33,False,0,8,True
+supervised_correctness,Vajrasana,1,none,53,53,26,53,0,False,0,8,True
+supervised_correctness,Vajrasana,1,balanced_weights,53,53,26,53,0,True,0,11,True
+supervised_correctness,Vajrasana,1,random_oversampling,53,62,26,53,9,False,0,8,True
+supervised_correctness,Vajrasana,2,none,52,52,27,52,0,False,0,8,True
+supervised_correctness,Vajrasana,2,balanced_weights,52,52,27,52,0,True,0,11,True
+supervised_correctness,Vajrasana,2,random_oversampling,52,60,27,52,8,False,0,8,True
+supervised_correctness,Vajrasana,3,none,53,53,26,53,0,False,0,8,True
+supervised_correctness,Vajrasana,3,balanced_weights,53,53,26,53,0,True,0,11,True
+supervised_correctness,Vajrasana,3,random_oversampling,53,62,26,53,9,False,0,8,True

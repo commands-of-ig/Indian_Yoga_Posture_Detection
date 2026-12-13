@@ -1,0 +1,5 @@
+experiment_id,family,parent_experiment_id,pipeline_id,imbalance_strategy,comparison_purpose
+SC001,HGB,HGB004,P02,balanced_weights,preprocessing_comparison
+SC002,HGB,HGB004,P04,balanced_weights,preprocessing_comparison
+SC003,XGB,XGB005,P02,balanced_weights,preprocessing_comparison
+SC004,XGB,XGB005,P04,balanced_weights,preprocessing_comparison

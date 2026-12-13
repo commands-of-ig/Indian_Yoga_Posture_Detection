@@ -1,0 +1,142 @@
+{
+    "master_images": 9088,
+    "master_similarity_groups": 7518,
+    "target_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "selected_seed": 42,
+    "search_attempts": 10,
+    "allocation_score": 0.00039091966224350915,
+    "master_distribution": {
+        "train": {
+            "images": 6362,
+            "groups": 4865,
+            "percentage": 70.004
+        },
+        "validation": {
+            "images": 1363,
+            "groups": 1335,
+            "percentage": 14.998
+        },
+        "test": {
+            "images": 1363,
+            "groups": 1318,
+            "percentage": 14.998
+        }
+    },
+    "datasets": {
+        "asana": {
+            "total_images": 8476,
+            "train": {
+                "images": 5934,
+                "groups": 4517,
+                "percentage": 70.009
+            },
+            "validation": {
+                "images": 1270,
+                "groups": 1244,
+                "percentage": 14.983
+            },
+            "test": {
+                "images": 1272,
+                "groups": 1228,
+                "percentage": 15.007
+            }
+        },
+        "correctness": {
+            "total_images": 8984,
+            "train": {
+                "images": 6288,
+                "groups": 4812,
+                "percentage": 69.991
+            },
+            "validation": {
+                "images": 1348,
+                "groups": 1320,
+                "percentage": 15.004
+            },
+            "test": {
+                "images": 1348,
+                "groups": 1304,
+                "percentage": 15.004
+            }
+        },
+        "conditioned_correctness": {
+            "total_images": 8476,
+            "train": {
+                "images": 5934,
+                "groups": 4517,
+                "percentage": 70.009
+            },
+            "validation": {
+                "images": 1270,
+                "groups": 1244,
+                "percentage": 14.983
+            },
+            "test": {
+                "images": 1272,
+                "groups": 1228,
+                "percentage": 15.007
+            }
+        },
+        "supervised_correctness": {
+            "total_images": 8259,
+            "train": {
+                "images": 5782,
+                "groups": 4369,
+                "percentage": 70.008
+            },
+            "validation": {
+                "images": 1238,
+                "groups": 1212,
+                "percentage": 14.99
+            },
+            "test": {
+                "images": 1239,
+                "groups": 1195,
+                "percentage": 15.002
+            }
+        },
+        "reference": {
+            "total_images": 217,
+            "train": {
+                "images": 152,
+                "groups": 148,
+                "percentage": 70.046
+            },
+            "validation": {
+                "images": 32,
+                "groups": 32,
+                "percentage": 14.747
+            },
+            "test": {
+                "images": 33,
+                "groups": 33,
+                "percentage": 15.207
+            }
+        },
+        "step": {
+            "total_images": 7430,
+            "train": {
+                "images": 5208,
+                "groups": 3881,
+                "percentage": 70.094
+            },
+            "validation": {
+                "images": 1110,
+                "groups": 1084,
+                "percentage": 14.939
+            },
+            "test": {
+                "images": 1112,
+                "groups": 1068,
+                "percentage": 14.966
+            }
+        }
+    },
+    "raw_images_copied": 0,
+    "raw_images_deleted": 0,
+    "raw_images_modified": 0
+}

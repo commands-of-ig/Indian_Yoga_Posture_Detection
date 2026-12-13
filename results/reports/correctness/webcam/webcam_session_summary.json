@@ -1,0 +1,79 @@
+{
+    "phase": "11.8",
+    "session_id": "20261213T175823780737Z",
+    "created_at_utc": "2026-12-13T18:04:53.601731+00:00",
+    "asana_candidate_id": "SC001",
+    "correctness_candidate_id": "CH001",
+    "conditioning_mode": "pooled",
+    "camera": {
+        "camera_index": 0,
+        "width": 640,
+        "height": 480,
+        "reported_fps": 30.00003000003
+    },
+    "requested_fps": 30,
+    "frame_stride": 2,
+    "session_duration_seconds": 387.1904025999829,
+    "captured_frames": 9177,
+    "displayed_frames": 9177,
+    "processed_frames": 4589,
+    "pose_detected_frames": 3966,
+    "no_pose_frames": 623,
+    "asana_prediction_frames": 3451,
+    "correctness_prediction_frames": 3083,
+    "right_predictions": 976,
+    "wrong_predictions": 2107,
+    "correctness_abstentions": 1506,
+    "pose_detection_rate": 0.8642405752887339,
+    "correctness_prediction_coverage": 0.6718239267814339,
+    "mean_available_features": 66.28013111447302,
+    "display_fps": 23.701517233837563,
+    "capture_fps": 23.701517233837563,
+    "prediction_updates_per_second": 11.85204997124121,
+    "latency": {
+        "mediapipe_ms": {
+            "mean": 20.738048245844954,
+            "median": 18.54550000280142,
+            "p95": 33.09632000164129,
+            "maximum": 65.33750001108274
+        },
+        "feature_extraction_ms": {
+            "mean": 2.586611396903374,
+            "median": 2.518850000342354,
+            "p95": 3.4820750006474555,
+            "maximum": 7.182899978943169
+        },
+        "model_inference_ms": {
+            "mean": 17.449491931117244,
+            "median": 19.25035000022035,
+            "p95": 25.00295000936603,
+            "maximum": 77.37240000278689
+        },
+        "total_processing_ms": {
+            "mean": 38.51201274822356,
+            "median": 40.63289999612607,
+            "p95": 51.54184000566599,
+            "maximum": 113.44879999523982
+        }
+    },
+    "maximum_classifier_threads": 2,
+    "additional_classifier_fits": 0,
+    "additional_preprocessing_fits": 0,
+    "test_records_analyzed": 0,
+    "video_recorded": false,
+    "landmark_coordinates_saved": false,
+    "ground_truth_labels_available": false,
+    "webcam_accuracy_measured": false,
+    "probabilities_are_calibrated": false,
+    "clinical_safety_validated": false,
+    "exit_reason": "user_exit",
+    "error_message": null,
+    "webcam_smoke_test_passed": true,
+    "webcam_test_completed": true,
+    "ready_for_phase_completion": true,
+    "output_report_sha256": {
+        "results/reports/correctness/webcam/webcam_frame_metrics.csv": "e697b1021d4729c553899658b0836f73e833b6019248d82e842a1a105357324a",
+        "results/reports/correctness/webcam/webcam_asana_distribution.csv": "c634704946263a4ddab3ee663a9cc39ea98a080e6089cced84e7c8c129daaf2d",
+        "results/reports/correctness/webcam/webcam_status_distribution.csv": "9f495dd3778ea6e8ae502f7b1f3b8da95cdc735d329445d1e48a557b8714ea73"
+    }
+}

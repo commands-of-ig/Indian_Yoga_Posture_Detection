@@ -1,0 +1,19 @@
+{
+    "asana_id": 1,
+    "asana_name": "Ardhakati Chakrasana",
+    "asana_confidence": 0.9958885889209329,
+    "asana_abstained": false,
+    "correctness_id": 1,
+    "correctness": "Right",
+    "correctness_confidence": 0.7036141285301227,
+    "wrong_probability": 0.29638587146987727,
+    "right_probability": 0.7036141285301227,
+    "correctness_abstained": false,
+    "status": "prediction_available",
+    "available_features": 61,
+    "total_geometric_features": 125,
+    "feature_availability_percentage": 48.8,
+    "inference_time_ms": 21.206700010225177,
+    "probabilities_are_calibrated": false,
+    "clinical_safety_validated": false
+}

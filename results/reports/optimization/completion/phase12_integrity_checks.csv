@@ -1,0 +1,100 @@
+check_name,status
+Exactly one completed summary for 12.1,PASS
+Exactly one completed summary for 12.2,PASS
+Exactly one completed summary for 12.3,PASS
+Exactly one completed summary for 12.4,PASS
+Exactly one completed summary for 12.5,PASS
+Exactly one completed summary for 12.6,PASS
+12.1: test_used_for_model_selection not reported,PASS
+12.1: test_used_for_threshold_optimization not reported,PASS
+12.1: test_used_for_calibration not reported,PASS
+12.1: test_used_for_retraining not reported,PASS
+12.1: no test records analyzed,PASS
+12.1: historical integrity checks,PASS
+12.1: no additional classifier fits,PASS
+12.1: artifact registries available,PASS
+12.2: test_used_for_model_selection not reported,PASS
+12.2: test_used_for_threshold_optimization not reported,PASS
+12.2: test_used_for_calibration not reported,PASS
+12.2: test_used_for_retraining not reported,PASS
+12.2: no test records analyzed,PASS
+12.2: historical integrity checks,PASS
+12.2: no additional classifier fits,PASS
+12.2: artifact registries available,PASS
+12.3: test_used_for_model_selection not reported,PASS
+12.3: test_used_for_threshold_optimization not reported,PASS
+12.3: test_used_for_calibration not reported,PASS
+12.3: test_used_for_retraining not reported,PASS
+12.3: no test records analyzed,PASS
+12.3: historical integrity checks,PASS
+12.3: no additional classifier fits,PASS
+12.3: artifact registries available,PASS
+12.4: test_used_for_model_selection not reported,PASS
+12.4: test_used_for_threshold_optimization not reported,PASS
+12.4: test_used_for_calibration not reported,PASS
+12.4: test_used_for_retraining not reported,PASS
+12.4: no test records analyzed,PASS
+12.4: historical integrity checks,PASS
+12.4: no additional classifier fits,PASS
+12.4: artifact registries available,PASS
+12.5: test_used_for_model_selection not reported,PASS
+12.5: test_used_for_threshold_optimization not reported,PASS
+12.5: test_used_for_calibration not reported,PASS
+12.5: test_used_for_retraining not reported,PASS
+12.5: historical integrity checks,PASS
+12.5: no additional classifier fits,PASS
+12.5: artifact registries available,PASS
+12.6: test_used_for_model_selection not reported,PASS
+12.6: test_used_for_threshold_optimization not reported,PASS
+12.6: test_used_for_calibration not reported,PASS
+12.6: test_used_for_retraining not reported,PASS
+12.6: historical integrity checks,PASS
+12.6: no additional classifier fits,PASS
+12.6: artifact registries available,PASS
+Historical artifact hashes verified,PASS
+Final models frozen,PASS
+Final test evaluation completed,PASS
+Error analysis completed,PASS
+No new test records during error analysis,PASS
+No additional error-analysis inference,PASS
+SC001 and CH001 preserved,PASS
+Correct Phase 12.7 handover,PASS
+Required report exists: asana_error_predictions.csv,PASS
+Required report registered: asana_error_predictions.csv,PASS
+Required report exists: correctness_error_predictions.csv,PASS
+Required report registered: correctness_error_predictions.csv,PASS
+Required report exists: per_asana_error_profile.csv,PASS
+Required report registered: per_asana_error_profile.csv,PASS
+Required report exists: group_bootstrap_confidence_intervals.csv,PASS
+Required report registered: group_bootstrap_confidence_intervals.csv,PASS
+Required report exists: generalization_assessment.csv,PASS
+Required report registered: generalization_assessment.csv,PASS
+Required report exists: validation_test_generalization_gap.csv,PASS
+Required report registered: validation_test_generalization_gap.csv,PASS
+Required report exists: group_weighted_sensitivity_analysis.csv,PASS
+Required report registered: group_weighted_sensitivity_analysis.csv,PASS
+Required report exists: asana_confusion_pairs.csv,PASS
+Required report registered: asana_confusion_pairs.csv,PASS
+Required report exists: feature_availability_error_analysis.csv,PASS
+Required report registered: feature_availability_error_analysis.csv,PASS
+Required report exists: confidence_error_analysis.csv,PASS
+Required report registered: confidence_error_analysis.csv,PASS
+939 asana test predictions,PASS
+915 correctness test predictions,PASS
+Eight bootstrap confidence intervals,PASS
+Asana accuracy reproduced,PASS
+Asana coverage reproduced,PASS
+Correctness accuracy reproduced,PASS
+Correctness coverage reproduced,PASS
+False acceptance rate reproduced,PASS
+Joint accuracy reproduced,PASS
+Protected model artifacts available,PASS
+Feedback recommendations registered,PASS
+Feedback does not modify frozen thresholds,PASS
+Feedback is not clinically validated,PASS
+Historical classifier fit total preserved,PASS
+Eight supported correctness asanas,PASS
+Two reference-only asanas,PASS
+Ten distinct asana classes,PASS
+All protected artifacts unchanged,PASS
+All seven Phase 12 subphases accounted for,PASS

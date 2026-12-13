@@ -1,0 +1,71 @@
+asana_name,correctness,step_number,image_count
+Anantasana,Right,1,253
+Anantasana,Right,2,145
+Anantasana,Right,3,138
+Anantasana,Right,4,104
+Anantasana,Wrong,1,241
+Anantasana,Wrong,2,140
+Anantasana,Wrong,3,52
+Anantasana,Wrong,4,102
+Ardhakati Chakrasana,Right,1,173
+Ardhakati Chakrasana,Right,2,97
+Ardhakati Chakrasana,Right,3,82
+Ardhakati Chakrasana,Right,4,72
+Ardhakati Chakrasana,Right,5,83
+Ardhakati Chakrasana,Wrong,1,128
+Ardhakati Chakrasana,Wrong,2,107
+Ardhakati Chakrasana,Wrong,3,61
+Ardhakati Chakrasana,Wrong,4,59
+Ardhakati Chakrasana,Wrong,5,65
+Bhujangasana,Right,1,249
+Bhujangasana,Right,2,186
+Bhujangasana,Right,3,249
+Bhujangasana,Wrong,1,154
+Bhujangasana,Wrong,2,171
+Bhujangasana,Wrong,3,154
+Kati Chakrasana,Right,1,74
+Kati Chakrasana,Right,2,66
+Kati Chakrasana,Right,3,98
+Kati Chakrasana,Right,4,82
+Kati Chakrasana,Wrong,1,57
+Kati Chakrasana,Wrong,2,57
+Kati Chakrasana,Wrong,3,55
+Kati Chakrasana,Wrong,4,56
+Marjariasana,Right,1,203
+Marjariasana,Right,2,307
+Marjariasana,Right,3,170
+Marjariasana,Right,4,165
+Marjariasana,Wrong,1,242
+Marjariasana,Wrong,2,175
+Marjariasana,Wrong,3,152
+Marjariasana,Wrong,4,179
+Parvatasana,Right,1,212
+Parvatasana,Right,2,461
+Parvatasana,Right,3,415
+Parvatasana,Right,4,287
+Parvatasana,Wrong,1,365
+Parvatasana,Wrong,2,359
+Parvatasana,Wrong,3,383
+Parvatasana,Wrong,4,295
+Sarvangasana,Right,1,253
+Sarvangasana,Right,2,94
+Sarvangasana,Wrong,1,241
+Sarvangasana,Wrong,2,118
+Tadasana,Right,1,201
+Tadasana,Right,2,138
+Tadasana,Right,3,178
+Tadasana,Right,4,138
+Tadasana,Right,5,200
+Tadasana,Wrong,1,179
+Tadasana,Wrong,2,126
+Tadasana,Wrong,3,108
+Tadasana,Wrong,4,126
+Tadasana,Wrong,5,179
+Vajrasana,Right,1,28
+Vajrasana,Right,2,37
+Vajrasana,Wrong,1,34
+Vajrasana,Wrong,2,52
+Viparita Karani,Right,1,253
+Viparita Karani,Right,2,123
+Viparita Karani,Wrong,1,172
+Viparita Karani,Wrong,2,187

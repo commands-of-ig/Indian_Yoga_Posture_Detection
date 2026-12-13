@@ -1,0 +1,8 @@
+test_name,status
+Temperature identity preserved,PASS
+Temperature softening works,PASS
+Temperature sharpening works,PASS
+Argmax preserved,PASS
+Missing probabilities preserved,PASS
+Probability normalization preserved,PASS
+Zero probabilities preserved,PASS

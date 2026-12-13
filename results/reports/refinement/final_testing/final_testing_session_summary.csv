@@ -1,0 +1,4 @@
+session,mode,processed_records,pose_detected_records,pose_detection_rate,mean_available_features,baseline_mean_processing_ms,baseline_p95_processing_ms,identity_control_passed,active_refinement_comparison_completed
+20261213_200619_573200,image,1,0,0.0,0.0,90.08619998348877,90.08619998348877,True,False
+20261213_200948_203833,webcam,544,532,0.9779411764705882,20.784926470588236,45.03084687434346,59.85598000115715,True,False
+20261213_201423_854923,webcam,1453,1335,0.9187887130075706,33.02752924982794,40.226082381026735,54.25538001582024,True,False

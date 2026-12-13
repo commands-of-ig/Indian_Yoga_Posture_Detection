@@ -1,0 +1,238 @@
+column_name,feature_category,data_type,description
+sha256,metadata,str,Identifier or source-level metadata
+image_path,metadata,str,Identifier or source-level metadata
+similarity_group_id,metadata,str,Identifier or source-level metadata
+split,metadata,str,Identifier or source-level metadata
+coordinate_source,metadata,str,Identifier or source-level metadata
+normalization_valid,metadata,bool,Identifier or source-level metadata
+norm_nose_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_nose_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_nose_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_nose_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_nose_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_inner_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_inner_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_inner_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_inner_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_inner_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_outer_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_outer_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_outer_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_eye_outer_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_eye_outer_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_inner_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_inner_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_inner_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_inner_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_inner_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_outer_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_outer_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_outer_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_eye_outer_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_eye_outer_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_ear_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ear_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ear_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ear_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_ear_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_ear_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ear_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ear_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ear_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_ear_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_mouth_left_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_left_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_left_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_left_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_mouth_left_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_mouth_right_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_right_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_right_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_mouth_right_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_mouth_right_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_shoulder_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_shoulder_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_shoulder_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_shoulder_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_shoulder_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_shoulder_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_shoulder_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_shoulder_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_shoulder_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_shoulder_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_elbow_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_elbow_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_elbow_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_elbow_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_elbow_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_elbow_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_elbow_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_elbow_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_elbow_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_elbow_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_wrist_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_wrist_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_wrist_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_wrist_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_wrist_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_wrist_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_wrist_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_wrist_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_wrist_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_wrist_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_pinky_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_pinky_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_pinky_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_pinky_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_pinky_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_pinky_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_pinky_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_pinky_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_pinky_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_pinky_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_index_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_index_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_index_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_index_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_index_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_index_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_index_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_index_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_index_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_index_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_thumb_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_thumb_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_thumb_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_thumb_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_thumb_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_thumb_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_thumb_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_thumb_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_thumb_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_thumb_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_hip_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_hip_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_hip_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_hip_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_hip_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_hip_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_hip_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_hip_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_hip_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_hip_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_knee_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_knee_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_knee_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_knee_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_knee_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_knee_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_knee_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_knee_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_knee_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_knee_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_ankle_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ankle_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ankle_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_ankle_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_ankle_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_ankle_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ankle_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ankle_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_ankle_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_ankle_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_heel_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_heel_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_heel_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_heel_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_heel_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_heel_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_heel_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_heel_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_heel_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_heel_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_foot_index_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_foot_index_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_foot_index_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_left_foot_index_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_left_foot_index_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_foot_index_x,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_foot_index_y,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_foot_index_z,normalized_coordinate,float64,Hip-centred and torso-scaled coordinate; NaN when unavailable
+norm_right_foot_index_visibility,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+norm_right_foot_index_presence,original_confidence,float64,Original MediaPipe confidence preserved without normalization
+reliable_nose,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_eye_inner,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_eye,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_eye_outer,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_eye_inner,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_eye,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_eye_outer,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_ear,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_ear,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_mouth_left,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_mouth_right,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_shoulder,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_shoulder,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_elbow,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_elbow,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_wrist,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_wrist,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_pinky,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_pinky,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_index,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_index,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_thumb,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_thumb,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_hip,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_hip,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_knee,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_knee,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_ankle,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_ankle,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_heel,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_heel,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_left_foot_index,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+reliable_right_foot_index,reliability_mask,uint8,1 if original landmark satisfies frozen reliability conditions
+available_nose,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_eye_inner,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_eye,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_eye_outer,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_eye_inner,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_eye,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_eye_outer,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_ear,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_ear,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_mouth_left,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_mouth_right,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_shoulder,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_shoulder,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_elbow,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_elbow,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_wrist,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_wrist,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_pinky,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_pinky,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_index,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_index,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_thumb,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_thumb,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_hip,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_hip,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_knee,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_knee,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_ankle,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_ankle,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_heel,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_heel,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_left_foot_index,coordinate_mask,uint8,1 if normalized landmark coordinates are available
+available_right_foot_index,coordinate_mask,uint8,1 if normalized landmark coordinates are available

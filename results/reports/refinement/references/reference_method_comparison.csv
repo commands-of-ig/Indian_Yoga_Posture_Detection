@@ -1,0 +1,4 @@
+method,evaluated_asanas,auc_supported_asanas,macro_asana_auc,scored_records
+asana_reference,10,8,0.601085484954282,974
+known_step_reference,10,8,0.6298305546243622,826
+nearest_step_reference,10,8,0.6276120886357932,974

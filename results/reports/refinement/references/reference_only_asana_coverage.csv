@@ -1,0 +1,7 @@
+method,asana,correctness,records,scored_records,mean_comparable_features,score_coverage
+asana_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+asana_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0
+known_step_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+known_step_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0
+nearest_step_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+nearest_step_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0

@@ -1,0 +1,23 @@
+{
+    "model_name": "Indian Yoga Posture Detection",
+    "version": "2.0-experimental",
+    "base_asana_classifier": "SC001",
+    "base_correctness_classifier": "CH001",
+    "asana_classes": 10,
+    "supervised_correctness_asanas": 8,
+    "reference_only_asanas": 2,
+    "experimental_components": [
+        "temporal_stabilization"
+    ],
+    "intended_use": "Experimental yoga posture recognition and non-clinical posture feedback",
+    "limitations": [
+        "Full integrated Version 2 accuracy has not been established.",
+        "Component metrics use different evaluation populations.",
+        "Synthetic temporal results do not establish real webcam accuracy.",
+        "Independent subject generalization remains unverified.",
+        "Reference-only asanas do not have validated supervised correctness models.",
+        "The system is not clinically validated."
+    ],
+    "deployment_approved": false,
+    "configuration_frozen": true
+}

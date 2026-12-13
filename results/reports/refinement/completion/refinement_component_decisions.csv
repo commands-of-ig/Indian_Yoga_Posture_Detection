@@ -1,0 +1,6 @@
+component,source_phase,policy_path,experimental_eligible,enabled_by_default,deployment_approved,reason,acceptance_evidence
+adaptive_pose_recovery,12.9.2,,False,False,False,Baseline recovery policy AP000 retained,"{""summary.recommend_further_recovery_validation"": false}"
+input_quality_gating,12.9.3,models/refined/provisional_input_quality_policy.json,False,False,False,Acceptance evidence not recognized,{}
+geometric_reference_verification,12.9.4,models/refined/provisional_step_reference_policy.json,False,False,False,Acceptance evidence not recognized,{}
+asana_conditioned_correctness,12.9.5,models/refined/provisional_correctness_refinement_policy.json,False,False,False,Acceptance evidence not recognized,{}
+temporal_stabilization,12.9.6,models/refined/provisional_temporal_stabilization_policy.json,True,False,False,Registered experimental acceptance evidence,"{""summary.synthetic_candidate_accepted"": true, ""policy.synthetic_candidate_accepted"": true, ""policy.enabled_for_experimental_testing"": true}"

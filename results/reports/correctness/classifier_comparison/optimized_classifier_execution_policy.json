@@ -1,0 +1,150 @@
+{
+    "phase": "11.4",
+    "roadmap_version": "optimized_8_subphases",
+    "random_state": 42,
+    "maximum_parallel_workers": 2,
+    "cv_folds": 3,
+    "planned_classifier_fits": 18,
+    "experiments": [
+        {
+            "experiment_id": "CL001",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P09",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Regularized geometry-only Logistic Regression",
+            "parameters": {
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null,
+                "C": 0.1
+            }
+        },
+        {
+            "experiment_id": "CL002",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P05",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Combined geometry and mask Logistic Regression",
+            "parameters": {
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null,
+                "C": 1.0
+            }
+        },
+        {
+            "experiment_id": "CE001",
+            "classifier_family": "ET",
+            "classifier_name": "Extra Trees",
+            "pipeline_id": "P04",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Lightweight Extra Trees classifier",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 15,
+                "min_samples_split": 2,
+                "min_samples_leaf": 3,
+                "max_features": "sqrt",
+                "criterion": "gini",
+                "bootstrap": false,
+                "class_weight": null,
+                "random_state": 42,
+                "n_jobs": 2
+            }
+        },
+        {
+            "experiment_id": "CH001",
+            "classifier_family": "HGB",
+            "classifier_name": "Histogram Gradient Boosting",
+            "pipeline_id": "P02",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Geometry-only HGB with native missing values",
+            "parameters": {
+                "loss": "log_loss",
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "max_depth": null,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false,
+                "random_state": 42
+            }
+        },
+        {
+            "experiment_id": "CH002",
+            "classifier_family": "HGB",
+            "classifier_name": "Histogram Gradient Boosting",
+            "pipeline_id": "P01",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Combined-feature HGB with native missing values",
+            "parameters": {
+                "loss": "log_loss",
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "max_depth": null,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false,
+                "random_state": 42
+            }
+        },
+        {
+            "experiment_id": "CX001",
+            "classifier_family": "XGB",
+            "classifier_name": "XGBoost",
+            "pipeline_id": "P01",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Lightweight binary XGBoost classifier",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 4,
+                "learning_rate": 0.1,
+                "subsample": 0.9,
+                "colsample_bytree": 0.9,
+                "min_child_weight": 1,
+                "gamma": 0.0,
+                "reg_alpha": 0.0,
+                "reg_lambda": 1.0,
+                "max_bin": 64,
+                "tree_method": "hist",
+                "device": "cpu",
+                "objective": "binary:logistic",
+                "eval_metric": "logloss",
+                "random_state": 42,
+                "n_jobs": 2,
+                "verbosity": 0
+            }
+        }
+    ],
+    "software_environment": {
+        "python": "3.11.9",
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.9.1",
+        "xgboost": "3.2.0"
+    },
+    "original_configuration_path": "data/model_training/correctness/experiment_configuration.json",
+    "original_configuration_sha256": "15c460ae5fa35b220eaf201ff9c02a1a3b585bfbe59cf6d2d5ab716791578782",
+    "original_configuration_modified": false,
+    "preserve_frozen_cv_assignments": true,
+    "validation_evaluation_allowed": false,
+    "test_evaluation_allowed": false
+}

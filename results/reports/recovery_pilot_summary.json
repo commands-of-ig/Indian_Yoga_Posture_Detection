@@ -1,0 +1,21 @@
+{
+    "pilot_images": 100,
+    "pilot_asana_classes": 10,
+    "experiments": 12,
+    "total_inference_attempts": 1200,
+    "unique_detected_images": 96,
+    "unique_accepted_recovered_images": 91,
+    "remaining_failed_images": 9,
+    "pilot_recovery_rate_percentage": 91.0,
+    "best_training_experiment": "E08",
+    "best_experiment_accepted_images": 57,
+    "mean_accepted_visibility": 0.7679769823579693,
+    "mean_accepted_presence": 0.9941459313400968,
+    "mean_accepted_reliable_landmarks": 25.843326885880078,
+    "validation_images_processed": 0,
+    "test_images_processed": 0,
+    "baseline_landmarks_modified": 0,
+    "raw_images_modified": 0,
+    "recovery_configuration_frozen": false,
+    "pilot_complete": true
+}

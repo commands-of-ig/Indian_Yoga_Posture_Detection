@@ -1,0 +1,9 @@
+phase,phase_name,status,summary_path,test_records_analyzed
+11.1,Correctness Training Configuration,COMPLETED,results/reports/correctness/correctness_training_configuration_summary.json,0
+11.2,Binary Correctness Evaluation Engine,COMPLETED,results/reports/correctness/evaluation_engine/correctness_evaluation_engine_summary.json,0
+11.3,Correctness Baseline Model Training,COMPLETED,results/reports/correctness/baseline/correctness_baseline_summary.json,0
+11.4,Optimized Correctness Classifier Comparison,COMPLETED,results/reports/correctness/classifier_comparison/correctness_classifier_comparison_summary.json,0
+11.5,Global vs Asana-Conditioned Correctness,COMPLETED,results/reports/correctness/conditioning/correctness_conditioning_summary.json,0
+11.6,Correctness CV Comparison and Holdout Validation,COMPLETED,results/reports/correctness/validation/correctness_validation_summary.json,0
+11.7,Correctness Model Serialization and Integration,COMPLETED,results/reports/correctness/serialization/correctness_serialization_summary.json,0
+11.8,Preliminary Webcam Testing and Completion,COMPLETED,results/reports/correctness/webcam/webcam_session_summary.json,0

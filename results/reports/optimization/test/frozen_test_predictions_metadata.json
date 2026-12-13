@@ -1,0 +1,13 @@
+{
+    "phase": "12.5",
+    "manifest_sha256": "1d28154343110641ffdcce885c2646137704f40e4cb63d1e1b940ac7cfc9ebd6",
+    "cache_sha256": "7c65888277f32446266b353f6302a09a63c9ac794a90d926e8707a58ff0fb5ab",
+    "asana_records": 939,
+    "correctness_records": 915,
+    "primary_inference_batches": 2,
+    "asana_batch_ms": 101.90270000020973,
+    "integrated_batch_ms": 61.25150001025759,
+    "additional_classifier_fits": 0,
+    "additional_preprocessing_fits": 0,
+    "additional_calibration_fits": 0
+}

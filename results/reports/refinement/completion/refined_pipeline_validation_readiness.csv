@@ -1,0 +1,9 @@
+requirement,satisfied,mandatory_for_final_deployment
+Previous refinement phases completed,True,True
+Frozen classifier integrity verified,True,True
+Held-out test excluded from refinement,True,True
+Full baseline inference parity,False,True
+Complete refined pipeline integrated,False,True
+Paired real-image pipeline comparison,False,True
+Real temporal accuracy validated,False,True
+Independent subject evaluation,False,True

@@ -1,0 +1,21 @@
+test_name,status
+Valid single-record prediction,PASS
+Single-batch asana agreement,PASS
+Single-batch correctness agreement,PASS
+Feature availability reproduced,PASS
+Zero-feature asana abstention,PASS
+Zero-feature correctness abstention,PASS
+Sarvangasana: correctness unavailable,PASS
+Viparita Karani: correctness unavailable,PASS
+Unknown asana abstention,PASS
+Invalid feature width rejected,PASS
+Nonbinary availability mask rejected,PASS
+Infinite feature rejected,PASS
+Geometry-mask mismatch rejected,PASS
+Incorrect predictor order rejected,PASS
+Empty input rejected,PASS
+Multiple records rejected by predict_one,PASS
+Asana count mismatch rejected,PASS
+All-abstain batch skips classifier,PASS
+Mixed batch eligibility preserved,PASS
+Optional score suppression,PASS

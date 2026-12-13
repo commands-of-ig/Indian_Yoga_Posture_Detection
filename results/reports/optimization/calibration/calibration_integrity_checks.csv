@@ -1,0 +1,64 @@
+check_name,status
+Correct previous phase,PASS
+Baseline verification completed,PASS
+Validation probability caches ready,PASS
+Ready for Phase 12.2,PASS
+Correct handover destination,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+Previous integrity checks passed,PASS
+Test records untouched,PASS
+No test-based selection,PASS
+Final models not yet frozen,PASS
+Historical artifacts verified,PASS
+Three calibration folds configured,PASS
+Group-aware calibration enabled,PASS
+Test calibration prohibited,PASS
+Threshold selection uses cross-fitted scores,PASS
+All synthetic calibration tests passed,PASS
+Asana probability cache hash verified,PASS
+Integrated probability cache hash verified,PASS
+975 asana validation records,PASS
+955 correctness validation records,PASS
+asana: validation records only,PASS
+asana: unique image identities,PASS
+asana: valid similarity groups,PASS
+asana: valid feature counts,PASS
+integrated: validation records only,PASS
+integrated: unique image identities,PASS
+integrated: valid similarity groups,PASS
+integrated: valid feature counts,PASS
+955 shared validation identities,PASS
+Shared similarity_group_id aligned,PASS
+Shared actual_asana_id aligned,PASS
+Shared predicted_asana_id aligned,PASS
+All validation groups assigned to one fold,PASS
+asana: fold 1 nonempty,PASS
+asana: fold 2 nonempty,PASS
+asana: fold 3 nonempty,PASS
+supervised_correctness: fold 1 nonempty,PASS
+supervised_correctness: fold 2 nonempty,PASS
+supervised_correctness: fold 3 nonempty,PASS
+asana: probability eligibility preserved,PASS
+asana: historical argmax preserved,PASS
+asana: selected argmax unchanged,PASS
+asana: abstention probabilities preserved,PASS
+asana: coverage unchanged,PASS
+asana: selected NLL not degraded,PASS
+supervised_correctness: probability eligibility preserved,PASS
+supervised_correctness: historical argmax preserved,PASS
+supervised_correctness: selected argmax unchanged,PASS
+supervised_correctness: abstention probabilities preserved,PASS
+supervised_correctness: coverage unchanged,PASS
+supervised_correctness: selected NLL not degraded,PASS
+Shared original asana probabilities identical,PASS
+Reference-only correctness abstentions preserved,PASS
+Zero-feature asana abstentions preserved,PASS
+Integrated selected asana probabilities aligned,PASS
+asana: serialized temperature valid,PASS
+asana: serialized transform preserves argmax,PASS
+asana: serialized transform preserves abstention,PASS
+correctness: serialized temperature valid,PASS
+correctness: serialized transform preserves argmax,PASS
+correctness: serialized transform preserves abstention,PASS
+Protected artifacts remain unchanged,PASS

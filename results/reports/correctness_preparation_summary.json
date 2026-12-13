@@ -1,0 +1,26 @@
+{
+    "original_conditioned_images": 8476,
+    "supervised_correctness_images": 8259,
+    "reference_posture_images": 217,
+    "supported_asana_count": 8,
+    "unsupported_asana_count": 2,
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "unsupported_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "supervised_combined_classes": 16,
+    "supervised_right_images": 4346,
+    "supervised_wrong_images": 3913,
+    "raw_images_modified": 0,
+    "raw_images_deleted": 0
+}

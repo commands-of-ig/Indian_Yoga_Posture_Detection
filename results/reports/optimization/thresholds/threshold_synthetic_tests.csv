@@ -1,0 +1,11 @@
+test_name,status
+confident_right_accepted,PASS
+low_asana_confidence_rejected,PASS
+insufficient_features_rejected,PASS
+unsupported_asana_rejected,PASS
+low_right_confidence_abstained,PASS
+missing_probabilities_preserved,PASS
+confident_wrong_accepted,PASS
+low_wrong_confidence_abstained,PASS
+original_class_preserved,PASS
+default_grid_has_720_configurations,PASS

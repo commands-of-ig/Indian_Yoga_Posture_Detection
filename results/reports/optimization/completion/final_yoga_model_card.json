@@ -1,0 +1,103 @@
+{
+    "project": "Indian Yoga Posture Detection",
+    "model_status": "frozen_internally_evaluated_research_models",
+    "intended_use": "Experimental yoga posture recognition and assessment",
+    "asana_model": {
+        "candidate_id": "SC001",
+        "classifier": "HistGradientBoosting",
+        "pipeline": "P02",
+        "training_records": 4515,
+        "validation_records": 975,
+        "test_records": 939,
+        "output_classes": 10,
+        "test_metrics": {
+            "records": 939,
+            "covered_records": 939,
+            "abstained_records": 0,
+            "correct_predictions": 791,
+            "incorrect_accepted_predictions": 148,
+            "accuracy": 0.8423855165069223,
+            "coverage": 1.0,
+            "covered_accuracy": 0.8423855165069223,
+            "macro_f1": 0.718190275071107,
+            "balanced_accuracy": 0.694782233115373
+        }
+    },
+    "correctness_model": {
+        "candidate_id": "CH001",
+        "classifier": "HistGradientBoosting",
+        "pipeline": "P02",
+        "conditioning_mode": "pooled",
+        "training_records": 4416,
+        "validation_records": 955,
+        "test_records": 915,
+        "output_classes": [
+            "Wrong",
+            "Right"
+        ],
+        "test_metrics": {
+            "records": 915,
+            "covered_records": 660,
+            "abstained_records": 255,
+            "correct_predictions": 521,
+            "incorrect_accepted_predictions": 139,
+            "accuracy": 0.5693989071038251,
+            "coverage": 0.7213114754098361,
+            "covered_accuracy": 0.7893939393939394,
+            "macro_f1": 0.6575650497911981,
+            "balanced_accuracy": 0.5705455952904299,
+            "wrong_records": 452,
+            "right_records": 463,
+            "false_acceptances": 43,
+            "false_rejections": 96,
+            "false_acceptance_rate": 0.09513274336283185,
+            "covered_false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.20734341252699784,
+            "joint_accuracy": 0.5060109289617486
+        }
+    },
+    "input_schema": {
+        "raw_predictors": 250,
+        "geometric_features": 125,
+        "availability_masks": 125
+    },
+    "supported_correctness_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "historical_classifier_fits": {
+        "asana": 174,
+        "correctness": 35,
+        "total": 209
+    },
+    "provisional_policy": false,
+    "evaluation_scope": "Held-out similarity-group-isolated model-ready images",
+    "limitations": [
+        "Single-performer source dataset limitation",
+        "Independent participant generalization not established",
+        "Similarity groups are heuristic",
+        "Pose extraction failures excluded from model-ready evaluation",
+        "Real-time accuracy not established by webcam smoke testing",
+        "Reference-only asanas lack reliable supervised Wrong labels",
+        "Classifier output cannot localize individual joint errors",
+        "Clinical safety has not been validated"
+    ],
+    "prohibited_interpretations": [
+        "Medical diagnosis",
+        "Injury prevention guarantee",
+        "Clinical assessment",
+        "Universal posture correctness certification"
+    ],
+    "independent_subject_evaluation_completed": false,
+    "clinical_safety_validated": false
+}

@@ -1,0 +1,264 @@
+{
+    "phase": "8.8",
+    "phase_name": "Skeletal Distance and Ratio Features",
+    "engine_version": "1.0",
+    "extraction_partition": "train",
+    "synthetic_tests_total": 37,
+    "synthetic_tests_passed": 37,
+    "synthetic_tests_failed": 0,
+    "synthetic_test_results": [
+        {
+            "test": "known_distance_0",
+            "passed": true
+        },
+        {
+            "test": "known_distance_1",
+            "passed": true
+        },
+        {
+            "test": "known_distance_2",
+            "passed": true
+        },
+        {
+            "test": "known_distance_3",
+            "passed": true
+        },
+        {
+            "test": "known_distance_4",
+            "passed": true
+        },
+        {
+            "test": "known_distance_5",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_0",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_1",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_2",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_3",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_4",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_5",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_6",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_7",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_8",
+            "passed": true
+        },
+        {
+            "test": "known_ratio_9",
+            "passed": true
+        },
+        {
+            "test": "image_feature_count",
+            "passed": true
+        },
+        {
+            "test": "image_all_available",
+            "passed": true
+        },
+        {
+            "test": "image_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_ratio_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_independence",
+            "passed": true
+        },
+        {
+            "test": "image_unreliable_landmark",
+            "passed": true
+        },
+        {
+            "test": "image_unreliable_ratio",
+            "passed": true
+        },
+        {
+            "test": "image_independent_distance",
+            "passed": true
+        },
+        {
+            "test": "image_valid_zero_distance",
+            "passed": true
+        },
+        {
+            "test": "image_degenerate_denominator",
+            "passed": true
+        },
+        {
+            "test": "world_feature_count",
+            "passed": true
+        },
+        {
+            "test": "world_all_available",
+            "passed": true
+        },
+        {
+            "test": "world_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_ratio_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_independence",
+            "passed": true
+        },
+        {
+            "test": "world_unreliable_landmark",
+            "passed": true
+        },
+        {
+            "test": "world_unreliable_ratio",
+            "passed": true
+        },
+        {
+            "test": "world_independent_distance",
+            "passed": true
+        },
+        {
+            "test": "world_valid_zero_distance",
+            "passed": true
+        },
+        {
+            "test": "world_degenerate_denominator",
+            "passed": true
+        },
+        {
+            "test": "image_aspect_ratio_correction",
+            "passed": true
+        }
+    ],
+    "training_images_processed": 4846,
+    "training_images_retained": 4846,
+    "asana_labeled_training_images": 4515,
+    "training_images_without_asana_label": 331,
+    "asana_classes_retained": 10,
+    "normalized_2d_distance_features": 18,
+    "normalized_3d_distance_features": 18,
+    "2d_distance_ratio_features": 8,
+    "3d_distance_ratio_features": 8,
+    "total_normalized_distance_features": 36,
+    "total_ratio_features": 16,
+    "total_skeletal_features": 52,
+    "availability_masks": 52,
+    "total_candidate_measurements": 251992,
+    "available_measurements": 141164,
+    "unavailable_measurements": 110828,
+    "availability_percentage": 56.01923870599067,
+    "mean_available_features_per_image": 29.130004127115146,
+    "images_with_all_skeletal_features": 464,
+    "images_without_skeletal_features": 5,
+    "feature_family_summary": {
+        "image_distance": {
+            "features": 18,
+            "candidate_measurements": 87228,
+            "available_measurements": 49664,
+            "availability_percentage": 56.93584628788921
+        },
+        "image_ratio": {
+            "features": 8,
+            "candidate_measurements": 38768,
+            "available_measurements": 20884,
+            "availability_percentage": 53.86917044985555
+        },
+        "world_distance": {
+            "features": 18,
+            "candidate_measurements": 87228,
+            "available_measurements": 49732,
+            "availability_percentage": 57.01380290732334
+        },
+        "world_ratio": {
+            "features": 8,
+            "candidate_measurements": 38768,
+            "available_measurements": 20884,
+            "availability_percentage": 53.86917044985555
+        }
+    },
+    "failure_reason_distribution": {
+        "unavailable_normalized_coordinates": 75060,
+        "unreliable_required_landmarks": 35768
+    },
+    "feature_dataset_shape": [
+        4846,
+        110
+    ],
+    "availability_report_records": 52,
+    "statistics_report_records": 52,
+    "class_analysis_records": 520,
+    "normalized_distances_require_valid_coordinates": true,
+    "ratios_require_torso_normalization": false,
+    "aspect_ratio_correction_applied_to_raw_image": true,
+    "normalized_image_coordinates_corrected_twice": false,
+    "valid_zero_distance_preserved": true,
+    "degenerate_denominators_masked": true,
+    "ratio_values_clipped": false,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "proposed_vector_epsilon": 1e-08,
+    "protected_files_verified": 12,
+    "protected_files_unchanged": true,
+    "protected_file_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalized_image_landmarks": "eeb7cbaf806e921b033f9be04804b340f4c2f3af5c6ed644e2c142e684127555",
+        "normalized_world_landmarks": "d0f5172df47224b73d1766f045156efdeda0732bf4e99687c70f0384db103053",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "final_normalization_policy": "0e35d9c4185f15e19835666852b6a0783f5d1cbdd24da18bef4d365d11e7b25b",
+        "joint_angle_definitions": "054e095bbbe0f254439a29326e40b7f4ca208b7af8c3e74cf1ddf49c2f356179",
+        "2d_angle_dataset": "70b52a90394e10d851d6b3887e8202dcd8261c9af4532c01b62a4af48c7edab3",
+        "3d_angle_dataset": "caba0af6fafac52cf994ae877b71e3e12e3fcf8cae7ed946531bdf47af23dc69",
+        "orientation_dataset": "51f46884b8faa3235240a36c4f57fbf74222f5853b659be4e0cc015d1113f00b",
+        "symmetry_dataset": "13388be3d1a31a8fb0476bd44ac84f858fd3670e73d173fb4dc14ca64cf63dae",
+        "resolved_asana_manifest": "da377b1e08e13394e64e926171b045e044c7e5e6160c6620c8ea55622a65dfdd"
+    },
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "serialized_dataset_verified": true,
+    "visualization_figures_generated": 7,
+    "validation_images_processed": 0,
+    "test_images_processed": 0,
+    "preprocessing_parameters_fitted": false,
+    "imputation_applied": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "recovered_landmarks_merged": false,
+    "feature_definitions_frozen": false,
+    "anatomical_accuracy_established": false,
+    "output_dataset_sha256": "9b6b0496b57e81001fdd6a7b539ac40f6f990850802282eb50a5cf0997e6d499",
+    "independently_verified_features": 141164,
+    "independent_mask_mismatches": 0,
+    "maximum_independent_numerical_error": 0.0,
+    "independent_numerical_validation_passed": true,
+    "skeletal_feature_extraction_completed": true,
+    "ready_for_feature_reliability_masking": true
+}

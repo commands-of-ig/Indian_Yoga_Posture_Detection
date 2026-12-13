@@ -1,0 +1,58 @@
+{
+    "phase": "12.9.7",
+    "phase_name": "Comparative Validation and Refined Model Freezing",
+    "previous_refinement_phases_verified": 6,
+    "refinement_components_reviewed": 5,
+    "experimental_components_eligible": 1,
+    "eligible_component_names": [
+        "temporal_stabilization"
+    ],
+    "components_not_eligible": 4,
+    "paired_component_metrics": 14,
+    "protected_artifacts_verified": 4,
+    "total_registered_artifacts": 106,
+    "asana_classifier_id": "SC001",
+    "correctness_classifier_id": "CH001",
+    "additional_classifier_fits": 0,
+    "additional_calibration_fits": 0,
+    "additional_mediapipe_inference_calls": 0,
+    "test_records_used_for_refinement": 0,
+    "maximum_threads": 2,
+    "frozen_deployment_artifacts_unchanged": true,
+    "refined_configuration_frozen": true,
+    "full_refined_pipeline_integrated": false,
+    "full_refined_pipeline_validated": false,
+    "baseline_inference_parity_verified": false,
+    "real_temporal_accuracy_validated": false,
+    "independent_subject_evaluation_completed": false,
+    "clinical_safety_validated": false,
+    "deployment_approved": false,
+    "integrity_checks_total": 28,
+    "integrity_checks_passed": 28,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "output_artifact_sha256": {
+        "results/reports/refinement/completion/refinement_phase_completion.csv": "b0e2af1f13dd1a21f7cc241997e30985b3983cae2c445a3acaa98f37f1b9bf26",
+        "results/reports/refinement/completion/refinement_component_decisions.csv": "dd27658ea2b254a0cd035b5d884f38400c3668ed94bb56d382baa90196eb6308",
+        "results/reports/refinement/completion/refinement_paired_metric_comparison.csv": "e817eb599d560d423d55cc7cddc6dcc2aaeef600570e8750bfe24e1490a90ea0",
+        "results/reports/refinement/completion/refinement_computational_summary.csv": "6bf77164bb421f844b053f8728b3c9da615cbb7574e414d8a568243efca9b88b",
+        "results/reports/refinement/completion/refined_pipeline_validation_readiness.csv": "698d865a95e93be853189431e338bca694872f814904613b5f29fd84396b71ea",
+        "models/refined/refined_yoga_model_manifest.json": "8e80b4724e0be45363cae1b1c9498804b8cb4bbb2e70b9588f8b375682c8ef79",
+        "results/reports/refinement/completion/refined_model_artifact_registry.csv": "ce59f8d9a21f7f694bff6919a214faa9bdf0fb06e30f2056d11898bb7ad0e3a3",
+        "results/reports/refinement/completion/refinement_completion_integrity_checks.csv": "d862303cfed26fd6db167819d9797badf64a3dd9b6cf1485ce9f492e38aaeff7",
+        "results/reports/refinement/completion/refined_yoga_model_card.json": "c9fa29273203d86c34605a111a6521a899c50451a71f8adc12ba36b2512ed191",
+        "results/reports/refinement/completion/final_refined_testing_handover.json": "47400337865394b905722cbee40ea51609a7a13cd00287d69a4837e4c96b9149"
+    },
+    "source_code_sha256": {
+        "src/refined_model_registry.py": "b0cc4dc4a7adf31686aa3dfedf85276c5fa9eb57770763d7638c8ea22e51ebe7",
+        "src/finalize_model_refinement.py": "2a1b4f73844d3bbab27eb40710f052969f80402d9d98df4bcabc8f9c2cacc104"
+    },
+    "handover_sha256": "47400337865394b905722cbee40ea51609a7a13cd00287d69a4837e4c96b9149",
+    "wall_time_seconds": 0.6790290999924764,
+    "phase_12_9_7_completed": true,
+    "ready_for_phase_12_9_8": true
+}

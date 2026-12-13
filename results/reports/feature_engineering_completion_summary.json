@@ -1,0 +1,187 @@
+{
+    "phase": "8.16",
+    "phase_name": "Feature Engineering Completion and Final Handover",
+    "completed_at_utc": "2026-12-12T20:04:17.003178+00:00",
+    "primary_landmark_source": "baseline_mediapipe_full",
+    "master_dataset_shape": [
+        6920,
+        254
+    ],
+    "primary_records": 6920,
+    "split_distribution": {
+        "train": 4846,
+        "validation": 1058,
+        "test": 1016
+    },
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "candidate_predictors": 250,
+    "candidate_measurements": 865000,
+    "available_measurements": 474331,
+    "missing_measurements": 390669,
+    "feature_availability_percentage": 54.83595375722543,
+    "training_candidate_measurements": 605750,
+    "training_available_measurements": 332643,
+    "training_missing_measurements": 273107,
+    "training_feature_availability_percentage": 54.914238547255465,
+    "training_images_with_zero_features": 3,
+    "training_images_with_all_features": 453,
+    "training_features_with_zero_availability": 0,
+    "tasks_verified": 6,
+    "task_datasets_verified": 18,
+    "complete_partitions_verified": 3,
+    "supporting_reports_verified": 10,
+    "task_summary": {
+        "asana": {
+            "original_records": 8476,
+            "records_with_features": 6429,
+            "record_coverage_percentage": 75.84945729117509,
+            "classes": 10,
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        },
+        "correctness": {
+            "original_records": 8984,
+            "records_with_features": 6832,
+            "record_coverage_percentage": 76.04630454140694,
+            "classes": 2,
+            "split_distribution": {
+                "train": 4785,
+                "validation": 1044,
+                "test": 1003
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        },
+        "conditioned_correctness": {
+            "original_records": 8476,
+            "records_with_features": 6429,
+            "record_coverage_percentage": 75.84945729117509,
+            "classes": 18,
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        },
+        "supervised_correctness": {
+            "original_records": 8259,
+            "records_with_features": 6286,
+            "record_coverage_percentage": 76.11090931105461,
+            "classes": 16,
+            "split_distribution": {
+                "train": 4416,
+                "validation": 955,
+                "test": 915
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        },
+        "reference": {
+            "original_records": 217,
+            "records_with_features": 143,
+            "record_coverage_percentage": 65.89861751152074,
+            "classes": 2,
+            "split_distribution": {
+                "train": 99,
+                "validation": 20,
+                "test": 24
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        },
+        "step": {
+            "original_records": 7430,
+            "records_with_features": 5689,
+            "record_coverage_percentage": 76.56796769851951,
+            "classes": 49,
+            "split_distribution": {
+                "train": 4005,
+                "validation": 858,
+                "test": 826
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "integrity_verified": true
+        }
+    },
+    "independent_features_passed": 125,
+    "independent_numerical_mismatches": 0,
+    "independent_mask_mismatches": 0,
+    "synthetic_tests_passed": 26,
+    "synthetic_tests_total": 26,
+    "independently_comparable_measurements": 474331,
+    "phase_completion_checks": {
+        "phase_8_12_generation_completed": true,
+        "phase_8_12_primary_records_preserved": true,
+        "phase_8_13_independent_validation_passed": true,
+        "phase_8_13_all_features_passed": true,
+        "phase_8_13_zero_mask_mismatches": true,
+        "phase_8_13_zero_numerical_mismatches": true,
+        "phase_8_13_all_features_comparable": true,
+        "phase_8_13_synthetic_tests_passed": true,
+        "phase_8_14_visualization_completed": true,
+        "phase_8_14_training_only_analysis": true,
+        "phase_8_14_training_measurements_verified": true,
+        "phase_8_15_coverage_validation_passed": true,
+        "phase_8_15_all_tasks_validated": true,
+        "phase_8_15_all_datasets_verified": true,
+        "phase_8_15_zero_hash_leakage": true,
+        "phase_8_15_zero_similarity_group_leakage": true,
+        "phase_8_15_all_classes_retained": true,
+        "phase_8_15_original_splits_preserved": true,
+        "phase_8_15_ready_for_completion": true
+    },
+    "phase_completion_checks_passed": 19,
+    "phase_completion_checks_total": 19,
+    "artifacts_in_inventory": 103,
+    "historically_hash_verified_artifacts": 96,
+    "artifact_inventory_total_bytes": 171360852,
+    "all_registered_artifacts_verified": true,
+    "protected_files_unchanged": true,
+    "frozen_implementations_unchanged": true,
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "all_original_task_classes_retained": true,
+    "cross_partition_hash_leakage": 0,
+    "similarity_group_leakage": 0,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "recovered_landmarks_merged": false,
+    "feature_selection_applied": false,
+    "imputation_applied": false,
+    "feature_scaling_applied": false,
+    "outlier_removal_applied": false,
+    "preprocessing_parameters_fitted": false,
+    "validation_used_for_feature_selection": false,
+    "test_used_for_feature_selection": false,
+    "primary_records_removed": 0,
+    "models_trained": 0,
+    "anatomical_accuracy_established": false,
+    "clinical_validation_completed": false,
+    "ready_for_direct_model_fitting": false,
+    "limitations_documented": 17,
+    "completion_report_generated": true,
+    "artifact_inventory_generated": true,
+    "model_preparation_handover_generated": true,
+    "output_file_sha256": {
+        "results/reports/feature_engineering_artifact_inventory.csv": "f1128f3908a611fe747b0fb178624e2fad83c375a5ce7d22f20c96cc618465d1",
+        "results/reports/model_preparation_handover.json": "5b98cc2d2e0ed1be5dc256134a61d002f3a0844084c42c6120dd4a5efd59b1e1",
+        "results/reports/feature_engineering_completion_report.md": "cebd71b0aa6f803bf0cff66f5058db498dffa9e6f61f3b97e2c3f7236018ba0f"
+    },
+    "feature_engineering_completed": true,
+    "phase_8_completed": true,
+    "ready_for_phase_9": true
+}

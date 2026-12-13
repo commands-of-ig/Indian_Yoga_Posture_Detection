@@ -1,0 +1,7 @@
+task,fold,records,similarity_groups
+asana,1,325,317
+asana,2,325,320
+asana,3,325,320
+supervised_correctness,1,318,310
+supervised_correctness,2,318,313
+supervised_correctness,3,319,314

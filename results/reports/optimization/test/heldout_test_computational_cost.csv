@@ -1,0 +1,2 @@
+asana_batch_records,asana_batch_ms,asana_ms_per_record,integrated_batch_records,integrated_batch_ms,integrated_ms_per_record,primary_inference_batches,prediction_cache_reused,maximum_threads,includes_mediapipe,includes_webcam_capture
+939,101.90270000020973,0.10852257721002101,915,61.25150001025759,0.06694153006585529,2,False,2,False,False

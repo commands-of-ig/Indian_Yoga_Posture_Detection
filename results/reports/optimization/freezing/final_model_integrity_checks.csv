@@ -1,0 +1,80 @@
+check_name,status
+Phase 12.3 summary exists,PASS
+Phase 12.3 handover exists,PASS
+Correct previous phase,PASS
+Threshold optimization completed,PASS
+Ready for Phase 12.4,PASS
+Correct handover destination,PASS
+Previous integrity checks passed,PASS
+Previous synthetic tests passed,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+Test dataset untouched,PASS
+No test-based model selection,PASS
+Models not previously frozen,PASS
+Existing hash preserved: results/reports/optimization/thresholds/threshold_optimization_handover.json,PASS
+Historical artifact integrity verified,PASS
+Calibration artifact hash verified,PASS
+Decision policy hash verified,PASS
+Policy references selected calibration,PASS
+asana: trained model hash verified,PASS
+asana: handover model matches,PASS
+asana: calibration model matches,PASS
+asana: decision policy model matches,PASS
+Existing hash preserved: models/asana/asana_candidate_SC001.joblib,PASS
+correctness: trained model hash verified,PASS
+correctness: handover model matches,PASS
+correctness: calibration model matches,PASS
+correctness: decision policy model matches,PASS
+Existing hash preserved: models/correctness/correctness_candidate_CH001.joblib,PASS
+Selected threshold configuration preserved,PASS
+Pooled correctness model preserved,PASS
+Supported asanas match,PASS
+Reference-only asanas match,PASS
+Existing hash preserved: models/optimized/probability_calibration_parameters.json,PASS
+Existing hash preserved: models/optimized/optimized_decision_policy.json,PASS
+Existing hash preserved: models/correctness/integrated_yoga_model_manifest.json,PASS
+Temperature identity preserved,PASS
+Temperature softening works,PASS
+Temperature sharpening works,PASS
+Argmax preserved,PASS
+Missing probabilities preserved,PASS
+Probability normalization preserved,PASS
+Zero probabilities preserved,PASS
+975 asana validation records,PASS
+955 correctness validation records,PASS
+Validation cache identities unique,PASS
+Validation cache identities aligned,PASS
+Validation cache split verified,PASS
+Validation cache identities unique,PASS
+Validation cache identities aligned,PASS
+Validation cache split verified,PASS
+Asana validation targets aligned,PASS
+Correctness validation targets aligned,PASS
+Historical asana predictions reproduced,PASS
+Historical integrated asana reproduced,PASS
+Historical correctness predictions reproduced,PASS
+asana: accepted classes preserved,PASS
+asana: original abstentions preserved,PASS
+integrated_asana: accepted classes preserved,PASS
+integrated_asana: original abstentions preserved,PASS
+correctness: accepted classes preserved,PASS
+correctness: original abstentions preserved,PASS
+Correctness only for supported asanas,PASS
+Minimum feature availability enforced,PASS
+Decision policy explicitly accepted,PASS
+Existing hash preserved: src/asana_inference_engine.py,PASS
+Existing hash preserved: src/correctness_inference_engine.py,PASS
+Existing hash preserved: src/integrated_yoga_inference_engine.py,PASS
+Existing hash preserved: src/decision_threshold_engine.py,PASS
+Existing hash preserved: src/probability_calibration_engine.py,PASS
+Existing hash preserved: src/model_ready_dataset.py,PASS
+Existing hash preserved: src/model_preprocessing_pipeline.py,PASS
+Existing hash preserved: src/feature_extraction_adapter.py,PASS
+All protected artifacts remain unchanged,PASS
+Frozen engine successfully reloaded,PASS
+Reloaded thresholds reproduced,PASS
+Reloaded temperatures reproduced,PASS
+Reloaded sample asana reproduced,PASS
+Reloaded sample correctness reproduced,PASS
+Reloaded feature count reproduced,PASS

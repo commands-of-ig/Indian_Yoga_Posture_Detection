@@ -1,0 +1,16 @@
+metric,folds_available,mean,std,minimum,maximum
+full_accuracy,2,0.5,0.7071067811865476,0.0,1.0
+full_balanced_accuracy,2,0.5,0.7071067811865476,0.0,1.0
+full_macro_precision,2,0.5,0.7071067811865476,0.0,1.0
+full_macro_recall,2,0.5,0.7071067811865476,0.0,1.0
+full_macro_f1,2,0.5,0.7071067811865476,0.0,1.0
+full_weighted_f1,2,0.5,0.7071067811865476,0.0,1.0
+full_matthews_correlation_coefficient,2,0.4444444444444444,0.7856742013183862,-0.1111111111111111,1.0
+covered_accuracy,2,0.5,0.7071067811865476,0.0,1.0
+covered_balanced_accuracy,2,0.5,0.7071067811865476,0.0,1.0
+covered_macro_f1,2,0.5,0.7071067811865476,0.0,1.0
+prediction_coverage,2,1.0,0.0,1.0,1.0
+abstention_rate,2,0.0,0.0,0.0,0.0
+fit_time_seconds,0,,,,
+prediction_time_seconds,0,,,,
+prediction_ms_per_covered_record,0,,,,

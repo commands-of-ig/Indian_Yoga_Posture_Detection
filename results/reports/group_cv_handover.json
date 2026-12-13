@@ -1,0 +1,68 @@
+{
+    "source_phase": "9.9",
+    "destination_phase": "9.10",
+    "cv_engine": "src/group_cross_validation_engine.py",
+    "cv_engine_sha256": "83ff160d0c3f306cd3384f82dbcb6253cec780d5945cd1cb6c6595f893a523d7",
+    "selected_configurations": {
+        "asana": {
+            "n_splits": 5,
+            "random_state": 42,
+            "training_records": 4515,
+            "similarity_groups": 3533,
+            "maximum_class_deviation": 0.16704119850187266,
+            "maximum_size_deviation": 0.018826135105204866,
+            "group_leakage": 0,
+            "all_classes_present": true,
+            "reproducibility_verified": true,
+            "assignment_path": "data/model_preparation/cross_validation/asana_fold_assignments.csv"
+        },
+        "supervised_correctness": {
+            "n_splits": 3,
+            "random_state": 42,
+            "training_records": 4416,
+            "similarity_groups": 3438,
+            "maximum_class_deviation": 0.035460992907801414,
+            "maximum_size_deviation": 0.03370786516853935,
+            "group_leakage": 0,
+            "all_classes_present": true,
+            "reproducibility_verified": true,
+            "assignment_path": "data/model_preparation/cross_validation/correctness_fold_assignments.csv"
+        }
+    },
+    "fold_assignment_paths": {
+        "asana": "data/model_preparation/cross_validation/asana_fold_assignments.csv",
+        "supervised_correctness": "data/model_preparation/cross_validation/correctness_fold_assignments.csv"
+    },
+    "fold_assignment_sha256": {
+        "asana": "f1427b0ca395d19ab6b9a388ea5900d5fcc589088261c95d6d88bed653e06082",
+        "supervised_correctness": "60c743d9797ef761dfd09145b07d3d902f9e9e38f4f930cfa22add976fcd7a47"
+    },
+    "splitter": "StratifiedGroupKFold",
+    "group_column": "similarity_group_id",
+    "fold_column": "heldout_fold",
+    "asana_stratification_column": "target",
+    "correctness_stratification_column": "task_class",
+    "correctness_conditioning_column": "asana_name",
+    "per_asana_correctness_folds_shared": true,
+    "cross_task_fold_alignment_guaranteed": false,
+    "fit_imputation_inside_cv_folds": true,
+    "fit_scaling_inside_cv_folds": true,
+    "fit_feature_selection_inside_cv_folds": true,
+    "apply_weighting_inside_cv_folds": true,
+    "apply_resampling_inside_cv_folds": true,
+    "preserve_heldout_distribution": true,
+    "preserve_original_validation_partition": true,
+    "preserve_original_test_partition": true,
+    "all_features_baseline_required": true,
+    "mask_only_baseline_required": true,
+    "geometry_only_baseline_required": true,
+    "geometry_plus_masks_required": true,
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "independent_participant_validation_required": true,
+    "cv_configuration_selected": true,
+    "final_preprocessing_policy_frozen": false,
+    "ready_for_phase_9_10": true
+}

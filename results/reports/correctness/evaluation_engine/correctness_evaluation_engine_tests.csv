@@ -1,0 +1,129 @@
+test_name,category,status
+Phase 11.1 identity,prerequisite,PASS
+Training configuration completed,prerequisite,PASS
+All previous integrity checks passed,prerequisite,PASS
+Previous protected artifacts unchanged,prerequisite,PASS
+Correct training records,prerequisite,PASS
+Correct target encoding,prerequisite,PASS
+Correct supervised asanas,prerequisite,PASS
+Correct reference-only asanas,prerequisite,PASS
+Three frozen CV folds,prerequisite,PASS
+No previous group leakage,prerequisite,PASS
+Frozen assignments preserved,prerequisite,PASS
+Fifteen global experiments,prerequisite,PASS
+Forty-five planned global CV fits,prerequisite,PASS
+No previous classifier fits,prerequisite,PASS
+No previous validation analysis,prerequisite,PASS
+No previous test analysis,prerequisite,PASS
+Correct handover destination,prerequisite,PASS
+Ready for Phase 11.2,prerequisite,PASS
+Previous protected artifact hashes verified,integrity,PASS
+Perfect: confusion matrix accounting,scenario,PASS
+Perfect: coverage accounting,scenario,PASS
+Perfect accuracy,metric,PASS
+Perfect Macro F1,metric,PASS
+Perfect Wrong recall,metric,PASS
+Perfect false acceptance,metric,PASS
+All incorrect: confusion matrix accounting,scenario,PASS
+All incorrect: coverage accounting,scenario,PASS
+All incorrect accuracy,metric,PASS
+All incorrect Macro F1,metric,PASS
+All incorrect false acceptance,metric,PASS
+All incorrect false rejection,metric,PASS
+Always Right: confusion matrix accounting,scenario,PASS
+Always Right: coverage accounting,scenario,PASS
+Always Right accuracy,metric,PASS
+Always Right Wrong recall,metric,PASS
+Always Right false acceptance,metric,PASS
+Always Wrong: confusion matrix accounting,scenario,PASS
+Always Wrong: coverage accounting,scenario,PASS
+Always Wrong accuracy,metric,PASS
+Always Wrong Wrong recall,metric,PASS
+Always Wrong false rejection,metric,PASS
+Mixed predictions: confusion matrix accounting,scenario,PASS
+Mixed predictions: coverage accounting,scenario,PASS
+Mixed confusion matrix,metric,PASS
+Accuracy matches scikit-learn,metric,PASS
+Balanced accuracy matches scikit-learn,metric,PASS
+Macro F1 matches scikit-learn,metric,PASS
+Wrong precision matches scikit-learn,metric,PASS
+Wrong recall matches scikit-learn,metric,PASS
+Partial abstention: confusion matrix accounting,scenario,PASS
+Partial abstention: coverage accounting,scenario,PASS
+Partial abstention confusion matrix,metric,PASS
+Partial abstention coverage,metric,PASS
+Partial abstention full accuracy,metric,PASS
+Partial abstention covered accuracy,metric,PASS
+Abstention reduces full Macro F1,metric,PASS
+Wrong recall includes abstentions,metric,PASS
+Wrong abstention rate,metric,PASS
+Full MCC unavailable with abstentions,metric,PASS
+All abstained: confusion matrix accounting,scenario,PASS
+All abstained: coverage accounting,scenario,PASS
+All abstained coverage,metric,PASS
+All abstained full accuracy,metric,PASS
+All abstained covered metrics unavailable,metric,PASS
+All abstained Macro F1,metric,PASS
+False acceptance and abstention: confusion matrix accounting,scenario,PASS
+False acceptance and abstention: coverage accounting,scenario,PASS
+False acceptance uses all actual Wrong records,metric,PASS
+False rejection uses all actual Right records,metric,PASS
+Wrong outcome accounting,metric,PASS
+Right outcome accounting,metric,PASS
+Single actual class: confusion matrix accounting,scenario,PASS
+Single actual class: coverage accounting,scenario,PASS
+Single-class support,metric,PASS
+Single-class balanced accuracy,metric,PASS
+Absent Right recall convention,metric,PASS
+Perfect score ranking: confusion matrix accounting,scenario,PASS
+Perfect score ranking: coverage accounting,scenario,PASS
+Perfect ROC AUC,metric,PASS
+Perfect average precision,metric,PASS
+Scores with abstention: confusion matrix accounting,scenario,PASS
+Scores with abstention: coverage accounting,scenario,PASS
+Score coverage excludes abstentions,metric,PASS
+Six covered score records,metric,PASS
+Covered ROC AUC,metric,PASS
+Per-asana evaluation: confusion matrix accounting,scenario,PASS
+Per-asana evaluation: coverage accounting,scenario,PASS
+Eight per-asana evaluation rows,metric,PASS
+Per-asana record accounting,metric,PASS
+Per-asana false acceptance,metric,PASS
+Per-asana false acceptance isolated,metric,PASS
+Reject empty evaluation arrays,input_validation,PASS
+Reject mismatched prediction length,input_validation,PASS
+Reject invalid actual class,input_validation,PASS
+Reject invalid predicted class,input_validation,PASS
+Reject fractional target,input_validation,PASS
+Reject negative feature availability,input_validation,PASS
+Reject excessive feature availability,input_validation,PASS
+Reject fractional feature availability,input_validation,PASS
+Reject missing feature availability,input_validation,PASS
+Reject invalid probability,input_validation,PASS
+Reject mismatched score length,input_validation,PASS
+Reject infinite score,input_validation,PASS
+Reject unsupported asana,input_validation,PASS
+Reject missing asana names,input_validation,PASS
+Mock inference applies abstention,mock_inference,PASS
+Only eligible records sent to estimator,mock_inference,PASS
+Single batched prediction call,mock_inference,PASS
+Single batched score call,mock_inference,PASS
+Abstained probability unavailable,mock_inference,PASS
+Right probability column correctly selected,mock_inference,PASS
+All-zero features skip classifier calls,mock_inference,PASS
+All-zero features skip score calls,mock_inference,PASS
+All-zero features return abstentions,mock_inference,PASS
+OOF complete prediction reconstruction,oof,PASS
+OOF exactly one assignment per record,oof,PASS
+OOF frozen fold identities preserved,oof,PASS
+Reject duplicate OOF assignment,input_validation,PASS
+Reject incomplete OOF predictions,input_validation,PASS
+Reject OOF frozen fold violation,input_validation,PASS
+Reject duplicate indices inside fold,input_validation,PASS
+Reject out-of-range OOF indices,input_validation,PASS
+CV Macro F1 mean,cv_aggregation,PASS
+CV sample standard deviation,cv_aggregation,PASS
+CV three-fold accounting,cv_aggregation,PASS
+Protected artifacts unchanged after tests,integrity,PASS
+Twelve synthetic scenarios completed,integrity,PASS
+Complete synthetic confusion matrices,integrity,PASS

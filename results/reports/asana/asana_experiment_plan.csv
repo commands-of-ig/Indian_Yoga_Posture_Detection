@@ -1,0 +1,10 @@
+experiment_id,phase,model_id,classifier,pipeline_id,representation,imbalance_strategy,cv_folds,purpose,status
+E001,10.3,M01,DummyClassifier,P03,masks,none,5,majority_class_baseline,pending
+E002,10.3,M02,LogisticRegression,P03,masks,none,5,missingness_only_baseline,pending
+E003,10.3,M02,LogisticRegression,P09,geometry,none,5,geometry_only_baseline,pending
+E004,10.4,M02,LogisticRegression,P05,combined,none,5,initial_classifier_comparison,pending
+E005,10.5,M03,RandomForestClassifier,P04,combined,none,5,initial_classifier_comparison,pending
+E006,10.6,M04,ExtraTreesClassifier,P04,combined,none,5,initial_classifier_comparison,pending
+E007,10.7,M05,SVC,P05,combined,none,5,initial_classifier_comparison,pending
+E008,10.8,M06,HistGradientBoostingClassifier,P01,combined,none,5,initial_classifier_comparison,pending
+E009,10.9,M07,XGBClassifier,P01,combined,none,5,initial_classifier_comparison,pending

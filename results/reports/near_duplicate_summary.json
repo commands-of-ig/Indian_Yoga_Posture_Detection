@@ -1,0 +1,20 @@
+{
+    "unique_images_analyzed": 9088,
+    "total_pairwise_comparisons": 41291328,
+    "phash_distance_threshold": 4,
+    "near_duplicate_candidate_pairs": 2933,
+    "identical_phash_pairs": 88,
+    "nonzero_distance_pairs": 2845,
+    "total_similarity_groups": 7518,
+    "singleton_groups": 6764,
+    "multi_image_groups": 754,
+    "images_in_multi_image_groups": 2324,
+    "largest_similarity_group": 259,
+    "distance_distribution": {
+        "0": 88,
+        "1": 0,
+        "2": 660,
+        "3": 0,
+        "4": 2185
+    }
+}

@@ -1,0 +1,8 @@
+phase,additional_classifier_fits,additional_calibration_fits,additional_mediapipe_inference_calls,maximum_threads,wall_time_seconds
+12.9.1,0,0,0,2,1.1956792999990284
+12.9.2,0,0,360,2,20.296442900027614
+12.9.3,0,0,0,2,0.2959699000348337
+12.9.4,0,0,0,2,2.476271999999881
+12.9.5,0,0,0,2,1.233304399996996
+12.9.6,0,0,0,2,0.8402720000012778
+12.9.7,0,0,0,2,

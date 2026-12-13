@@ -1,0 +1,3 @@
+source,representations,valid_normalization,invalid_normalization,normalization_coverage,reliable_landmark_instances,available_landmark_instances,all_numerical_checks_passed,maximum_coordinate_error,maximum_hip_center_error,maximum_unit_torso_error,maximum_reconstruction_error,maximum_distance_error,maximum_direction_error
+image,6920,6896,24,99.65317919075144,173170,172690,True,0.0,0.0,2.220446049250313e-16,2.220446049250313e-16,8.881784197001252e-16,4.440892098500626e-16
+world,6920,6902,18,99.73988439306359,173170,172857,True,0.0,0.0,3.3306690738754696e-16,2.220446049250313e-16,8.881784197001252e-16,4.440892098500626e-16

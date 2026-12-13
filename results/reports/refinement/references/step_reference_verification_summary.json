@@ -1,0 +1,89 @@
+{
+    "phase": "12.9.4",
+    "phase_name": "Step-Aware Geometric Reference Verification",
+    "created_at_utc": "2026-12-13T19:37:07.798314+00:00",
+    "development_label_records": 7204,
+    "development_feature_records": 5490,
+    "reference_training_records": 2337,
+    "reference_training_groups": 1866,
+    "reference_training_verified_step_records": 2055,
+    "validation_feature_records": 975,
+    "reference_profiles_total": 34,
+    "asana_reference_profiles": 10,
+    "step_reference_profiles": 24,
+    "reference_feature_statistics": 3912,
+    "minimum_groups_per_feature": 5,
+    "minimum_comparable_features": 10,
+    "validation_scoring_records": 2925,
+    "paired_scoreable_validation_images": 826,
+    "reference_method_metrics": {
+        "asana_reference": {
+            "evaluated_asanas": 10,
+            "auc_supported_asanas": 8,
+            "macro_asana_auc": 0.601085484954282,
+            "scored_records": 974
+        },
+        "known_step_reference": {
+            "evaluated_asanas": 10,
+            "auc_supported_asanas": 8,
+            "macro_asana_auc": 0.6298305546243622,
+            "scored_records": 826
+        },
+        "nearest_step_reference": {
+            "evaluated_asanas": 10,
+            "auc_supported_asanas": 8,
+            "macro_asana_auc": 0.6276120886357932,
+            "scored_records": 974
+        }
+    },
+    "nearest_step_agreement_records": 857,
+    "nearest_step_agreement_rate": 0.5379229871645275,
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "synthetic_tests_passed": 8,
+    "additional_classifier_fits": 0,
+    "additional_calibration_fits": 0,
+    "additional_classifier_inference_calls": 0,
+    "additional_mediapipe_inference_calls": 0,
+    "test_records_used_for_refinement": 0,
+    "maximum_threads": 2,
+    "frozen_deployment_artifacts_unchanged": true,
+    "true_asana_used_for_reference_evaluation": true,
+    "correctness_threshold_selected": false,
+    "reference_policy_deployed": false,
+    "independent_subject_evaluation_completed": false,
+    "clinical_safety_validated": false,
+    "integrity_checks_total": 61,
+    "integrity_checks_passed": 61,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "output_artifact_sha256": {
+        "results/reports/refinement/references/geometric_reference_support.csv": "b4c2e541262f1a04c7e761323d297a77857af27c7d867d27830dafe67fa96924",
+        "results/reports/refinement/references/geometric_score_coverage.csv": "9a276ac8fe42f176770a9f13d73534b4afc965292e6ecf42ad056ba4d2a0b136",
+        "results/reports/refinement/references/nearest_step_agreement.csv": "477c0fa62f560ca17762321edc470490de2a0479bcc81164c2098a8f5030c2dd",
+        "results/reports/refinement/references/paired_reference_discrimination.csv": "623fe08f810deabb10847290bcaff62ced1287b7ed4ae9de6e9920740bc360b6",
+        "results/reports/refinement/references/reference_dataset_coverage.csv": "4be4939601db67babd2fa7ce168fd5922c8890c0aed46c1a7a9a7c2b9af319ed",
+        "results/reports/refinement/references/reference_discrimination_by_asana.csv": "b700abfb00abbf1142a84f02e9b64d8993bdc209a00c5a04ca49f355692a4e77",
+        "results/reports/refinement/references/reference_method_comparison.csv": "c226520200f09de19ab4ab4bda95378a5d4ee08a717e4dc01389bc7e2db1b76d",
+        "results/reports/refinement/references/reference_only_asana_coverage.csv": "bda7d36d0d473b6b0b35d7e1e0604e936cd0692caa2b22b1f4013befa4a8c53f",
+        "results/reports/refinement/references/reference_verification_integrity.csv": "37b7ce076b3eea5288809661f106d551a2b8acd132e4e26eace5a7ed0ab34403",
+        "results/reports/refinement/references/right_wrong_deviation_distribution.csv": "73b8f32e2e7a24a9d92ac45ca31b0e11fa51e5ac1a6e4d27f1474a9248a08b5f",
+        "models/refined/step_geometric_reference_profiles.csv": "16458ab9ee7d25f632e826ab286c41c4e4a33c9b12fd752c7ab2579ddc6ffe4a",
+        "data/model_refinement/references/validation_geometric_reference_scores.csv": "cf6485dac57c248a6abbaccc97b05c19cd2b42a7315339d3438343555c42f3d1",
+        "models/refined/provisional_step_reference_policy.json": "000c5a84d116fa7d38692f8f1ef2d507828d21ef95bc044e21b6fa044343f258"
+    },
+    "handover_sha256": "7c0b8f0507ca8d7ca22d54aa4d4969bfe826f6840595c4b4d983ee895b1b0049",
+    "source_code_sha256": {
+        "src/step_reference_engine.py": "e8bb3d1ba3458ec815f2896931f8127a39cf241855c6fdc3f5756f4d866470e0",
+        "src/evaluate_step_references.py": "ce58638f3c65aed032c96c8cd2f2c951628ef531955ddbfadbfd836158176760"
+    },
+    "wall_time_seconds": 2.476271999999881,
+    "phase_12_9_4_completed": true,
+    "ready_for_phase_12_9_5": true
+}

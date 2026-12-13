@@ -1,0 +1,86 @@
+check_name,status
+Correct previous phase,PASS
+Phase 11 completed,PASS
+Eight completed subphases,PASS
+Ready for Phase 12.1,PASS
+Correct handover destination,PASS
+All historical integrity checks passed,PASS
+Protected artifacts unchanged,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+Global correctness model preserved,PASS
+Webcam smoke test passed,PASS
+No webcam accuracy claim,PASS
+Test records remain untouched,PASS
+Final models not yet frozen,PASS
+No test-based model selection,PASS
+Probability calibration pending,PASS
+Historical artifact registry verified,PASS
+Expected threshold grid size,PASS
+Unique threshold candidate identities,PASS
+Asana candidate SC001 loaded,PASS
+Correctness candidate CH001 loaded,PASS
+Pooled correctness model preserved,PASS
+Frozen predictor schema preserved,PASS
+Asana target ordering preserved,PASS
+Correctness target ordering preserved,PASS
+Reference-only policy preserved,PASS
+asana: correct validation size,PASS
+asana: frozen predictor dimensions,PASS
+asana: aligned target records,PASS
+asana: aligned metadata,PASS
+asana: aligned similarity groups,PASS
+asana: validation records only,PASS
+asana: unique image identities,PASS
+asana: binary availability masks,PASS
+asana: no infinite predictors,PASS
+asana: feature-mask consistency,PASS
+asana: available feature counts reproduced,PASS
+supervised_correctness: correct validation size,PASS
+supervised_correctness: frozen predictor dimensions,PASS
+supervised_correctness: aligned target records,PASS
+supervised_correctness: aligned metadata,PASS
+supervised_correctness: aligned similarity groups,PASS
+supervised_correctness: validation records only,PASS
+supervised_correctness: unique image identities,PASS
+supervised_correctness: binary availability masks,PASS
+supervised_correctness: no infinite predictors,PASS
+supervised_correctness: feature-mask consistency,PASS
+supervised_correctness: available feature counts reproduced,PASS
+Asana validation: probability matrix dimensions,PASS
+Asana validation: eligible probabilities finite,PASS
+Asana validation: eligible probabilities bounded,PASS
+Asana validation: probability normalization,PASS
+Asana validation: abstention probabilities unavailable,PASS
+Asana validation: argmax predictions reproduced,PASS
+Integrated asana validation: probability matrix dimensions,PASS
+Integrated asana validation: eligible probabilities finite,PASS
+Integrated asana validation: eligible probabilities bounded,PASS
+Integrated asana validation: probability normalization,PASS
+Integrated asana validation: abstention probabilities unavailable,PASS
+Integrated asana validation: argmax predictions reproduced,PASS
+Correctness validation: probability matrix dimensions,PASS
+Correctness validation: eligible probabilities finite,PASS
+Correctness validation: eligible probabilities bounded,PASS
+Correctness validation: probability normalization,PASS
+Correctness validation: abstention probabilities unavailable,PASS
+Correctness validation: argmax predictions reproduced,PASS
+All correctness validation records aligned with asana validation,PASS
+Shared similarity group identities preserved,PASS
+Shared actual asana labels reproduced,PASS
+Shared asana predictions reproduced,PASS
+Shared asana probabilities reproduced,PASS
+Historical metric reproduced: asana_validation_accuracy,PASS
+Historical metric reproduced: asana_validation_macro_f1,PASS
+Historical metric reproduced: asana_validation_balanced_accuracy,PASS
+Historical metric reproduced: correctness_validation_accuracy,PASS
+Historical metric reproduced: correctness_validation_macro_f1,PASS
+Historical metric reproduced: correctness_validation_balanced_accuracy,PASS
+Historical metric reproduced: correctness_validation_false_acceptance_rate,PASS
+Historical metric reproduced: joint_validation_accuracy,PASS
+Historical correctness records aligned,PASS
+Historical asana predictions reproduced,PASS
+Historical correctness predictions reproduced,PASS
+Historical correctness scores reproduced,PASS
+Webcam feature mean reproduced,PASS
+Historical artifacts remain unchanged,PASS

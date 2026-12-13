@@ -1,0 +1,226 @@
+{
+    "phase": "11.4",
+    "roadmap_version": "optimized_8_subphases",
+    "task": "supervised_correctness",
+    "conditioning_mode": "pooled",
+    "experiments": [
+        {
+            "experiment_id": "CL001",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P09",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Regularized geometry-only Logistic Regression",
+            "parameters": {
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null,
+                "C": 0.1
+            }
+        },
+        {
+            "experiment_id": "CL002",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P05",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Combined geometry and mask Logistic Regression",
+            "parameters": {
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null,
+                "C": 1.0
+            }
+        },
+        {
+            "experiment_id": "CE001",
+            "classifier_family": "ET",
+            "classifier_name": "Extra Trees",
+            "pipeline_id": "P04",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Lightweight Extra Trees classifier",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 15,
+                "min_samples_split": 2,
+                "min_samples_leaf": 3,
+                "max_features": "sqrt",
+                "criterion": "gini",
+                "bootstrap": false,
+                "class_weight": null,
+                "random_state": 42,
+                "n_jobs": 2
+            }
+        },
+        {
+            "experiment_id": "CH001",
+            "classifier_family": "HGB",
+            "classifier_name": "Histogram Gradient Boosting",
+            "pipeline_id": "P02",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Geometry-only HGB with native missing values",
+            "parameters": {
+                "loss": "log_loss",
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "max_depth": null,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false,
+                "random_state": 42
+            }
+        },
+        {
+            "experiment_id": "CH002",
+            "classifier_family": "HGB",
+            "classifier_name": "Histogram Gradient Boosting",
+            "pipeline_id": "P01",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Combined-feature HGB with native missing values",
+            "parameters": {
+                "loss": "log_loss",
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "max_depth": null,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false,
+                "random_state": 42
+            }
+        },
+        {
+            "experiment_id": "CX001",
+            "classifier_family": "XGB",
+            "classifier_name": "XGBoost",
+            "pipeline_id": "P01",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Lightweight binary XGBoost classifier",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 4,
+                "learning_rate": 0.1,
+                "subsample": 0.9,
+                "colsample_bytree": 0.9,
+                "min_child_weight": 1,
+                "gamma": 0.0,
+                "reg_alpha": 0.0,
+                "reg_lambda": 1.0,
+                "max_bin": 64,
+                "tree_method": "hist",
+                "device": "cpu",
+                "objective": "binary:logistic",
+                "eval_metric": "logloss",
+                "random_state": 42,
+                "n_jobs": 2,
+                "verbosity": 0
+            }
+        }
+    ],
+    "experiment_count": 6,
+    "eligible_experiment_count": 6,
+    "cv_folds": 3,
+    "classifier_fits": 18,
+    "baseline_reused": "CB003",
+    "baseline_retrained": false,
+    "conditioning_candidates": [
+        {
+            "experiment_id": "CH001",
+            "classifier_family": "HGB",
+            "configuration": {
+                "experiment_id": "CH001",
+                "classifier_family": "HGB",
+                "classifier_name": "Histogram Gradient Boosting",
+                "pipeline_id": "P02",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Geometry-only HGB with native missing values",
+                "parameters": {
+                    "loss": "log_loss",
+                    "learning_rate": 0.1,
+                    "max_iter": 100,
+                    "max_leaf_nodes": 15,
+                    "max_depth": null,
+                    "min_samples_leaf": 20,
+                    "l2_regularization": 1.0,
+                    "max_bins": 64,
+                    "early_stopping": false,
+                    "random_state": 42
+                }
+            },
+            "cv_macro_f1_mean": 0.6855768219769308,
+            "cv_balanced_accuracy_mean": 0.6857426617775486
+        },
+        {
+            "experiment_id": "CX001",
+            "classifier_family": "XGB",
+            "configuration": {
+                "experiment_id": "CX001",
+                "classifier_family": "XGB",
+                "classifier_name": "XGBoost",
+                "pipeline_id": "P01",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Lightweight binary XGBoost classifier",
+                "parameters": {
+                    "n_estimators": 100,
+                    "max_depth": 4,
+                    "learning_rate": 0.1,
+                    "subsample": 0.9,
+                    "colsample_bytree": 0.9,
+                    "min_child_weight": 1,
+                    "gamma": 0.0,
+                    "reg_alpha": 0.0,
+                    "reg_lambda": 1.0,
+                    "max_bin": 64,
+                    "tree_method": "hist",
+                    "device": "cpu",
+                    "objective": "binary:logistic",
+                    "eval_metric": "logloss",
+                    "random_state": 42,
+                    "n_jobs": 2,
+                    "verbosity": 0
+                }
+            },
+            "cv_macro_f1_mean": 0.6824308561108502,
+            "cv_balanced_accuracy_mean": 0.6826998369887055
+        }
+    ],
+    "checkpoint_sha256": {
+        "results/checkpoints/correctness/classifier_comparison/CL001_fold_1.json": "ec70f13bf1db631e541b4d634d9757484de25c7fd4b228144ff9d6906285e4a2",
+        "results/checkpoints/correctness/classifier_comparison/CL001_fold_2.json": "53ec88b00a8af8f3804c012f59e086f587313a95a3360fab98738812f073ac81",
+        "results/checkpoints/correctness/classifier_comparison/CL001_fold_3.json": "7536de0ee39882bce508179fcf24895185dce9e34968257ac77548b58a007800",
+        "results/checkpoints/correctness/classifier_comparison/CL002_fold_1.json": "fdb006063965ec2e9197a619a09b39857f811647d6377fe265eccdd64536af9a",
+        "results/checkpoints/correctness/classifier_comparison/CL002_fold_2.json": "0621d47a61c2c49dd3effa6ff5053b741a16af3859c9b00e98e5f35f673d3f83",
+        "results/checkpoints/correctness/classifier_comparison/CL002_fold_3.json": "9e27679983f7254f59237ab8c2ec9b17ddd166c70baee0d32639db0ad2247b3f",
+        "results/checkpoints/correctness/classifier_comparison/CE001_fold_1.json": "63cb8cf1e78c26fa067e9c0794c13ef4322a6c06b4e7c5652028dd0a88c3deb1",
+        "results/checkpoints/correctness/classifier_comparison/CE001_fold_2.json": "548ed4599df837b72cbc342b21133bd275b413f5b8647aaf0577ec49e4b7c1f2",
+        "results/checkpoints/correctness/classifier_comparison/CE001_fold_3.json": "9e004d1755e51b5348c2e156343ed697ea8ef39b5054156d688d815d70251c10",
+        "results/checkpoints/correctness/classifier_comparison/CH001_fold_1.json": "565d154782e1b570e930685205b04b24a43aae5f4e32e5f9ddcf9e9bef0cfa43",
+        "results/checkpoints/correctness/classifier_comparison/CH001_fold_2.json": "9b7baf5b051314e3676e38c8483508d579392f284324ea8dd01f18a9648b3cbf",
+        "results/checkpoints/correctness/classifier_comparison/CH001_fold_3.json": "0961831d5fd018a3dfc3268f633e478be1957702effd013fab13af26f0d79c4f",
+        "results/checkpoints/correctness/classifier_comparison/CH002_fold_1.json": "66387d4a76c472cea4bca2ff3d8f4035f2bdbac622c953cd292b598a899761e1",
+        "results/checkpoints/correctness/classifier_comparison/CH002_fold_2.json": "24093ee19a102dc0416cfcdbf1023fcdccd2b2384aa586728436074ab62c1546",
+        "results/checkpoints/correctness/classifier_comparison/CH002_fold_3.json": "0592f0769c43e2aa77750925140c475cb3b9346c873eda639b003d1e953bc1a7",
+        "results/checkpoints/correctness/classifier_comparison/CX001_fold_1.json": "f7a129e354954369395964fbf9e6b791b9ee0a93889b6c2c80f25cf9cb1c3ca3",
+        "results/checkpoints/correctness/classifier_comparison/CX001_fold_2.json": "a96b8562e1369bdd05203073ba4c58ab1afdfec757df4d9382713ded0437bf28",
+        "results/checkpoints/correctness/classifier_comparison/CX001_fold_3.json": "706227149940733cb35aba59748f5a6f9ab7ac2e62c407d3750f9e00f39fecf7"
+    },
+    "validation_records_analyzed": 0,
+    "test_records_analyzed": 0
+}

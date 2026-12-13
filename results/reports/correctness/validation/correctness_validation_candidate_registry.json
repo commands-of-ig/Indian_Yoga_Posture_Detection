@@ -1,0 +1,74 @@
+{
+    "phase": "11.6",
+    "candidates": {
+        "CH001": {
+            "configuration": {
+                "experiment_id": "CH001",
+                "classifier_family": "HGB",
+                "classifier_name": "Histogram Gradient Boosting",
+                "pipeline_id": "P02",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Geometry-only HGB with native missing values",
+                "parameters": {
+                    "loss": "log_loss",
+                    "learning_rate": 0.1,
+                    "max_iter": 100,
+                    "max_leaf_nodes": 15,
+                    "max_depth": null,
+                    "min_samples_leaf": 20,
+                    "l2_regularization": 1.0,
+                    "max_bins": 64,
+                    "early_stopping": false,
+                    "random_state": 42
+                }
+            },
+            "conditioning_mode": "pooled",
+            "checkpoint_path": "results/checkpoints/correctness/validation/CH001_validation_candidate.joblib",
+            "checkpoint_sha256": "88d91311d1cd4a7dabf75afce4ed3f837ba3a1167862ff4f9b553e85e9cec6e3",
+            "checkpoint_metadata_path": "results/checkpoints/correctness/validation/CH001_validation_candidate.json",
+            "checkpoint_metadata_sha256": "2d90aacc556ce591fc53bd7d7a89d98addc9ea5050359408b0b267d36ba6ce23"
+        },
+        "CC001": {
+            "configuration": {
+                "experiment_id": "CC001",
+                "classifier_family": "HGB",
+                "classifier_name": "Histogram Gradient Boosting",
+                "pipeline_id": "P02",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Geometry-only HGB with native missing values",
+                "parameters": {
+                    "loss": "log_loss",
+                    "learning_rate": 0.1,
+                    "max_iter": 100,
+                    "max_leaf_nodes": 15,
+                    "max_depth": null,
+                    "min_samples_leaf": 20,
+                    "l2_regularization": 1.0,
+                    "max_bins": 64,
+                    "early_stopping": false,
+                    "random_state": 42
+                },
+                "parent_experiment_id": "CH001",
+                "conditioning_mode": "one_hot_asana",
+                "conditioning_source": "ground_truth",
+                "conditioning_features": 8
+            },
+            "conditioning_mode": "one_hot_asana",
+            "checkpoint_path": "results/checkpoints/correctness/validation/CC001_validation_candidate.joblib",
+            "checkpoint_sha256": "0c8f3321a290e93c5d000da3e8d255decf5eef2bf09e281720db9718dd9bb13a",
+            "checkpoint_metadata_path": "results/checkpoints/correctness/validation/CC001_validation_candidate.json",
+            "checkpoint_metadata_sha256": "5b6b2a157d446be1d636ead83d1a9f6f2748aaa9f29c5bd28dd98de72184480d"
+        }
+    },
+    "selected_candidate_id": "CH001",
+    "selected_scenario_id": "GLOBAL_DEPLOYMENT",
+    "checkpoint_sha256": {
+        "results/checkpoints/correctness/validation/CH001_validation_candidate.joblib": "88d91311d1cd4a7dabf75afce4ed3f837ba3a1167862ff4f9b553e85e9cec6e3",
+        "results/checkpoints/correctness/validation/CH001_validation_candidate.json": "2d90aacc556ce591fc53bd7d7a89d98addc9ea5050359408b0b267d36ba6ce23",
+        "results/checkpoints/correctness/validation/CC001_validation_candidate.joblib": "0c8f3321a290e93c5d000da3e8d255decf5eef2bf09e281720db9718dd9bb13a",
+        "results/checkpoints/correctness/validation/CC001_validation_candidate.json": "5b6b2a157d446be1d636ead83d1a9f6f2748aaa9f29c5bd28dd98de72184480d"
+    },
+    "final_model_frozen": false
+}

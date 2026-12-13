@@ -1,0 +1,68 @@
+check_name,status
+Previous phase identity,PASS
+Evaluation engine validated,PASS
+All previous checks passed,PASS
+Protected artifacts unchanged,PASS
+Frozen CV assignments preserved,PASS
+OOF collector validated,PASS
+Correctness target encoding,PASS
+Correctness training records,PASS
+Three frozen CV folds,PASS
+Correct handover destination,PASS
+Three baseline experiments,PASS
+Nine planned baseline CV fits,PASS
+No previous classifier training,PASS
+No previous validation analysis,PASS
+No previous test analysis,PASS
+Ready for Phase 11.3,PASS
+Frozen configuration hash verified,PASS
+CB001: registered experiment,PASS
+CB001: frozen pipeline_id,PASS
+CB001: frozen imbalance_strategy,PASS
+CB001: frozen diagnostic_only,PASS
+CB001: frozen strategy,PASS
+CB002: registered experiment,PASS
+CB002: frozen pipeline_id,PASS
+CB002: frozen imbalance_strategy,PASS
+CB002: frozen diagnostic_only,PASS
+CB002: frozen C,PASS
+CB002: frozen max_iter,PASS
+CB003: registered experiment,PASS
+CB003: frozen pipeline_id,PASS
+CB003: frozen imbalance_strategy,PASS
+CB003: frozen diagnostic_only,PASS
+CB003: frozen C,PASS
+CB003: frozen max_iter,PASS
+Protected artifact registry verified,PASS
+Training dataset dimensions,PASS
+Correctness class distribution,PASS
+Frozen similarity group count,PASS
+Three zero-feature records,PASS
+Three completed experiments,PASS
+Nine completed CV folds,PASS
+Unique experiment-fold combinations,PASS
+Nine historical classifier fits,PASS
+Complete OOF predictions,PASS
+Unique experiment-image predictions,PASS
+One OOF assignment per record,PASS
+All baseline models use 125 predictors,PASS
+Two diagnostic experiments,PASS
+One eligible geometric baseline,PASS
+Complete per-asana OOF metrics,PASS
+Complete per-class OOF metrics,PASS
+Complete confusion matrix cells,PASS
+CB001: complete OOF cohort,PASS
+CB001: three abstentions,PASS
+CB001: zero-feature gating,PASS
+CB001: matrix accounting,PASS
+CB002: complete OOF cohort,PASS
+CB002: three abstentions,PASS
+CB002: zero-feature gating,PASS
+CB002: matrix accounting,PASS
+CB003: complete OOF cohort,PASS
+CB003: three abstentions,PASS
+CB003: zero-feature gating,PASS
+CB003: matrix accounting,PASS
+Completed or resumed fold accounting,PASS
+Preprocessing fit budget respected,PASS
+Protected artifacts remain unchanged,PASS

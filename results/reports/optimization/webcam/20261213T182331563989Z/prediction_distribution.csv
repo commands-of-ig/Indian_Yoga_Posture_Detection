@@ -1,0 +1,26 @@
+task,policy,prediction,records
+asana,base,Uncertain,582
+asana,base,Ardhakati Chakrasana,476
+asana,base,Kati Chakrasana,231
+asana,base,Tadasana,229
+asana,base,Parvatasana,95
+asana,base,Anantasana,63
+asana,base,Marjariasana,5
+asana,base,Viparita Karani,4
+asana,base,Bhujangasana,2
+asana,optimized,Uncertain,582
+asana,optimized,Ardhakati Chakrasana,476
+asana,optimized,Kati Chakrasana,231
+asana,optimized,Tadasana,229
+asana,optimized,Parvatasana,95
+asana,optimized,Anantasana,63
+asana,optimized,Marjariasana,5
+asana,optimized,Viparita Karani,4
+asana,optimized,Bhujangasana,2
+correctness,base,Wrong,621
+correctness,base,Unavailable,586
+correctness,base,Right,480
+correctness,optimized,Wrong,621
+correctness,optimized,Uncertain,585
+correctness,optimized,Unavailable,243
+correctness,optimized,Right,238

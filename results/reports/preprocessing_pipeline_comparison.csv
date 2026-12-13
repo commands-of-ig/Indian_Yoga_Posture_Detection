@@ -1,0 +1,13 @@
+pipeline_id,representation,missing_strategy,scaling_strategy,top_k,requires_native_nan_support,experiments,minimum_output_predictors,maximum_output_predictors,mean_output_geometry_features,mean_output_availability_masks,maximum_all_missing_fitting_features,total_evaluation_nan_values,successful_experiments,validation_success_percentage
+P01,combined,native,none,,True,32,250,250,125.0,125.0,0,763444,32,100.0
+P02,geometry,native,none,,True,32,125,125,125.0,0.0,0,763444,32,100.0
+P03,masks,native,none,,False,32,125,125,0.0,125.0,0,0,32,100.0
+P04,combined,median,none,,False,32,250,250,125.0,125.0,0,0,32,100.0
+P05,combined,median,standard,,False,32,250,250,125.0,125.0,0,0,32,100.0
+P06,combined,median,robust,,False,32,250,250,125.0,125.0,0,0,32,100.0
+P07,combined,median,minmax,,False,32,250,250,125.0,125.0,0,0,32,100.0
+P08,combined,mean,standard,,False,32,250,250,125.0,125.0,0,0,32,100.0
+P09,geometry,median,standard,,False,32,125,125,125.0,0.0,0,0,32,100.0
+P10,geometry,median,robust,,False,32,125,125,125.0,0.0,0,0,32,100.0
+P11,combined,median,standard,100.0,False,32,100,100,47.5625,52.4375,0,0,32,100.0
+P12,combined,median,standard,50.0,False,32,50,50,25.3125,24.6875,0,0,32,100.0

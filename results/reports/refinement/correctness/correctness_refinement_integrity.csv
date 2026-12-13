@@ -1,0 +1,64 @@
+check,passed
+Previous reference phase completed,True
+Correctness refinement handover available,True
+Handover integrity verified,True
+Previous phase excluded test refinement,True
+Frozen artifact registry available,True
+Frozen artifact verified: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact verified: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact verified: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact verified: models/optimized/optimized_decision_policy.json,True
+Reference artifact verified: results/reports/refinement/references/geometric_reference_support.csv,True
+Reference artifact verified: results/reports/refinement/references/geometric_score_coverage.csv,True
+Reference artifact verified: results/reports/refinement/references/nearest_step_agreement.csv,True
+Reference artifact verified: results/reports/refinement/references/paired_reference_discrimination.csv,True
+Reference artifact verified: results/reports/refinement/references/reference_dataset_coverage.csv,True
+Reference artifact verified: results/reports/refinement/references/reference_discrimination_by_asana.csv,True
+Reference artifact verified: results/reports/refinement/references/reference_method_comparison.csv,True
+Reference artifact verified: results/reports/refinement/references/reference_only_asana_coverage.csv,True
+Reference artifact verified: results/reports/refinement/references/reference_verification_integrity.csv,True
+Reference artifact verified: results/reports/refinement/references/right_wrong_deviation_distribution.csv,True
+Reference artifact verified: models/refined/step_geometric_reference_profiles.csv,True
+Reference artifact verified: data/model_refinement/references/validation_geometric_reference_scores.csv,True
+Reference artifact verified: models/refined/provisional_step_reference_policy.json,True
+Synthetic refinement tests passed,True
+Original argmax preservation verified,True
+Asana class encoding compatible,True
+Cache identifiers unique,True
+Master identifiers unique,True
+Master groups isolated,True
+Cache contains validation records only,True
+Feature counts valid,True
+Actual correctness labels valid,True
+Unsupported predicted asanas abstained,True
+All cache records retained,True
+Reference profiles available,True
+Cached features available,True
+Feature identifiers unique,True
+All prediction records preserved,True
+Available feature masks valid,True
+Cached feature counts agree,True
+All validation predictions scored or retained,True
+Available deviation scores finite,True
+Selection and assessment groups disjoint,True
+Both partitions contain Right and Wrong,True
+Refinement never changes Right to Wrong,True
+Refinement never creates new Right decisions,True
+Unsupported asanas remain uncertain,True
+Frozen artifact unchanged: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact unchanged: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact unchanged: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact unchanged: models/optimized/optimized_decision_policy.json,True
+Reference artifact unchanged: results/reports/refinement/references/geometric_reference_support.csv,True
+Reference artifact unchanged: results/reports/refinement/references/geometric_score_coverage.csv,True
+Reference artifact unchanged: results/reports/refinement/references/nearest_step_agreement.csv,True
+Reference artifact unchanged: results/reports/refinement/references/paired_reference_discrimination.csv,True
+Reference artifact unchanged: results/reports/refinement/references/reference_dataset_coverage.csv,True
+Reference artifact unchanged: results/reports/refinement/references/reference_discrimination_by_asana.csv,True
+Reference artifact unchanged: results/reports/refinement/references/reference_method_comparison.csv,True
+Reference artifact unchanged: results/reports/refinement/references/reference_only_asana_coverage.csv,True
+Reference artifact unchanged: results/reports/refinement/references/reference_verification_integrity.csv,True
+Reference artifact unchanged: results/reports/refinement/references/right_wrong_deviation_distribution.csv,True
+Reference artifact unchanged: models/refined/step_geometric_reference_profiles.csv,True
+Reference artifact unchanged: data/model_refinement/references/validation_geometric_reference_scores.csv,True
+Reference artifact unchanged: models/refined/provisional_step_reference_policy.json,True

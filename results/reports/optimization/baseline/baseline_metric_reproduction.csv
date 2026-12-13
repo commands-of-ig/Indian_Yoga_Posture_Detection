@@ -1,0 +1,9 @@
+metric,historical_value,reproduced_value,absolute_difference,status
+asana_validation_accuracy,0.8646153846153846,0.8646153846153846,0.0,PASS
+asana_validation_macro_f1,0.7708836644170617,0.7708836644170617,0.0,PASS
+asana_validation_balanced_accuracy,0.7439338234472532,0.7439338234472532,0.0,PASS
+correctness_validation_accuracy,0.7214659685863875,0.7214659685863875,0.0,PASS
+correctness_validation_macro_f1,0.7213304074123332,0.7213304074123332,0.0,PASS
+correctness_validation_balanced_accuracy,0.7197448594356354,0.7197448594356354,0.0,PASS
+correctness_validation_false_acceptance_rate,0.3369330453563715,0.3369330453563715,0.0,PASS
+joint_validation_accuracy,0.6450261780104712,0.6450261780104712,0.0,PASS

@@ -1,0 +1,29 @@
+task,analysis_scope,class_label,records,percentage,similarity_groups,scope_records,imbalance_ratio
+asana,overall,Anantasana,354,7.840531561461795,321,4515,35.0
+asana,overall,Ardhakati Chakrasana,534,11.827242524916944,219,4515,35.0
+asana,overall,Bhujangasana,410,9.080841638981173,362,4515,35.0
+asana,overall,Kati Chakrasana,287,6.3565891472868215,177,4515,35.0
+asana,overall,Marjariasana,793,17.563676633444075,718,4515,35.0
+asana,overall,Parvatasana,1470,32.55813953488372,1101,4515,35.0
+asana,overall,Sarvangasana,42,0.9302325581395349,40,4515,35.0
+asana,overall,Tadasana,489,10.830564784053157,461,4515,35.0
+asana,overall,Vajrasana,79,1.7497231450719821,79,4515,35.0
+asana,overall,Viparita Karani,57,1.2624584717607974,55,4515,35.0
+supervised_correctness,overall,Right,2238,50.67934782608695,1771,4416,1.0275482093663912
+supervised_correctness,overall,Wrong,2178,49.32065217391305,1713,4416,1.0275482093663912
+supervised_correctness,Anantasana,Right,167,47.175141242937855,152,354,1.1197604790419162
+supervised_correctness,Anantasana,Wrong,187,52.824858757062145,173,354,1.1197604790419162
+supervised_correctness,Ardhakati Chakrasana,Right,282,52.80898876404494,124,534,1.119047619047619
+supervised_correctness,Ardhakati Chakrasana,Wrong,252,47.19101123595505,101,534,1.119047619047619
+supervised_correctness,Bhujangasana,Right,228,55.60975609756098,198,410,1.2527472527472527
+supervised_correctness,Bhujangasana,Wrong,182,44.390243902439025,165,410,1.2527472527472527
+supervised_correctness,Kati Chakrasana,Right,156,54.35540069686411,116,287,1.1908396946564885
+supervised_correctness,Kati Chakrasana,Wrong,131,45.64459930313589,68,287,1.1908396946564885
+supervised_correctness,Marjariasana,Right,410,51.70239596469105,373,793,1.0704960835509139
+supervised_correctness,Marjariasana,Wrong,383,48.29760403530896,357,793,1.0704960835509139
+supervised_correctness,Parvatasana,Right,693,47.14285714285714,519,1470,1.121212121212121
+supervised_correctness,Parvatasana,Wrong,777,52.85714285714286,595,1470,1.121212121212121
+supervised_correctness,Tadasana,Right,269,55.010224948875255,256,489,1.2227272727272727
+supervised_correctness,Tadasana,Wrong,220,44.989775051124745,208,489,1.2227272727272727
+supervised_correctness,Vajrasana,Right,33,41.77215189873418,33,79,1.393939393939394
+supervised_correctness,Vajrasana,Wrong,46,58.22784810126582,46,79,1.393939393939394

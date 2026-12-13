@@ -1,0 +1,76 @@
+{
+    "phase": "8.12",
+    "phase_name": "Complete Feature Dataset Generation",
+    "primary_landmark_source": "baseline_mediapipe_full",
+    "primary_images_processed": 6920,
+    "primary_images_retained": 6920,
+    "split_distribution": {
+        "train": 4846,
+        "validation": 1058,
+        "test": 1016
+    },
+    "master_dataset_shape": [
+        6920,
+        254
+    ],
+    "partition_shapes": {
+        "train": [
+            4846,
+            254
+        ],
+        "validation": [
+            1058,
+            254
+        ],
+        "test": [
+            1016,
+            254
+        ]
+    },
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "candidate_predictors": 250,
+    "candidate_geometric_measurements": 865000,
+    "available_measurements": 474331,
+    "missing_measurements": 390669,
+    "feature_availability_percentage": 54.83595375722543,
+    "duplicate_output_hashes": 0,
+    "similarity_group_leakage": 0,
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "frozen_feature_order_preserved": true,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "protected_input_files_unchanged": true,
+    "protected_input_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "unified_training_features": "1aa259ad73e6500a9a93873e6b8af9e24c8007e809950161df4a5623c3542dc8"
+    },
+    "feature_adapter_sha256": "d357f9815cce630f942829575c8e9456e41da384d731c5435e146040c6bfc304",
+    "output_file_sha256": {
+        "complete_dataset": "192fb6f4a4320c1830f88e0330f77e84aa717a606022432cc7a5cb4344dedb74",
+        "train": "1aa259ad73e6500a9a93873e6b8af9e24c8007e809950161df4a5623c3542dc8",
+        "validation": "2de55abd0ca2405d17ae2983468425a06603488b1b0d6931a16a8f0e64c36e0f",
+        "test": "0e9d7067ab5635cf750ca2de602160ffa0ef2552e9f2fcb8038a2882e976fea5"
+    },
+    "serialized_datasets_verified": 4,
+    "feature_selection_applied": false,
+    "imputation_applied": false,
+    "feature_scaling_applied": false,
+    "preprocessing_parameters_fitted": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "recovered_landmarks_merged": false,
+    "validation_used_for_feature_selection": false,
+    "test_used_for_feature_selection": false,
+    "anatomical_accuracy_established": false,
+    "training_pilot_records_verified": 4846,
+    "training_pilot_mask_mismatches": 0,
+    "maximum_training_pilot_error": 0.0,
+    "training_pilot_tolerance": 1e-08,
+    "training_pilot_consistency_passed": true,
+    "complete_feature_generation_completed": true,
+    "ready_for_independent_feature_validation": true
+}

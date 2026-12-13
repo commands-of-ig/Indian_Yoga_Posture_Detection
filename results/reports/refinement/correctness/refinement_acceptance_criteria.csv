@@ -1,0 +1,5 @@
+criterion,passed
+false_acceptance_improved,False
+coverage_loss_within_5_percentage_points,True
+right_recall_loss_within_5_percentage_points,True
+macro_f1_loss_within_2_percentage_points,True

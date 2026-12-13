@@ -1,0 +1,55 @@
+method,asana,correctness,records,scored_records,mean_comparable_features,score_coverage
+asana_reference,Anantasana,Right,36,36,89.33333333333333,1.0
+asana_reference,Anantasana,Wrong,38,38,86.36842105263158,1.0
+asana_reference,Ardhakati Chakrasana,Right,54,54,62.48148148148148,1.0
+asana_reference,Ardhakati Chakrasana,Wrong,58,58,81.3103448275862,1.0
+asana_reference,Bhujangasana,Right,49,49,62.3469387755102,1.0
+asana_reference,Bhujangasana,Wrong,43,43,67.0,1.0
+asana_reference,Kati Chakrasana,Right,36,36,84.72222222222223,1.0
+asana_reference,Kati Chakrasana,Wrong,29,29,99.13793103448276,1.0
+asana_reference,Marjariasana,Right,89,89,75.0,1.0
+asana_reference,Marjariasana,Wrong,78,78,68.7948717948718,1.0
+asana_reference,Parvatasana,Right,154,154,53.35064935064935,1.0
+asana_reference,Parvatasana,Wrong,167,167,61.9940119760479,1.0
+asana_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+asana_reference,Tadasana,Right,65,65,52.93846153846154,1.0
+asana_reference,Tadasana,Wrong,41,41,66.5609756097561,1.0
+asana_reference,Vajrasana,Right,9,8,59.55555555555556,0.8888888888888888
+asana_reference,Vajrasana,Wrong,9,9,73.22222222222223,1.0
+asana_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0
+known_step_reference,Anantasana,Right,36,36,89.33333333333333,1.0
+known_step_reference,Anantasana,Wrong,38,24,55.68421052631579,0.631578947368421
+known_step_reference,Ardhakati Chakrasana,Right,54,50,46.18518518518518,0.9259259259259259
+known_step_reference,Ardhakati Chakrasana,Wrong,58,45,43.706896551724135,0.7758620689655172
+known_step_reference,Bhujangasana,Right,49,25,34.673469387755105,0.5102040816326531
+known_step_reference,Bhujangasana,Wrong,43,21,34.02325581395349,0.4883720930232558
+known_step_reference,Kati Chakrasana,Right,36,36,83.38888888888889,1.0
+known_step_reference,Kati Chakrasana,Wrong,29,29,97.20689655172414,1.0
+known_step_reference,Marjariasana,Right,89,89,74.59550561797752,1.0
+known_step_reference,Marjariasana,Wrong,78,78,68.2051282051282,1.0
+known_step_reference,Parvatasana,Right,154,154,53.35064935064935,1.0
+known_step_reference,Parvatasana,Wrong,167,167,61.9940119760479,1.0
+known_step_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+known_step_reference,Tadasana,Right,65,24,18.4,0.36923076923076925
+known_step_reference,Tadasana,Wrong,41,11,20.75609756097561,0.2682926829268293
+known_step_reference,Vajrasana,Right,9,8,59.55555555555556,0.8888888888888888
+known_step_reference,Vajrasana,Wrong,9,9,64.33333333333333,1.0
+known_step_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0
+nearest_step_reference,Anantasana,Right,36,36,89.33333333333333,1.0
+nearest_step_reference,Anantasana,Wrong,38,38,86.36842105263158,1.0
+nearest_step_reference,Ardhakati Chakrasana,Right,54,54,53.629629629629626,1.0
+nearest_step_reference,Ardhakati Chakrasana,Wrong,58,58,68.24137931034483,1.0
+nearest_step_reference,Bhujangasana,Right,49,49,62.3469387755102,1.0
+nearest_step_reference,Bhujangasana,Wrong,43,43,67.0,1.0
+nearest_step_reference,Kati Chakrasana,Right,36,36,83.72222222222223,1.0
+nearest_step_reference,Kati Chakrasana,Wrong,29,29,98.3103448275862,1.0
+nearest_step_reference,Marjariasana,Right,89,89,75.0,1.0
+nearest_step_reference,Marjariasana,Wrong,78,78,68.2051282051282,1.0
+nearest_step_reference,Parvatasana,Right,154,154,53.35064935064935,1.0
+nearest_step_reference,Parvatasana,Wrong,167,167,61.9940119760479,1.0
+nearest_step_reference,Sarvangasana,Right,7,7,63.857142857142854,1.0
+nearest_step_reference,Tadasana,Right,65,65,52.93846153846154,1.0
+nearest_step_reference,Tadasana,Wrong,41,41,66.5609756097561,1.0
+nearest_step_reference,Vajrasana,Right,9,8,52.0,0.8888888888888888
+nearest_step_reference,Vajrasana,Wrong,9,9,61.0,1.0
+nearest_step_reference,Viparita Karani,Right,13,13,58.07692307692308,1.0

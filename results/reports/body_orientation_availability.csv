@@ -1,0 +1,14 @@
+feature_name,source,training_images,available_features,unavailable_features,availability_percentage
+image_torso_inclination,image,4846,4837,9,99.81427981840693
+image_torso_direction_x,image,4846,4837,9,99.81427981840693
+image_torso_direction_y,image,4846,4837,9,99.81427981840693
+image_shoulder_tilt,image,4846,4843,3,99.9380932728023
+image_hip_tilt,image,4846,4837,9,99.81427981840693
+image_shoulder_hip_alignment,image,4846,4837,9,99.81427981840693
+world_torso_inclination,world,4846,4837,9,99.81427981840693
+world_torso_direction_x,world,4846,4837,9,99.81427981840693
+world_torso_direction_y,world,4846,4837,9,99.81427981840693
+world_torso_direction_z,world,4846,4837,9,99.81427981840693
+world_shoulder_tilt,world,4846,4843,3,99.9380932728023
+world_hip_tilt,world,4846,4837,9,99.81427981840693
+world_shoulder_hip_alignment,world,4846,4837,9,99.81427981840693

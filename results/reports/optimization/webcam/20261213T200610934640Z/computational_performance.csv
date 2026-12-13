@@ -1,0 +1,7 @@
+component,records,mean_ms,median_ms,p95_ms,maximum_ms
+mediapipe_ms,1,86.38210000935942,86.38210000935942,86.38210000935942,86.38210000935942
+feature_extraction_ms,0,,,,
+base_inference_ms,0,,,,
+calibration_and_gating_ms,0,,,,
+comparative_inference_ms,0,,,,
+total_processing_ms,1,90.08619998348877,90.08619998348877,90.08619998348877,90.08619998348877

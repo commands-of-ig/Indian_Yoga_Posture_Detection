@@ -1,0 +1,211 @@
+{
+    "phase": "9.2",
+    "phase_name": "Predictor and Target Variable Separation",
+    "created_at_utc": "2026-12-12T20:17:05.716581+00:00",
+    "source_phase": "9.1",
+    "previous_phase_checks_passed": 15,
+    "previous_phase_checks_total": 15,
+    "primary_records_preserved": 6920,
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "candidate_predictors": 250,
+    "predictor_dtype": "float64",
+    "tasks_separated": 6,
+    "task_partitions_separated": 18,
+    "predictor_matrices_generated": 18,
+    "target_files_generated": 18,
+    "group_files_generated": 18,
+    "metadata_files_generated": 18,
+    "dataset_files_generated": 72,
+    "serialized_dataset_files_verified": 72,
+    "dataset_schema_report_rows": 18,
+    "file_inventory_report_rows": 72,
+    "predictor_schema_report_rows": 250,
+    "total_task_records": 31808,
+    "task_datasets_overlap": true,
+    "primary_tasks": [
+        "asana",
+        "supervised_correctness"
+    ],
+    "task_target_columns": {
+        "asana": "asana_name",
+        "correctness": "correctness",
+        "conditioned_correctness": "task_class",
+        "supervised_correctness": "correctness",
+        "reference": "asana_name",
+        "step": "task_class"
+    },
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "reference_dataset_for_binary_training": false,
+    "correctness_conditioning_column": "asana_name",
+    "conditioning_encoded_into_X": false,
+    "target_labels_encoded": false,
+    "task_summary": {
+        "asana": {
+            "target_column": "asana_name",
+            "target_classes": 10,
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "total_records": 6429,
+            "training_statistics": {
+                "records": 4515,
+                "available_measurements": 305659,
+                "missing_measurements": 258716,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "feature_availability_percentage": 54.158848283499445
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        },
+        "correctness": {
+            "target_column": "correctness",
+            "target_classes": 2,
+            "split_distribution": {
+                "train": 4785,
+                "validation": 1044,
+                "test": 1003
+            },
+            "total_records": 6832,
+            "training_statistics": {
+                "records": 4785,
+                "available_measurements": 327570,
+                "missing_measurements": 270555,
+                "zero_feature_records": 3,
+                "complete_feature_records": 451,
+                "feature_availability_percentage": 54.76614420062696
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        },
+        "conditioned_correctness": {
+            "target_column": "task_class",
+            "target_classes": 18,
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "total_records": 6429,
+            "training_statistics": {
+                "records": 4515,
+                "available_measurements": 305659,
+                "missing_measurements": 258716,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "feature_availability_percentage": 54.158848283499445
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        },
+        "supervised_correctness": {
+            "target_column": "correctness",
+            "target_classes": 2,
+            "split_distribution": {
+                "train": 4416,
+                "validation": 955,
+                "test": 915
+            },
+            "total_records": 6286,
+            "training_statistics": {
+                "records": 4416,
+                "available_measurements": 299636,
+                "missing_measurements": 252364,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "feature_availability_percentage": 54.28188405797101
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        },
+        "reference": {
+            "target_column": "asana_name",
+            "target_classes": 2,
+            "split_distribution": {
+                "train": 99,
+                "validation": 20,
+                "test": 24
+            },
+            "total_records": 143,
+            "training_statistics": {
+                "records": 99,
+                "available_measurements": 6023,
+                "missing_measurements": 6352,
+                "zero_feature_records": 0,
+                "complete_feature_records": 0,
+                "feature_availability_percentage": 48.670707070707074
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        },
+        "step": {
+            "target_column": "task_class",
+            "target_classes": 49,
+            "split_distribution": {
+                "train": 4005,
+                "validation": 858,
+                "test": 826
+            },
+            "total_records": 5689,
+            "training_statistics": {
+                "records": 4005,
+                "available_measurements": 274672,
+                "missing_measurements": 225953,
+                "zero_feature_records": 1,
+                "complete_feature_records": 348,
+                "feature_availability_percentage": 54.8658177278402
+            },
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "all_partitions_verified": true
+        }
+    },
+    "protected_files_verified": 111,
+    "protected_files_unchanged": true,
+    "frozen_implementations_unchanged": true,
+    "frozen_predictor_order_preserved": true,
+    "predictor_target_alignment_verified": true,
+    "predictor_group_alignment_verified": true,
+    "predictor_metadata_alignment_verified": true,
+    "identity_columns_excluded_from_X": true,
+    "target_columns_excluded_from_X": true,
+    "similarity_groups_excluded_from_X": true,
+    "cross_partition_hash_leakage": 0,
+    "similarity_group_leakage": 0,
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "all_target_classes_retained": true,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "feature_values_preserved": true,
+    "exploratory_analysis_partition": "train",
+    "validation_used_for_feature_selection": false,
+    "test_used_for_feature_selection": false,
+    "test_used_for_model_selection": false,
+    "imputation_applied": false,
+    "feature_scaling_applied": false,
+    "feature_selection_applied": false,
+    "resampling_applied": false,
+    "preprocessing_parameters_fitted": false,
+    "primary_records_removed": 0,
+    "models_trained": 0,
+    "output_report_sha256": {
+        "results/reports/predictor_target_dataset_schema.csv": "e0f3c5bd2bdf6b17e3751f12a75978c3f3da2513f8ef7bc1ef0e19e2703a08dc",
+        "results/reports/predictor_target_file_inventory.csv": "d8b45d388712886a7423b2cfb1bcf1317cf4b15fb6be531a9fd8724c2a0480a1",
+        "results/reports/model_predictor_schema.csv": "847561e10cb4d1a3cf8a57285728a91d5ce864fe951736fa4e0fca83ff7a64d5"
+    },
+    "predictor_target_separation_completed": true,
+    "ready_for_missing_value_analysis": true,
+    "ready_for_direct_model_fitting": false
+}

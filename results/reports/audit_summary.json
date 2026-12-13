@@ -1,0 +1,17 @@
+{
+    "expected_images": 11344,
+    "total_images": 11345,
+    "valid_images": 11345,
+    "corrupted_images": 0,
+    "right_images": 6014,
+    "wrong_images": 5331,
+    "invalid_labels": 0,
+    "missing_step_numbers": 0,
+    "duplicate_group_members": 3915,
+    "redundant_exact_copies": 2257,
+    "conflicting_label_images": 3915,
+    "eligible_before_deduplication": 7430,
+    "asana_classes": 10,
+    "combined_classes": 20,
+    "total_reported_issues": 7830
+}

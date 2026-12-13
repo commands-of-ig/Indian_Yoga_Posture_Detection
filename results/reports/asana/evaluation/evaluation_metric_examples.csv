@@ -1,0 +1,6 @@
+scenario,full_records,full_accuracy,full_balanced_accuracy,full_macro_precision,full_macro_recall,full_macro_f1,full_weighted_f1,full_matthews_correlation_coefficient,full_classes_present,full_configured_classes,covered_records,covered_accuracy,covered_balanced_accuracy,covered_macro_precision,covered_macro_recall,covered_macro_f1,covered_weighted_f1,covered_matthews_correlation_coefficient,covered_classes_present,covered_configured_classes,total_records,abstained_records,prediction_coverage,abstention_rate,zero_feature_records,fit_time_seconds,prediction_time_seconds,prediction_ms_per_covered_record
+perfect,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,10,10,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,10.0,10.0,10,0,1.0,0.0,0,,,
+incorrect,10,0.0,0.0,0.0,0.0,0.0,0.0,-0.1111111111111111,10,10,10,0.0,0.0,0.0,0.0,0.0,0.0,-0.1111111111111111,10.0,10.0,10,0,1.0,0.0,0,,,
+majority,10,0.1,0.1,0.01,0.1,0.01818181818181818,0.01818181818181818,0.0,10,10,10,0.1,0.1,0.01,0.1,0.01818181818181818,0.01818181818181818,0.0,10.0,10.0,10,0,1.0,0.0,0,,,
+partial_abstention,10,0.8,0.8,0.8,0.8,0.8,0.8,0.8090398349558905,10,10,8,1.0,1.0,0.8,0.8,0.8,1.0,1.0,8.0,10.0,10,2,0.8,0.19999999999999996,2,,,
+complete_abstention,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,0,,,,,,,,,,10,10,0.0,1.0,10,,,

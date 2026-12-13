@@ -1,0 +1,16 @@
+test_name,status,description
+single_record_prediction,PASS,Valid record produces an asana prediction.
+probability_normalization,PASS,Ten class probabilities sum to one.
+zero_feature_abstention,PASS,Completely missing geometry causes abstention.
+zero_feature_classifier_bypass,PASS,Ineligible inputs bypass the classifier.
+mixed_batch_abstention,PASS,Batch inference preserves individual eligibility.
+single_batch_equivalence,PASS,Single and batch predictions agree.
+minimum_feature_eligibility,PASS,Frozen minimum-feature gate is preserved.
+probability_free_prediction,PASS,Direct classifier prediction matches probability argmax.
+dataframe_inference,PASS,Named input columns preserve feature ordering.
+incorrect_input_dimension,PASS,Malformed inference input is rejected.
+empty_input,PASS,Malformed inference input is rejected.
+nonbinary_availability_mask,PASS,Malformed inference input is rejected.
+inconsistent_geometry_mask,PASS,Malformed inference input is rejected.
+infinite_geometry_value,PASS,Malformed inference input is rejected.
+incorrect_dataframe_feature_order,PASS,Malformed inference input is rejected.

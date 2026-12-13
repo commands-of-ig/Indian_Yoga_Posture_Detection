@@ -1,0 +1,80 @@
+{
+    "phase": "12.8",
+    "session_id": "20261213T200610934640Z",
+    "mode": "image",
+    "source": "data\\webcam_testing\\images\\anantasana.jpg",
+    "session_completed": true,
+    "duration_seconds": 7.729617699980736,
+    "captured_frames": 1,
+    "processed_records": 1,
+    "displayed_frames": 1,
+    "pose_detected_records": 0,
+    "pose_detection_rate": 0.0,
+    "mean_available_features": null,
+    "base_asana_coverage": 0.0,
+    "optimized_asana_coverage": 0.0,
+    "base_correctness_coverage": 0.0,
+    "optimized_correctness_coverage": 0.0,
+    "additional_asana_abstentions": 0,
+    "additional_correctness_abstentions": 0,
+    "mean_total_processing_ms": 90.08619998348877,
+    "mean_calibration_and_gating_ms": null,
+    "display_fps": 0.1293725044127981,
+    "prediction_updates_per_second": 0.1293725044127981,
+    "ground_truth_available": true,
+    "labeled_metrics": [
+        {
+            "task": "asana",
+            "policy": "base",
+            "records": 1,
+            "correct_predictions": 0,
+            "covered_records": 0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "covered_accuracy": null
+        },
+        {
+            "task": "asana",
+            "policy": "optimized",
+            "records": 1,
+            "correct_predictions": 0,
+            "covered_records": 0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "covered_accuracy": null
+        }
+    ],
+    "frozen_configuration": {
+        "configuration_id": "TH0009",
+        "minimum_available_features": 1,
+        "asana_confidence_threshold": 0.0,
+        "right_probability_threshold": 0.7,
+        "wrong_probability_threshold": 0.5
+    },
+    "asana_temperature": 1.107571587987478,
+    "correctness_temperature": 0.6931364637780232,
+    "provisional_policy": false,
+    "additional_classifier_fits": 0,
+    "additional_preprocessing_fits": 0,
+    "additional_calibration_fits": 0,
+    "thresholds_modified": false,
+    "maximum_threads": 2,
+    "frozen_artifacts_unchanged": true,
+    "formal_heldout_test_repeated": false,
+    "independent_subject_evaluation_completed": false,
+    "clinical_safety_validated": false,
+    "raw_video_saved": false,
+    "raw_landmarks_saved": false,
+    "evaluation_type": "exploratory_comparative_testing",
+    "source_code_sha256": {
+        "src/test_optimized_yoga.py": "bbf6754e79e7aa4a1381b6b4b33e764ececfd1fb4b233b5418a05c2b836595f2",
+        "src/comparative_yoga_inference.py": "76ab4003b7f8653e1b845373218f9e69c91c0e8b8065306f9ad5cab1b4b556d5"
+    },
+    "report_sha256": {
+        "comparative_predictions.csv": "63230f345eb4ec4429119c03103d1e81c8ab3f228daac14fda32ec209951739d",
+        "computational_performance.csv": "230628a0e0decc20184cede76d75f0150f5f9487dd1c58ac72341ae404e6b4e4",
+        "labeled_comparative_metrics.csv": "4594ef773bb60bee8d13dd758d7d9c3b24f7f797cea3d47355413ea49bde6e06",
+        "optimized_status_distribution.csv": "8ecd348700388c6c8db3b4fbdcd3dae53c6254e9298ef644eaef9d46ad619275",
+        "prediction_distribution.csv": "bd322aa71f616714cc17655ff920a3cceb905165b94c03b1d280267f429eae9e"
+    }
+}

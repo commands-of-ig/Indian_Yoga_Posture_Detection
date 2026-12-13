@@ -1,0 +1,21 @@
+asana,policy,records,quality_passed_records,asana_covered,asana_correct,asana_coverage,asana_accuracy,asana_covered_accuracy,correctness_labeled,correctness_covered,correctness_correct,correctness_coverage,correctness_accuracy,correctness_covered_accuracy,actual_wrong,false_acceptances,false_acceptance_rate,joint_correct,joint_accuracy
+Anantasana,baseline,4,4,1,0,0.25,0.0,0.0,4,0,0,0.0,0.0,0.0,2,0,0.0,0,0.0
+Anantasana,quality_gated,4,1,1,0,0.25,0.0,0.0,4,0,0,0.0,0.0,0.0,2,0,0.0,0,0.0
+Ardhakati Chakrasana,baseline,6,6,3,0,0.5,0.0,0.0,6,1,0,0.16666666666666666,0.0,0.0,3,1,0.3333333333333333,0,0.0
+Ardhakati Chakrasana,quality_gated,6,3,3,0,0.5,0.0,0.0,6,1,0,0.16666666666666666,0.0,0.0,3,1,0.3333333333333333,0,0.0
+Bhujangasana,baseline,6,6,3,3,0.5,0.5,1.0,6,3,1,0.5,0.16666666666666666,0.3333333333333333,2,2,1.0,1,0.16666666666666666
+Bhujangasana,quality_gated,6,3,3,3,0.5,0.5,1.0,6,3,1,0.5,0.16666666666666666,0.3333333333333333,2,2,1.0,1,0.16666666666666666
+Kati Chakrasana,baseline,4,4,1,0,0.25,0.0,0.0,4,1,1,0.25,0.25,1.0,1,0,0.0,0,0.0
+Kati Chakrasana,quality_gated,4,1,1,0,0.25,0.0,0.0,4,1,1,0.25,0.25,1.0,1,0,0.0,0,0.0
+Marjariasana,baseline,3,3,1,0,0.3333333333333333,0.0,0.0,3,1,1,0.3333333333333333,0.3333333333333333,1.0,2,0,0.0,0,0.0
+Marjariasana,quality_gated,3,1,1,0,0.3333333333333333,0.0,0.0,3,1,1,0.3333333333333333,0.3333333333333333,1.0,2,0,0.0,0,0.0
+Parvatasana,baseline,4,4,2,1,0.5,0.25,0.5,4,2,2,0.5,0.5,1.0,0,0,0.0,1,0.25
+Parvatasana,quality_gated,4,2,2,1,0.5,0.25,0.5,4,2,2,0.5,0.5,1.0,0,0,0.0,1,0.25
+Sarvangasana,baseline,3,3,1,0,0.3333333333333333,0.0,0.0,0,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0
+Sarvangasana,quality_gated,3,1,1,0,0.3333333333333333,0.0,0.0,0,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0
+Tadasana,baseline,4,4,2,1,0.5,0.25,0.5,4,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0
+Tadasana,quality_gated,4,2,2,1,0.5,0.25,0.5,4,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0
+Vajrasana,baseline,4,4,2,0,0.5,0.0,0.0,4,0,0,0.0,0.0,0.0,3,0,0.0,0,0.0
+Vajrasana,quality_gated,4,2,2,0,0.5,0.0,0.0,4,0,0,0.0,0.0,0.0,3,0,0.0,0,0.0
+Viparita Karani,baseline,2,2,0,0,0.0,0.0,0.0,0,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0
+Viparita Karani,quality_gated,2,0,0,0,0.0,0.0,0.0,0,0,0,0.0,0.0,0.0,0,0,0.0,0,0.0

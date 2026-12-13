@@ -1,0 +1,297 @@
+{
+    "phase": "8.6",
+    "phase_name": "Torso and Body Orientation Features",
+    "engine_version": "1.0",
+    "extraction_partition": "train",
+    "synthetic_tests_total": 54,
+    "synthetic_tests_passed": 54,
+    "synthetic_tests_failed": 0,
+    "synthetic_test_results": [
+        {
+            "test": "image_upright",
+            "passed": true
+        },
+        {
+            "test": "image_direction_y",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_horizontal",
+            "passed": true
+        },
+        {
+            "test": "image_hip_horizontal",
+            "passed": true
+        },
+        {
+            "test": "image_parallel_alignment",
+            "passed": true
+        },
+        {
+            "test": "image_inverted",
+            "passed": true
+        },
+        {
+            "test": "image_horizontal",
+            "passed": true
+        },
+        {
+            "test": "image_torso_inclination_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_inclination_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_x_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_x_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_y_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_y_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_tilt_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_tilt_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_hip_tilt_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_hip_tilt_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_hip_alignment_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_hip_alignment_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "image_unreliable_torso",
+            "passed": true
+        },
+        {
+            "test": "image_independent_hip_feature",
+            "passed": true
+        },
+        {
+            "test": "image_degenerate_torso",
+            "passed": true
+        },
+        {
+            "test": "world_upright",
+            "passed": true
+        },
+        {
+            "test": "world_direction_y",
+            "passed": true
+        },
+        {
+            "test": "world_shoulder_horizontal",
+            "passed": true
+        },
+        {
+            "test": "world_hip_horizontal",
+            "passed": true
+        },
+        {
+            "test": "world_parallel_alignment",
+            "passed": true
+        },
+        {
+            "test": "world_inverted",
+            "passed": true
+        },
+        {
+            "test": "world_horizontal",
+            "passed": true
+        },
+        {
+            "test": "world_torso_inclination_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_inclination_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_x_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_x_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_y_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_y_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_z_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_torso_direction_z_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_shoulder_tilt_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_shoulder_tilt_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_hip_tilt_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_hip_tilt_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_shoulder_hip_alignment_translation_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_shoulder_hip_alignment_scale_invariance",
+            "passed": true
+        },
+        {
+            "test": "world_unreliable_torso",
+            "passed": true
+        },
+        {
+            "test": "world_independent_hip_feature",
+            "passed": true
+        },
+        {
+            "test": "world_degenerate_torso",
+            "passed": true
+        },
+        {
+            "test": "image_torso_inclination_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_x_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "image_torso_direction_y_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_tilt_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "image_hip_tilt_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "image_shoulder_hip_alignment_aspect_correction",
+            "passed": true
+        },
+        {
+            "test": "world_depth_direction",
+            "passed": true
+        },
+        {
+            "test": "world_depth_inclination",
+            "passed": true
+        }
+    ],
+    "training_images_processed": 4846,
+    "training_images_retained": 4846,
+    "asana_labeled_training_images": 4515,
+    "training_images_without_asana_label": 331,
+    "asana_classes_retained": 10,
+    "orientation_2d_features": 6,
+    "orientation_3d_features": 7,
+    "total_orientation_features": 13,
+    "availability_masks": 13,
+    "total_candidate_measurements": 62998,
+    "available_measurements": 62893,
+    "unavailable_measurements": 105,
+    "availability_percentage": 99.83332804216006,
+    "mean_available_features_per_image": 12.978332645480808,
+    "images_with_all_orientation_features": 4837,
+    "images_without_orientation_features": 3,
+    "image_torso_inclination_available": 4837,
+    "world_torso_inclination_available": 4837,
+    "failure_reason_distribution": {
+        "unreliable_required_landmarks": 105
+    },
+    "feature_dataset_shape": [
+        4846,
+        32
+    ],
+    "availability_report_records": 13,
+    "statistics_report_records": 13,
+    "class_analysis_records": 130,
+    "camera_relative_orientation_preserved": true,
+    "calibrated_gravity_direction_assumed": false,
+    "torso_normalization_required": false,
+    "aspect_ratio_correction_applied_to_image": true,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "proposed_vector_epsilon": 1e-08,
+    "protected_files_verified": 9,
+    "protected_files_unchanged": true,
+    "protected_file_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalized_image_landmarks": "eeb7cbaf806e921b033f9be04804b340f4c2f3af5c6ed644e2c142e684127555",
+        "normalized_world_landmarks": "d0f5172df47224b73d1766f045156efdeda0732bf4e99687c70f0384db103053",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "final_normalization_policy": "0e35d9c4185f15e19835666852b6a0783f5d1cbdd24da18bef4d365d11e7b25b",
+        "joint_angle_definitions": "054e095bbbe0f254439a29326e40b7f4ca208b7af8c3e74cf1ddf49c2f356179",
+        "2d_angle_dataset": "70b52a90394e10d851d6b3887e8202dcd8261c9af4532c01b62a4af48c7edab3",
+        "3d_angle_dataset": "caba0af6fafac52cf994ae877b71e3e12e3fcf8cae7ed946531bdf47af23dc69"
+    },
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "missing_values_preserved_as_nan": true,
+    "availability_masks_binary": true,
+    "serialized_dataset_verified": true,
+    "visualization_figures_generated": 7,
+    "validation_images_processed": 0,
+    "test_images_processed": 0,
+    "preprocessing_parameters_fitted": false,
+    "imputation_applied": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "recovered_landmarks_merged": false,
+    "feature_definitions_frozen": false,
+    "anatomical_accuracy_established": false,
+    "output_dataset_sha256": "51f46884b8faa3235240a36c4f57fbf74222f5853b659be4e0cc015d1113f00b",
+    "independent_features_verified": 62893,
+    "independent_mask_mismatches": 0,
+    "maximum_independent_numerical_error": 4.607179568405506e-11,
+    "independent_numerical_validation_passed": true,
+    "orientation_feature_extraction_completed": true,
+    "ready_for_bilateral_symmetry_features": true
+}

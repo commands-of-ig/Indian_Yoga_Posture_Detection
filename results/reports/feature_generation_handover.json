@@ -1,0 +1,52 @@
+{
+    "phase": "8.11",
+    "handover_status": "ready_for_complete_feature_generation",
+    "configuration_version": "1.0",
+    "configuration_path": "results/reports/final_feature_configuration.json",
+    "configuration_sha256": "2138c85aa0e94168739766566ecd14dcebcf3d20d630e7dd5aa12309dbc3d21b",
+    "schema_path": "results/reports/final_feature_schema.csv",
+    "schema_sha256": "18e921c25c2c3ba3bb01e94b9b1da65655a54f3294a177f6f18ca891b8554057",
+    "expected_primary_images": 6920,
+    "expected_split_distribution": {
+        "train": 4846,
+        "validation": 1058,
+        "test": 1016
+    },
+    "expected_geometric_features": 125,
+    "expected_availability_masks": 125,
+    "expected_dataset_columns": 254,
+    "expected_master_dataset_shape": [
+        6920,
+        254
+    ],
+    "expected_partition_shapes": {
+        "train": [
+            4846,
+            254
+        ],
+        "validation": [
+            1058,
+            254
+        ],
+        "test": [
+            1016,
+            254
+        ]
+    },
+    "feature_configuration_frozen": true,
+    "reuse_existing_feature_implementations": true,
+    "verify_implementation_hashes": true,
+    "verify_training_pilot_consistency": true,
+    "preserve_original_split_assignments": true,
+    "preserve_similarity_groups": true,
+    "preserve_missing_values_as_nan": true,
+    "preserve_availability_masks": true,
+    "include_recovered_landmarks": false,
+    "fit_preprocessing_parameters": false,
+    "perform_feature_selection": false,
+    "train_models": false,
+    "use_validation_for_feature_selection": false,
+    "use_test_for_feature_selection": false,
+    "complete_feature_generation_completed": false,
+    "ready_for_phase_8_12": true
+}

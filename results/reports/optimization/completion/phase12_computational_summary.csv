@@ -1,0 +1,8 @@
+phase,additional_classifier_fits,additional_preprocessing_fits,additional_calibration_fits,additional_inference_batches,wall_time_seconds,maximum_threads
+12.1,0,0,,,3.1384268999972846,2
+12.2,0,0,,,2.2092770999879576,2
+12.3,0,0,0.0,,2.216086600004928,2
+12.4,0,0,0.0,,4.452565299987327,2
+12.5,0,0,0.0,,2.5696853999979794,2
+12.6,0,0,0.0,0.0,1.3272700999805238,2
+12.7,0,0,0.0,0.0,5.68845169999986,2

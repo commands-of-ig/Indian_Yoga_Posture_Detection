@@ -1,0 +1,11 @@
+actual_asana,Anantasana,Ardhakati Chakrasana,Bhujangasana,Kati Chakrasana,Marjariasana,Parvatasana,Sarvangasana,Tadasana,Vajrasana,Viparita Karani,Abstained
+Anantasana,0,0,0,0,0,0,0,0,0,0,1
+Ardhakati Chakrasana,0,0,0,0,0,0,0,0,0,0,1
+Bhujangasana,0,0,1,0,0,0,0,0,0,0,0
+Kati Chakrasana,0,0,0,1,0,0,0,0,0,0,0
+Marjariasana,0,0,0,0,1,0,0,0,0,0,0
+Parvatasana,0,0,0,0,0,1,0,0,0,0,0
+Sarvangasana,0,0,0,0,0,0,1,0,0,0,0
+Tadasana,0,0,0,0,0,0,0,1,0,0,0
+Vajrasana,0,0,0,0,0,0,0,0,1,0,0
+Viparita Karani,0,0,0,0,0,0,0,0,0,1,0

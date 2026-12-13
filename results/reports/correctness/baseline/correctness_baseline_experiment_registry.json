@@ -1,0 +1,77 @@
+{
+    "phase": "11.3",
+    "task": "supervised_correctness",
+    "experiments": [
+        {
+            "experiment_id": "CB001",
+            "classifier_family": "DUMMY",
+            "classifier_name": "Dummy Classifier",
+            "pipeline_id": "P03",
+            "imbalance_strategy": "none",
+            "diagnostic_only": true,
+            "description": "Class-prior baseline using masks",
+            "parameters": {
+                "strategy": "most_frequent",
+                "random_state": 42
+            }
+        },
+        {
+            "experiment_id": "CB002",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P03",
+            "imbalance_strategy": "none",
+            "diagnostic_only": true,
+            "description": "Availability-mask diagnostic",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null
+            }
+        },
+        {
+            "experiment_id": "CB003",
+            "classifier_family": "LR",
+            "classifier_name": "Logistic Regression",
+            "pipeline_id": "P09",
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "description": "Geometric correctness baseline",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 500,
+                "tol": 0.001,
+                "random_state": 42,
+                "fit_intercept": true,
+                "class_weight": null
+            }
+        }
+    ],
+    "experiment_count": 3,
+    "diagnostic_experiments": [
+        "CB001",
+        "CB002"
+    ],
+    "eligible_experiments": [
+        "CB003"
+    ],
+    "cv_folds": 3,
+    "classifier_fits": 9,
+    "checkpoint_sha256": {
+        "results/checkpoints/correctness/baseline/CB001_fold_1.json": "752bc4618444f54f036a1301cf972a506246f6d072307aef474793632eacdf41",
+        "results/checkpoints/correctness/baseline/CB001_fold_2.json": "45f73d628afedba3dd7db286a5d2e2d4b7a7951633fd2d2a10691476c97c5e0b",
+        "results/checkpoints/correctness/baseline/CB001_fold_3.json": "ee98046900f481eb54770e7289d59d51b240fd99c7dacd7438118fd27d854cd9",
+        "results/checkpoints/correctness/baseline/CB002_fold_1.json": "6e6e0ac517694726a970d06869d2840a43e313dc42a74b6b825778d29eb0a71a",
+        "results/checkpoints/correctness/baseline/CB002_fold_2.json": "d8b23f035bdcfcbdbf26fb3ef0fc1d2d6589e508f7ba18059ec7acfe89160432",
+        "results/checkpoints/correctness/baseline/CB002_fold_3.json": "59dd1b81417285ea083feb1ea05461415416eea3e8e2f36a4a6bcb24d4435d2f",
+        "results/checkpoints/correctness/baseline/CB003_fold_1.json": "4c19828369de2e4ac4fd67078d5193e270009e46c0d83520530898f644060324",
+        "results/checkpoints/correctness/baseline/CB003_fold_2.json": "bd403c4b2032c19168739a442bcd5d266d6796888a1a2b4ab51c46541d361ec2",
+        "results/checkpoints/correctness/baseline/CB003_fold_3.json": "77d371bf28dae7305a221a82be0239d1a7a3bdcbe672a6cdbf86530c2750d304"
+    },
+    "test_records_analyzed": 0
+}

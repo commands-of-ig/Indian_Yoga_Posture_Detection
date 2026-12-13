@@ -1,0 +1,68 @@
+check_name,status
+Correct previous phase,PASS
+Probability calibration completed,PASS
+Cross-fitted probabilities ready,PASS
+Ready for Phase 12.3,PASS
+Correct handover destination,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+Previous integrity checks passed,PASS
+Cross-fitted threshold selection,PASS
+Test dataset untouched,PASS
+No test-based model selection,PASS
+Final models not frozen,PASS
+Historical artifacts verified,PASS
+All optimization constraints valid,PASS
+All synthetic threshold tests passed,PASS
+Asana cache hash verified,PASS
+Integrated cache hash verified,PASS
+975 asana validation records,PASS
+955 correctness validation records,PASS
+asana: validation records only,PASS
+asana: unique image identities,PASS
+asana: valid feature availability,PASS
+asana: valid calibration folds,PASS
+asana: valid similarity groups,PASS
+asana: group-aware calibration,PASS
+integrated: validation records only,PASS
+integrated: unique image identities,PASS
+integrated: valid feature availability,PASS
+integrated: valid calibration folds,PASS
+integrated: valid similarity groups,PASS
+integrated: group-aware calibration,PASS
+Shared validation identities aligned,PASS
+Shared similarity_group_id aligned,PASS
+Shared calibration_fold aligned,PASS
+Shared actual_asana_id aligned,PASS
+Shared predicted_asana_id aligned,PASS
+Ten ordered asana probability columns,PASS
+Correctness probability order Wrong/Right,PASS
+Asana target encoding valid,PASS
+Correctness target encoding valid,PASS
+Actual asana label mapping verified,PASS
+Actual asana label mapping verified,PASS
+Eight supervised correctness asanas,PASS
+Reference-only asanas excluded,PASS
+asana: historical predictions reproduced,PASS
+integrated_asana: historical predictions reproduced,PASS
+correctness: historical predictions reproduced,PASS
+Baseline asana accuracy reproduced,PASS
+Baseline correctness accuracy reproduced,PASS
+Baseline false acceptance reproduced,PASS
+Baseline joint accuracy reproduced,PASS
+Threshold configurations within budget,PASS
+All threshold configurations evaluated,PASS
+Unique threshold configuration IDs,PASS
+No configuration increases false acceptance,PASS
+asana_predictions: original classes preserved,PASS
+asana_predictions: original abstentions preserved,PASS
+integrated_asana_predictions: original classes preserved,PASS
+integrated_asana_predictions: original abstentions preserved,PASS
+correctness_predictions: original classes preserved,PASS
+correctness_predictions: original abstentions preserved,PASS
+Correctness requires accepted supported asana,PASS
+Minimum feature threshold enforced,PASS
+Serialized policy reproduces asana_predictions,PASS
+Serialized policy reproduces integrated_asana_predictions,PASS
+Serialized policy reproduces correctness_predictions,PASS
+Historical artifacts remain unchanged,PASS

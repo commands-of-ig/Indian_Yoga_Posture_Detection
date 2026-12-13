@@ -1,0 +1,9 @@
+sha256,asana,actual_correctness,predicted_correctness,confidence,available_features,covered,correct,actual_wrong,actual_right,false_acceptance,false_rejection,high_confidence_error,feature_bin
+184bc86e75aaf1ff1291bd67a07228bae03617184a93795e18c473b34c3b604b,Anantasana,Right,Wrong,0.906345640260845,125,True,False,False,True,False,True,True,101-125
+1868344de48c4ac688d3d24508caa6dbb0ed7788766e8ca88b9ac62e7fc3cd30,Parvatasana,Right,Wrong,0.9096672731096676,81,True,False,False,True,False,True,True,76-100
+71de17469fe8e4c201b56a32076277c82d0408c80bd56bef172754e19ced9f0f,Parvatasana,Right,Wrong,0.9599215506260567,81,True,False,False,True,False,True,True,76-100
+7809aa7148d5a338ec012933b07e2948e753bef1411f7ad0c048d5d863441087,Anantasana,Right,Wrong,0.9467399017539961,91,True,False,False,True,False,True,True,76-100
+b0435725fb74fd810dd9552774308793a2e3c8e11204a0410431f74ad4d4b251,Kati Chakrasana,Right,Wrong,0.9130235938644071,125,True,False,False,True,False,True,True,101-125
+d2ea200192a888e474b70a85deb344e8775d3fbb6b89e52cf137577ca6ea81bb,Parvatasana,Right,Wrong,0.9581570836349732,91,True,False,False,True,False,True,True,76-100
+f10cf575627b0136b375b92ddd98d692de668b3112eba2e34b161dc26edbd2ec,Anantasana,Right,Wrong,0.9324105427635728,81,True,False,False,True,False,True,True,76-100
+fd19b7c26d53f76cfb631ab5a975298eaaa33a3c59384ca06eb79c4cd8973175,Parvatasana,Right,Wrong,0.9409159708409381,85,True,False,False,True,False,True,True,76-100

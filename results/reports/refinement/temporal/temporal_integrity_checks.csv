@@ -1,0 +1,45 @@
+check,passed
+Previous correctness refinement completed,True
+Temporal stabilization handover available,True
+Handover integrity verified,True
+Previous phase excluded test refinement,True
+Frozen artifact registry available,True
+Frozen artifact verified: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact verified: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact verified: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact verified: models/optimized/optimized_decision_policy.json,True
+Refinement artifact verified: data/model_refinement/correctness/predicted_asana_reference_scores.csv,True
+Refinement artifact verified: data/model_refinement/correctness/correctness_refinement_partition.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/asana_conditioned_threshold_grid.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/selected_asana_thresholds.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/correctness_refinement_comparison.csv,True
+Refinement artifact verified: data/model_refinement/correctness/refined_correctness_assessment.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/per_asana_correctness_refinement.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/joint_refinement_performance.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/geometric_rejection_records.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/predicted_asana_reference_coverage.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/refinement_acceptance_criteria.csv,True
+Refinement artifact verified: results/reports/refinement/correctness/correctness_refinement_integrity.csv,True
+Refinement artifact verified: models/refined/provisional_correctness_refinement_policy.json,True
+All temporal unit tests passed,True
+Exactly 12 temporal configurations,True
+Synthetic pose-loss protection,True
+Synthetic Right preservation restrictions,True
+Synthetic stale-asana protection,True
+Frozen artifact unchanged: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact unchanged: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact unchanged: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact unchanged: models/optimized/optimized_decision_policy.json,True
+Refinement artifact unchanged: data/model_refinement/correctness/predicted_asana_reference_scores.csv,True
+Refinement artifact unchanged: data/model_refinement/correctness/correctness_refinement_partition.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/asana_conditioned_threshold_grid.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/selected_asana_thresholds.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/correctness_refinement_comparison.csv,True
+Refinement artifact unchanged: data/model_refinement/correctness/refined_correctness_assessment.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/per_asana_correctness_refinement.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/joint_refinement_performance.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/geometric_rejection_records.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/predicted_asana_reference_coverage.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/refinement_acceptance_criteria.csv,True
+Refinement artifact unchanged: results/reports/refinement/correctness/correctness_refinement_integrity.csv,True
+Refinement artifact unchanged: models/refined/provisional_correctness_refinement_policy.json,True

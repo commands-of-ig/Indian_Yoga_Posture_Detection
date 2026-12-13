@@ -1,0 +1,168 @@
+check,status
+Phase 10.14 completion summary,PASS
+Phase 10 completed,PASS
+All fourteen subphases completed,PASS
+Previous integrity checks passed,PASS
+Previous protected artifacts unchanged,PASS
+Asana candidate SC001,PASS
+Asana model reload verified,PASS
+Historical predictions reproduced,PASS
+Serialization predictions reproduced,PASS
+Previous test data not analyzed,PASS
+No previous test model selection,PASS
+Correctness prerequisites verified,PASS
+Correctness training record count,PASS
+No previous correctness model fitting,PASS
+Correctness validation untouched,PASS
+Correctness test untouched,PASS
+Ready for Phase 11,PASS
+Ready for Phase 11.1,PASS
+Correct destination phase,PASS
+Correct destination task,PASS
+Correctness target encoding,PASS
+Correctness supported asanas,PASS
+Reference-only asanas,PASS
+Frozen correctness CV folds,PASS
+Frozen CV preservation,PASS
+Shared per-asana fold assignments,PASS
+Training-only preprocessing,PASS
+Minimum feature availability,PASS
+No permanent resampling,PASS
+No test-based selection,PASS
+Reference assessment not validated,PASS
+Previous artifact hash registry verified,PASS
+Correctness training matrix dimensions,PASS
+Correctness target dimensions,PASS
+Correctness group dimensions,PASS
+Correctness fold dimensions,PASS
+Correctness metadata dimensions,PASS
+Correctness availability dimensions,PASS
+Correctness target encoding,PASS
+Correctness target values,PASS
+Correctness Right records,PASS
+Correctness Wrong records,PASS
+Correctness training similarity groups,PASS
+No missing similarity groups,PASS
+Unique training record identities,PASS
+Only training records loaded,PASS
+All supported correctness asanas present,PASS
+Reference-only asanas excluded,PASS
+Availability masks are binary,PASS
+No infinite geometric features,PASS
+Geometric availability consistent with masks,PASS
+Feature availability counts reproduced,PASS
+Expected zero-feature training records,PASS
+Correctness gate-eligible records,PASS
+Frozen three-fold assignments,PASS
+Each similarity group belongs to one fold,PASS
+Fold 1: zero group leakage,PASS
+Fold 1: both fitting classes,PASS
+Fold 1: both evaluation classes,PASS
+Fold 2: zero group leakage,PASS
+Fold 2: both fitting classes,PASS
+Fold 2: both evaluation classes,PASS
+Fold 3: zero group leakage,PASS
+Fold 3: both fitting classes,PASS
+Fold 3: both evaluation classes,PASS
+Every training record evaluated exactly once,PASS
+Anantasana: both correctness classes available,PASS
+Ardhakati Chakrasana: both correctness classes available,PASS
+Bhujangasana: both correctness classes available,PASS
+Kati Chakrasana: both correctness classes available,PASS
+Marjariasana: both correctness classes available,PASS
+Parvatasana: both correctness classes available,PASS
+Tadasana: both correctness classes available,PASS
+Vajrasana: both correctness classes available,PASS
+Correctness class accounting complete,PASS
+Complete per-asana fold diagnostics,PASS
+Unique correctness experiment identifiers,PASS
+Fifteen planned global experiments,PASS
+Seven classifier registry entries,PASS
+CB001: valid classifier,PASS
+CB001: valid pipeline,PASS
+CB001: compatible missing-value strategy,PASS
+CB001: frozen fold count,PASS
+CB001: controlled imbalance strategy,PASS
+CB002: valid classifier,PASS
+CB002: valid pipeline,PASS
+CB002: compatible missing-value strategy,PASS
+CB002: frozen fold count,PASS
+CB002: controlled imbalance strategy,PASS
+CB003: valid classifier,PASS
+CB003: valid pipeline,PASS
+CB003: compatible missing-value strategy,PASS
+CB003: frozen fold count,PASS
+CB003: controlled imbalance strategy,PASS
+CLR001: valid classifier,PASS
+CLR001: valid pipeline,PASS
+CLR001: compatible missing-value strategy,PASS
+CLR001: frozen fold count,PASS
+CLR001: controlled imbalance strategy,PASS
+CLR002: valid classifier,PASS
+CLR002: valid pipeline,PASS
+CLR002: compatible missing-value strategy,PASS
+CLR002: frozen fold count,PASS
+CLR002: controlled imbalance strategy,PASS
+CRF001: valid classifier,PASS
+CRF001: valid pipeline,PASS
+CRF001: compatible missing-value strategy,PASS
+CRF001: frozen fold count,PASS
+CRF001: controlled imbalance strategy,PASS
+CRF002: valid classifier,PASS
+CRF002: valid pipeline,PASS
+CRF002: compatible missing-value strategy,PASS
+CRF002: frozen fold count,PASS
+CRF002: controlled imbalance strategy,PASS
+CET001: valid classifier,PASS
+CET001: valid pipeline,PASS
+CET001: compatible missing-value strategy,PASS
+CET001: frozen fold count,PASS
+CET001: controlled imbalance strategy,PASS
+CET002: valid classifier,PASS
+CET002: valid pipeline,PASS
+CET002: compatible missing-value strategy,PASS
+CET002: frozen fold count,PASS
+CET002: controlled imbalance strategy,PASS
+CSVM001: valid classifier,PASS
+CSVM001: valid pipeline,PASS
+CSVM001: compatible missing-value strategy,PASS
+CSVM001: frozen fold count,PASS
+CSVM001: controlled imbalance strategy,PASS
+CSVM002: valid classifier,PASS
+CSVM002: valid pipeline,PASS
+CSVM002: compatible missing-value strategy,PASS
+CSVM002: frozen fold count,PASS
+CSVM002: controlled imbalance strategy,PASS
+CHGB001: valid classifier,PASS
+CHGB001: valid pipeline,PASS
+CHGB001: compatible missing-value strategy,PASS
+CHGB001: frozen fold count,PASS
+CHGB001: controlled imbalance strategy,PASS
+CHGB002: valid classifier,PASS
+CHGB002: valid pipeline,PASS
+CHGB002: compatible missing-value strategy,PASS
+CHGB002: frozen fold count,PASS
+CHGB002: controlled imbalance strategy,PASS
+CXGB001: valid classifier,PASS
+CXGB001: valid pipeline,PASS
+CXGB001: compatible missing-value strategy,PASS
+CXGB001: frozen fold count,PASS
+CXGB001: controlled imbalance strategy,PASS
+CXGB002: valid classifier,PASS
+CXGB002: valid pipeline,PASS
+CXGB002: compatible missing-value strategy,PASS
+CXGB002: frozen fold count,PASS
+CXGB002: controlled imbalance strategy,PASS
+Two diagnostic-only experiments,PASS
+Thirteen eligible global experiments,PASS
+Forty-five planned global CV fits,PASS
+Maximum two computational workers,PASS
+Frozen input exists: data/model_preparation/separated/supervised_correctness/train/X.npy,PASS
+Frozen input exists: data/model_preparation/separated/supervised_correctness/train/y.csv,PASS
+Frozen input exists: data/model_preparation/separated/supervised_correctness/train/groups.csv,PASS
+Frozen input exists: data/model_preparation/separated/supervised_correctness/train/metadata.csv,PASS
+Frozen input exists: data/model_preparation/cross_validation/correctness_fold_assignments.csv,PASS
+Protected artifacts unchanged before report generation,PASS
+Experiment configuration saved,PASS
+No reported fold group leakage,PASS
+Protected artifacts unchanged after configuration,PASS

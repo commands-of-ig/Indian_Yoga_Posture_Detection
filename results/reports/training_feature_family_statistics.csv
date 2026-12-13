@@ -1,0 +1,6 @@
+feature_family,features,available,missing,availability_percentage
+bilateral_symmetry,40,75052,118788,38.71853074700784
+body_orientation,13,62893,105,99.83332804216006
+joint_angles_2d,10,26767,21693,55.23524556335122
+joint_angles_3d,10,26767,21693,55.23524556335122
+skeletal_distances,52,141164,110828,56.01923870599067

@@ -1,0 +1,73 @@
+scenario,actual,predicted,count
+Perfect,Wrong,Wrong,4
+Perfect,Wrong,Right,0
+Perfect,Wrong,Abstained,0
+Perfect,Right,Wrong,0
+Perfect,Right,Right,4
+Perfect,Right,Abstained,0
+All incorrect,Wrong,Wrong,0
+All incorrect,Wrong,Right,4
+All incorrect,Wrong,Abstained,0
+All incorrect,Right,Wrong,4
+All incorrect,Right,Right,0
+All incorrect,Right,Abstained,0
+Always Right,Wrong,Wrong,0
+Always Right,Wrong,Right,4
+Always Right,Wrong,Abstained,0
+Always Right,Right,Wrong,0
+Always Right,Right,Right,4
+Always Right,Right,Abstained,0
+Always Wrong,Wrong,Wrong,4
+Always Wrong,Wrong,Right,0
+Always Wrong,Wrong,Abstained,0
+Always Wrong,Right,Wrong,4
+Always Wrong,Right,Right,0
+Always Wrong,Right,Abstained,0
+Mixed predictions,Wrong,Wrong,3
+Mixed predictions,Wrong,Right,1
+Mixed predictions,Wrong,Abstained,0
+Mixed predictions,Right,Wrong,1
+Mixed predictions,Right,Right,3
+Mixed predictions,Right,Abstained,0
+Partial abstention,Wrong,Wrong,3
+Partial abstention,Wrong,Right,0
+Partial abstention,Wrong,Abstained,1
+Partial abstention,Right,Wrong,0
+Partial abstention,Right,Right,3
+Partial abstention,Right,Abstained,1
+All abstained,Wrong,Wrong,0
+All abstained,Wrong,Right,0
+All abstained,Wrong,Abstained,4
+All abstained,Right,Wrong,0
+All abstained,Right,Right,0
+All abstained,Right,Abstained,4
+False acceptance and abstention,Wrong,Wrong,2
+False acceptance and abstention,Wrong,Right,1
+False acceptance and abstention,Wrong,Abstained,1
+False acceptance and abstention,Right,Wrong,1
+False acceptance and abstention,Right,Right,2
+False acceptance and abstention,Right,Abstained,1
+Single actual class,Wrong,Wrong,2
+Single actual class,Wrong,Right,1
+Single actual class,Wrong,Abstained,1
+Single actual class,Right,Wrong,0
+Single actual class,Right,Right,0
+Single actual class,Right,Abstained,0
+Perfect score ranking,Wrong,Wrong,4
+Perfect score ranking,Wrong,Right,0
+Perfect score ranking,Wrong,Abstained,0
+Perfect score ranking,Right,Wrong,0
+Perfect score ranking,Right,Right,4
+Perfect score ranking,Right,Abstained,0
+Scores with abstention,Wrong,Wrong,3
+Scores with abstention,Wrong,Right,0
+Scores with abstention,Wrong,Abstained,1
+Scores with abstention,Right,Wrong,0
+Scores with abstention,Right,Right,3
+Scores with abstention,Right,Abstained,1
+Per-asana evaluation,Wrong,Wrong,7
+Per-asana evaluation,Wrong,Right,1
+Per-asana evaluation,Wrong,Abstained,0
+Per-asana evaluation,Right,Wrong,0
+Per-asana evaluation,Right,Right,8
+Per-asana evaluation,Right,Abstained,0

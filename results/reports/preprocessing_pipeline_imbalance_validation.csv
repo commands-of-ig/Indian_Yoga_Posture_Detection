@@ -1,0 +1,1153 @@
+task,analysis_scope,fold,pipeline_id,imbalance_strategy,original_fitting_records,prepared_fitting_records,additional_records,classes,minimum_class_count,maximum_class_count,class_imbalance_ratio,weight_balance_verified,evaluation_records,group_leakage,heldout_unchanged,validation_passed
+asana,overall,1,P01,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P01,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P01,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P02,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P02,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P02,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P03,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P03,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P03,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P04,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P04,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P04,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P05,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P05,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P05,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P06,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P06,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P06,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P07,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P07,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P07,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P08,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P08,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P08,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P09,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P09,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P09,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P10,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P10,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P10,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P11,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P11,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P11,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,1,P12,none,3527,3527,0,10,34,1176,34.588235294117645,False,988,0,True,True
+asana,overall,1,P12,balanced_weights,3527,3527,0,10,34,1176,34.588235294117645,True,988,0,True,True
+asana,overall,1,P12,random_oversampling,3527,11760,8233,10,1176,1176,1.0,False,988,0,True,True
+asana,overall,2,P01,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P01,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P01,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P02,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P02,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P02,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P03,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P03,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P03,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P04,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P04,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P04,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P05,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P05,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P05,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P06,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P06,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P06,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P07,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P07,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P07,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P08,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P08,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P08,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P09,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P09,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P09,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P10,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P10,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P10,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P11,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P11,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P11,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,2,P12,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,2,P12,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,2,P12,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P01,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P01,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P01,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P02,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P02,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P02,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P03,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P03,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P03,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P04,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P04,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P04,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P05,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P05,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P05,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P06,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P06,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P06,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P07,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P07,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P07,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P08,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P08,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P08,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P09,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P09,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P09,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P10,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P10,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P10,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P11,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P11,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P11,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,3,P12,none,3633,3633,0,10,33,1176,35.63636363636363,False,882,0,True,True
+asana,overall,3,P12,balanced_weights,3633,3633,0,10,33,1176,35.63636363636363,True,882,0,True,True
+asana,overall,3,P12,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,4,P01,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P01,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P01,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P02,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P02,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P02,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P03,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P03,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P03,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P04,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P04,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P04,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P05,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P05,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P05,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P06,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P06,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P06,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P07,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P07,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P07,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P08,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P08,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P08,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P09,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P09,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P09,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P10,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P10,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P10,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P11,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P11,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P11,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,4,P12,none,3634,3634,0,10,34,1176,34.588235294117645,False,881,0,True,True
+asana,overall,4,P12,balanced_weights,3634,3634,0,10,34,1176,34.588235294117645,True,881,0,True,True
+asana,overall,4,P12,random_oversampling,3634,11760,8126,10,1176,1176,1.0,False,881,0,True,True
+asana,overall,5,P01,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P01,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P01,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P02,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P02,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P02,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P03,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P03,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P03,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P04,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P04,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P04,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P05,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P05,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P05,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P06,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P06,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P06,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P07,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P07,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P07,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P08,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P08,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P08,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P09,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P09,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P09,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P10,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P10,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P10,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P11,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P11,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P11,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+asana,overall,5,P12,none,3633,3633,0,10,34,1176,34.588235294117645,False,882,0,True,True
+asana,overall,5,P12,balanced_weights,3633,3633,0,10,34,1176,34.588235294117645,True,882,0,True,True
+asana,overall,5,P12,random_oversampling,3633,11760,8127,10,1176,1176,1.0,False,882,0,True,True
+supervised_correctness,overall,1,P01,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P01,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P01,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P02,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P02,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P02,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P03,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P03,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P03,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P04,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P04,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P04,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P05,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P05,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P05,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P06,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P06,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P06,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P07,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P07,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P07,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P08,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P08,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P08,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P09,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P09,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P09,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P10,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P10,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P10,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P11,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P11,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P11,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,1,P12,none,2950,2950,0,2,1454,1496,1.0288858321870702,False,1466,0,True,True
+supervised_correctness,overall,1,P12,balanced_weights,2950,2950,0,2,1454,1496,1.0288858321870702,True,1466,0,True,True
+supervised_correctness,overall,1,P12,random_oversampling,2950,2992,42,2,1496,1496,1.0,False,1466,0,True,True
+supervised_correctness,overall,2,P01,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P01,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P01,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P02,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P02,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P02,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P03,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P03,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P03,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P04,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P04,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P04,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P05,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P05,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P05,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P06,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P06,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P06,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P07,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P07,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P07,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P08,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P08,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P08,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P09,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P09,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P09,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P10,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P10,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P10,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P11,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P11,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P11,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,2,P12,none,2951,2951,0,2,1455,1496,1.0281786941580755,False,1465,0,True,True
+supervised_correctness,overall,2,P12,balanced_weights,2951,2951,0,2,1455,1496,1.0281786941580755,True,1465,0,True,True
+supervised_correctness,overall,2,P12,random_oversampling,2951,2992,41,2,1496,1496,1.0,False,1465,0,True,True
+supervised_correctness,overall,3,P01,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P01,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P01,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P02,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P02,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P02,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P03,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P03,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P03,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P04,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P04,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P04,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P05,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P05,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P05,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P06,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P06,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P06,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P07,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P07,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P07,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P08,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P08,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P08,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P09,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P09,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P09,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P10,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P10,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P10,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P11,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P11,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P11,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,overall,3,P12,none,2931,2931,0,2,1447,1484,1.0255701451278507,False,1485,0,True,True
+supervised_correctness,overall,3,P12,balanced_weights,2931,2931,0,2,1447,1484,1.0255701451278507,True,1485,0,True,True
+supervised_correctness,overall,3,P12,random_oversampling,2931,2968,37,2,1484,1484,1.0,False,1485,0,True,True
+supervised_correctness,Anantasana,1,P01,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P01,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P01,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P02,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P02,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P02,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P03,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P03,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P03,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P04,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P04,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P04,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P05,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P05,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P05,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P06,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P06,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P06,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P07,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P07,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P07,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P08,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P08,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P08,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P09,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P09,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P09,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P10,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P10,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P10,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P11,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P11,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P11,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,1,P12,none,235,235,0,2,111,124,1.117117117117117,False,119,0,True,True
+supervised_correctness,Anantasana,1,P12,balanced_weights,235,235,0,2,111,124,1.117117117117117,True,119,0,True,True
+supervised_correctness,Anantasana,1,P12,random_oversampling,235,248,13,2,124,124,1.0,False,119,0,True,True
+supervised_correctness,Anantasana,2,P01,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P01,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P01,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P02,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P02,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P02,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P03,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P03,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P03,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P04,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P04,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P04,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P05,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P05,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P05,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P06,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P06,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P06,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P07,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P07,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P07,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P08,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P08,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P08,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P09,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P09,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P09,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P10,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P10,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P10,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P11,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P11,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P11,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,2,P12,none,236,236,0,2,111,125,1.1261261261261262,False,118,0,True,True
+supervised_correctness,Anantasana,2,P12,balanced_weights,236,236,0,2,111,125,1.1261261261261262,True,118,0,True,True
+supervised_correctness,Anantasana,2,P12,random_oversampling,236,250,14,2,125,125,1.0,False,118,0,True,True
+supervised_correctness,Anantasana,3,P01,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P01,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P01,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P02,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P02,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P02,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P03,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P03,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P03,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P04,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P04,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P04,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P05,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P05,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P05,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P06,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P06,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P06,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P07,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P07,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P07,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P08,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P08,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P08,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P09,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P09,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P09,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P10,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P10,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P10,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P11,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P11,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P11,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Anantasana,3,P12,none,237,237,0,2,112,125,1.1160714285714286,False,117,0,True,True
+supervised_correctness,Anantasana,3,P12,balanced_weights,237,237,0,2,112,125,1.1160714285714286,True,117,0,True,True
+supervised_correctness,Anantasana,3,P12,random_oversampling,237,250,13,2,125,125,1.0,False,117,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P01,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P01,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P01,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P02,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P02,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P02,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P03,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P03,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P03,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P04,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P04,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P04,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P05,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P05,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P05,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P06,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P06,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P06,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P07,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P07,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P07,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P08,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P08,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P08,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P09,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P09,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P09,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P10,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P10,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P10,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P11,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P11,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P11,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P12,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P12,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P12,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P01,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P01,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P01,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P02,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P02,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P02,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P03,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P03,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P03,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P04,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P04,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P04,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P05,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P05,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P05,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P06,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P06,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P06,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P07,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P07,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P07,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P08,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P08,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P08,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P09,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P09,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P09,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P10,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P10,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P10,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P11,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P11,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P11,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P12,none,365,365,0,2,172,193,1.122093023255814,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P12,balanced_weights,365,365,0,2,172,193,1.122093023255814,True,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P12,random_oversampling,365,386,21,2,193,193,1.0,False,169,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P01,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P01,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P01,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P02,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P02,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P02,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P03,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P03,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P03,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P04,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P04,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P04,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P05,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P05,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P05,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P06,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P06,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P06,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P07,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P07,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P07,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P08,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P08,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P08,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P09,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P09,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P09,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P10,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P10,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P10,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P11,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P11,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P11,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P12,none,338,338,0,2,160,178,1.1125,False,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P12,balanced_weights,338,338,0,2,160,178,1.1125,True,196,0,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P12,random_oversampling,338,356,18,2,178,178,1.0,False,196,0,True,True
+supervised_correctness,Bhujangasana,1,P01,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P01,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P01,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P02,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P02,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P02,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P03,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P03,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P03,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P04,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P04,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P04,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P05,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P05,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P05,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P06,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P06,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P06,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P07,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P07,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P07,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P08,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P08,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P08,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P09,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P09,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P09,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P10,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P10,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P10,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P11,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P11,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P11,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P12,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,1,P12,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,1,P12,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P01,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P01,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P01,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P02,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P02,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P02,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P03,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P03,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P03,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P04,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P04,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P04,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P05,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P05,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P05,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P06,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P06,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P06,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P07,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P07,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P07,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P08,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P08,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P08,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P09,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P09,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P09,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P10,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P10,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P10,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P11,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P11,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P11,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P12,none,273,273,0,2,121,152,1.256198347107438,False,137,0,True,True
+supervised_correctness,Bhujangasana,2,P12,balanced_weights,273,273,0,2,121,152,1.256198347107438,True,137,0,True,True
+supervised_correctness,Bhujangasana,2,P12,random_oversampling,273,304,31,2,152,152,1.0,False,137,0,True,True
+supervised_correctness,Bhujangasana,3,P01,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P01,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P01,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P02,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P02,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P02,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P03,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P03,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P03,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P04,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P04,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P04,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P05,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P05,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P05,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P06,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P06,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P06,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P07,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P07,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P07,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P08,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P08,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P08,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P09,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P09,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P09,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P10,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P10,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P10,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P11,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P11,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P11,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P12,none,274,274,0,2,122,152,1.2459016393442623,False,136,0,True,True
+supervised_correctness,Bhujangasana,3,P12,balanced_weights,274,274,0,2,122,152,1.2459016393442623,True,136,0,True,True
+supervised_correctness,Bhujangasana,3,P12,random_oversampling,274,304,30,2,152,152,1.0,False,136,0,True,True
+supervised_correctness,Kati Chakrasana,1,P01,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P01,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P01,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P02,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P02,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P02,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P03,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P03,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P03,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P04,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P04,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P04,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P05,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P05,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P05,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P06,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P06,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P06,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P07,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P07,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P07,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P08,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P08,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P08,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P09,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P09,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P09,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P10,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P10,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P10,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P11,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P11,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P11,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P12,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P12,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,1,P12,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P01,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P01,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P01,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P02,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P02,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P02,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P03,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P03,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P03,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P04,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P04,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P04,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P05,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P05,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P05,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P06,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P06,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P06,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P07,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P07,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P07,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P08,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P08,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P08,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P09,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P09,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P09,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P10,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P10,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P10,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P11,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P11,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P11,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P12,none,191,191,0,2,87,104,1.1954022988505748,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P12,balanced_weights,191,191,0,2,87,104,1.1954022988505748,True,96,0,True,True
+supervised_correctness,Kati Chakrasana,2,P12,random_oversampling,191,208,17,2,104,104,1.0,False,96,0,True,True
+supervised_correctness,Kati Chakrasana,3,P01,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P01,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P01,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P02,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P02,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P02,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P03,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P03,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P03,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P04,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P04,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P04,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P05,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P05,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P05,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P06,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P06,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P06,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P07,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P07,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P07,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P08,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P08,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P08,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P09,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P09,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P09,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P10,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P10,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P10,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P11,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P11,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P11,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P12,none,192,192,0,2,88,104,1.1818181818181819,False,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P12,balanced_weights,192,192,0,2,88,104,1.1818181818181819,True,95,0,True,True
+supervised_correctness,Kati Chakrasana,3,P12,random_oversampling,192,208,16,2,104,104,1.0,False,95,0,True,True
+supervised_correctness,Marjariasana,1,P01,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P01,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P01,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P02,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P02,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P02,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P03,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P03,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P03,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P04,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P04,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P04,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P05,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P05,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P05,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P06,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P06,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P06,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P07,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P07,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P07,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P08,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P08,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P08,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P09,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P09,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P09,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P10,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P10,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P10,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P11,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P11,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P11,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P12,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,1,P12,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,1,P12,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P01,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P01,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P01,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P02,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P02,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P02,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P03,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P03,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P03,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P04,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P04,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P04,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P05,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P05,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P05,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P06,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P06,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P06,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P07,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P07,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P07,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P08,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P08,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P08,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P09,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P09,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P09,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P10,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P10,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P10,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P11,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P11,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P11,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P12,none,528,528,0,2,255,273,1.0705882352941176,False,265,0,True,True
+supervised_correctness,Marjariasana,2,P12,balanced_weights,528,528,0,2,255,273,1.0705882352941176,True,265,0,True,True
+supervised_correctness,Marjariasana,2,P12,random_oversampling,528,546,18,2,273,273,1.0,False,265,0,True,True
+supervised_correctness,Marjariasana,3,P01,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P01,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P01,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P02,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P02,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P02,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P03,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P03,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P03,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P04,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P04,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P04,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P05,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P05,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P05,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P06,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P06,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P06,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P07,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P07,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P07,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P08,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P08,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P08,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P09,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P09,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P09,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P10,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P10,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P10,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P11,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P11,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P11,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P12,none,530,530,0,2,256,274,1.0703125,False,263,0,True,True
+supervised_correctness,Marjariasana,3,P12,balanced_weights,530,530,0,2,256,274,1.0703125,True,263,0,True,True
+supervised_correctness,Marjariasana,3,P12,random_oversampling,530,548,18,2,274,274,1.0,False,263,0,True,True
+supervised_correctness,Parvatasana,1,P01,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P01,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P01,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P02,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P02,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P02,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P03,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P03,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P03,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P04,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P04,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P04,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P05,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P05,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P05,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P06,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P06,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P06,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P07,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P07,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P07,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P08,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P08,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P08,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P09,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P09,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P09,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P10,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P10,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P10,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P11,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P11,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P11,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P12,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,1,P12,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,1,P12,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P01,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P01,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P01,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P02,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P02,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P02,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P03,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P03,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P03,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P04,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P04,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P04,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P05,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P05,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P05,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P06,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P06,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P06,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P07,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P07,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P07,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P08,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P08,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P08,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P09,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P09,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P09,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P10,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P10,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P10,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P11,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P11,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P11,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P12,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,2,P12,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,2,P12,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P01,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P01,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P01,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P02,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P02,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P02,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P03,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P03,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P03,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P04,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P04,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P04,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P05,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P05,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P05,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P06,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P06,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P06,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P07,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P07,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P07,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P08,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P08,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P08,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P09,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P09,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P09,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P10,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P10,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P10,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P11,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P11,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P11,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P12,none,980,980,0,2,462,518,1.121212121212121,False,490,0,True,True
+supervised_correctness,Parvatasana,3,P12,balanced_weights,980,980,0,2,462,518,1.121212121212121,True,490,0,True,True
+supervised_correctness,Parvatasana,3,P12,random_oversampling,980,1036,56,2,518,518,1.0,False,490,0,True,True
+supervised_correctness,Tadasana,1,P01,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P01,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P01,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P02,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P02,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P02,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P03,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P03,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P03,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P04,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P04,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P04,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P05,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P05,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P05,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P06,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P06,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P06,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P07,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P07,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P07,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P08,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P08,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P08,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P09,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P09,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P09,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P10,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P10,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P10,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P11,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P11,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P11,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,1,P12,none,325,325,0,2,146,179,1.226027397260274,False,164,0,True,True
+supervised_correctness,Tadasana,1,P12,balanced_weights,325,325,0,2,146,179,1.226027397260274,True,164,0,True,True
+supervised_correctness,Tadasana,1,P12,random_oversampling,325,358,33,2,179,179,1.0,False,164,0,True,True
+supervised_correctness,Tadasana,2,P01,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P01,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P01,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P02,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P02,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P02,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P03,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P03,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P03,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P04,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P04,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P04,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P05,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P05,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P05,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P06,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P06,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P06,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P07,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P07,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P07,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P08,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P08,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P08,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P09,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P09,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P09,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P10,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P10,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P10,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P11,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P11,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P11,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,2,P12,none,326,326,0,2,147,179,1.217687074829932,False,163,0,True,True
+supervised_correctness,Tadasana,2,P12,balanced_weights,326,326,0,2,147,179,1.217687074829932,True,163,0,True,True
+supervised_correctness,Tadasana,2,P12,random_oversampling,326,358,32,2,179,179,1.0,False,163,0,True,True
+supervised_correctness,Tadasana,3,P01,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P01,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P01,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P02,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P02,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P02,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P03,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P03,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P03,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P04,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P04,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P04,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P05,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P05,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P05,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P06,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P06,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P06,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P07,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P07,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P07,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P08,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P08,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P08,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P09,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P09,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P09,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P10,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P10,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P10,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P11,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P11,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P11,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Tadasana,3,P12,none,327,327,0,2,147,180,1.2244897959183674,False,162,0,True,True
+supervised_correctness,Tadasana,3,P12,balanced_weights,327,327,0,2,147,180,1.2244897959183674,True,162,0,True,True
+supervised_correctness,Tadasana,3,P12,random_oversampling,327,360,33,2,180,180,1.0,False,162,0,True,True
+supervised_correctness,Vajrasana,1,P01,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P01,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P01,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P02,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P02,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P02,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P03,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P03,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P03,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P04,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P04,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P04,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P05,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P05,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P05,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P06,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P06,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P06,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P07,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P07,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P07,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P08,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P08,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P08,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P09,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P09,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P09,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P10,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P10,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P10,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P11,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P11,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P11,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P12,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,1,P12,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,1,P12,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,2,P01,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P01,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P01,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P02,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P02,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P02,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P03,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P03,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P03,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P04,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P04,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P04,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P05,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P05,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P05,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P06,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P06,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P06,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P07,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P07,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P07,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P08,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P08,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P08,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P09,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P09,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P09,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P10,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P10,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P10,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P11,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P11,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P11,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P12,none,52,52,0,2,22,30,1.3636363636363635,False,27,0,True,True
+supervised_correctness,Vajrasana,2,P12,balanced_weights,52,52,0,2,22,30,1.3636363636363635,True,27,0,True,True
+supervised_correctness,Vajrasana,2,P12,random_oversampling,52,60,8,2,30,30,1.0,False,27,0,True,True
+supervised_correctness,Vajrasana,3,P01,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P01,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P01,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P02,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P02,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P02,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P03,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P03,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P03,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P04,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P04,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P04,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P05,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P05,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P05,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P06,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P06,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P06,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P07,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P07,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P07,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P08,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P08,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P08,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P09,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P09,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P09,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P10,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P10,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P10,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P11,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P11,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P11,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P12,none,53,53,0,2,22,31,1.4090909090909092,False,26,0,True,True
+supervised_correctness,Vajrasana,3,P12,balanced_weights,53,53,0,2,22,31,1.4090909090909092,True,26,0,True,True
+supervised_correctness,Vajrasana,3,P12,random_oversampling,53,62,9,2,31,31,1.0,False,26,0,True,True

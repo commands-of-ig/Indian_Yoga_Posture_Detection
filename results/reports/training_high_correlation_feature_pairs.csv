@@ -1,0 +1,4 @@
+feature_1,feature_2,spearman_correlation,absolute_correlation,comparable_training_records
+image_torso_inclination,image_torso_direction_y,1.0,1.0,4837
+world_torso_inclination,world_torso_direction_y,1.0,1.0,4837
+image_torso_direction_x,world_torso_direction_x,0.9842651715379349,0.9842651715379349,4837

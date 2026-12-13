@@ -1,0 +1,2 @@
+geometry_experiment,combined_experiment,geometry_predictors,combined_predictors,geometry_cv_macro_f1,combined_cv_macro_f1,combined_minus_geometry_macro_f1,geometry_false_acceptance_rate,combined_false_acceptance_rate
+CH001,CH002,125,250,0.6855768219769308,0.6855768219769308,0.0,0.36042240587695135,0.36042240587695135

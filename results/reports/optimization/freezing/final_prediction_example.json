@@ -1,0 +1,19 @@
+{
+    "asana_id": 5,
+    "asana_name": "Parvatasana",
+    "asana_confidence": 0.9373725979570845,
+    "correctness_id": 0,
+    "correctness": "Wrong",
+    "correctness_confidence": 0.679409963142962,
+    "right_probability": 0.32059003685703813,
+    "wrong_probability": 0.679409963142962,
+    "available_features": 125,
+    "total_geometric_features": 125,
+    "asana_abstained": false,
+    "correctness_abstained": false,
+    "status": "prediction_available",
+    "inference_time_ms": 42.94149999623187,
+    "temperature_scaling_applied": true,
+    "final_models_frozen": true,
+    "clinical_safety_validated": false
+}

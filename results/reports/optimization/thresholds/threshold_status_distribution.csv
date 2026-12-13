@@ -1,0 +1,5 @@
+status,records
+prediction_available,693
+low_correctness_confidence,258
+correctness_assessment_unavailable,3
+insufficient_features,1

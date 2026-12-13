@@ -1,0 +1,81 @@
+check_name,status
+Correct previous phase,PASS
+Holdout validation completed,PASS
+Ready for Phase 11.7,PASS
+Correct handover destination,PASS
+Correct training cohort,PASS
+Correct validation cohort,PASS
+Thirty-five cumulative classifier fits,PASS
+Previous integrity checks passed,PASS
+Protected artifacts unchanged,PASS
+No train-validation group leakage,PASS
+No train-validation image leakage,PASS
+No previous test analysis,PASS
+Test excluded from model selection,PASS
+Reuse fitted candidate,PASS
+Zero additional fits planned,PASS
+Selected candidate identity preserved,PASS
+Deployment scenario preserved,PASS
+Final model not yet frozen,PASS
+Historical artifact hashes verified,PASS
+Selected checkpoint exists,PASS
+Selected checkpoint hash verified,PASS
+Checkpoint metadata hash verified,PASS
+Checkpoint metadata identifies selected model,PASS
+Checkpoint metadata artifact hash verified,PASS
+Checkpoint signature verified,PASS
+Correct fitted candidate loaded,PASS
+Selected configuration preserved,PASS
+Selected conditioning mode preserved,PASS
+Serialized correctness model reloaded,PASS
+Fitted classifier retained,PASS
+Existing asana model hash verified,PASS
+Integrated model loading successful,PASS
+Correct validation matrix dimensions,PASS
+Validation identities unique,PASS
+Validation split preserved,PASS
+Both correctness labels present,PASS
+Historical selected predictions complete,PASS
+Historical selected predictions unique,PASS
+Historical validation cohort identical,PASS
+Historical correctness targets reproduced,PASS
+All historical correctness predictions reproduced,PASS
+All historical abstentions reproduced,PASS
+Historical correctness scores reproduced,PASS
+Historical asana identities unique,PASS
+Historical asana cohort identical,PASS
+All historical asana predictions reproduced,PASS
+Historical asana confidence reproduced,PASS
+Historical metric reproduced: validation_accuracy,PASS
+Historical metric reproduced: validation_macro_f1,PASS
+Historical metric reproduced: validation_balanced_accuracy,PASS
+Historical metric reproduced: validation_wrong_recall,PASS
+Historical metric reproduced: validation_right_recall,PASS
+Historical metric reproduced: validation_false_acceptance_rate,PASS
+Historical metric reproduced: validation_prediction_coverage,PASS
+Historical metric reproduced: joint_asana_correctness_accuracy,PASS
+Valid single-record prediction,PASS
+Single-batch asana agreement,PASS
+Single-batch correctness agreement,PASS
+Feature availability reproduced,PASS
+Zero-feature asana abstention,PASS
+Zero-feature correctness abstention,PASS
+Sarvangasana: correctness unavailable,PASS
+Viparita Karani: correctness unavailable,PASS
+Unknown asana abstention,PASS
+Invalid feature width rejected,PASS
+Nonbinary availability mask rejected,PASS
+Infinite feature rejected,PASS
+Geometry-mask mismatch rejected,PASS
+Incorrect predictor order rejected,PASS
+Empty input rejected,PASS
+Multiple records rejected by predict_one,PASS
+Asana count mismatch rejected,PASS
+All-abstain batch skips classifier,PASS
+Mixed batch eligibility preserved,PASS
+Optional score suppression,PASS
+Inference latency measurements valid,PASS
+All 955 validation predictions reproduced,PASS
+Twenty inference contract tests passed,PASS
+Serialized model files verified,PASS
+Historical protected artifacts unchanged,PASS

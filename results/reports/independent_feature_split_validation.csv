@@ -1,0 +1,4 @@
+split,expected_records,actual_records,columns,identity_alignment_passed,mask_validation_passed,feature_validation_passed
+train,4846,4846,254,True,True,True
+validation,1058,1058,254,True,True,True
+test,1016,1016,254,True,True,True

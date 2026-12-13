@@ -1,0 +1,43 @@
+actual_asana,predicted_asana,errors,mean_confidence,mean_available_features
+Parvatasana,Marjariasana,12,0.594454650502993,70.16666666666667
+Ardhakati Chakrasana,Tadasana,11,0.7698156964759306,35.0
+Vajrasana,Parvatasana,11,0.742094292479763,59.54545454545455
+Parvatasana,Tadasana,8,0.7229630279286341,35.75
+Parvatasana,Anantasana,8,0.7095373449605012,85.75
+Marjariasana,Parvatasana,7,0.6791974299498114,69.0
+Kati Chakrasana,Tadasana,7,0.7201905086167576,59.0
+Parvatasana,Bhujangasana,6,0.570454048084604,44.0
+Tadasana,Parvatasana,5,0.781950946818214,34.2
+Anantasana,Parvatasana,5,0.6957162711482618,43.0
+Tadasana,Kati Chakrasana,4,0.6104959520274691,71.5
+Ardhakati Chakrasana,Parvatasana,4,0.4924229303083886,69.5
+Tadasana,Ardhakati Chakrasana,3,0.5725468701413318,37.0
+Tadasana,Anantasana,3,0.5486717844819101,92.33333333333333
+Anantasana,Marjariasana,3,0.5151807177515823,83.0
+Ardhakati Chakrasana,Kati Chakrasana,2,0.6819088551717358,47.0
+Bhujangasana,Parvatasana,2,0.795047820960197,62.0
+Viparita Karani,Marjariasana,2,0.3750065317922864,65.0
+Viparita Karani,Parvatasana,2,0.903166929189576,77.0
+Viparita Karani,Anantasana,2,0.7454672585271716,108.0
+Kati Chakrasana,Parvatasana,2,0.7831246639963875,80.0
+Bhujangasana,Marjariasana,2,0.5276015744741733,61.0
+Anantasana,Ardhakati Chakrasana,1,0.3501341328639427,59.0
+Anantasana,Sarvangasana,1,0.5078873770092719,91.0
+Anantasana,Kati Chakrasana,1,0.8352984673872801,71.0
+Anantasana,Bhujangasana,1,0.3510875881760783,59.0
+Bhujangasana,Anantasana,1,0.6669086063330841,101.0
+Parvatasana,Ardhakati Chakrasana,1,0.6070366469702121,23.0
+Marjariasana,Bhujangasana,1,0.37073549526172456,81.0
+Marjariasana,Sarvangasana,1,0.6023407656876896,79.0
+Kati Chakrasana,Ardhakati Chakrasana,1,0.8344073561271773,75.0
+Bhujangasana,Tadasana,1,0.719514712404809,37.0
+Marjariasana,Anantasana,1,0.6344634687719751,77.0
+Marjariasana,Ardhakati Chakrasana,1,0.2727639313391687,49.0
+Tadasana,Bhujangasana,1,0.5280170122398925,37.0
+Sarvangasana,Bhujangasana,1,0.6127905633371082,23.0
+Sarvangasana,Marjariasana,1,0.6953769415332518,61.0
+Sarvangasana,Parvatasana,1,0.740984326119599,79.0
+Parvatasana,Vajrasana,1,0.6201686673836708,91.0
+Tadasana,Viparita Karani,1,0.5847847762948191,85.0
+Vajrasana,Tadasana,1,0.3744773272198097,91.0
+Viparita Karani,Bhujangasana,1,0.5141732162487482,45.0

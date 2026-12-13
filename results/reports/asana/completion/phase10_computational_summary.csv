@@ -1,0 +1,15 @@
+phase,phase_name,classifier_fits,fit_count_available,reported_fit_time_seconds,fit_time_available,test_records_analyzed
+10.1,Training configuration,0,True,,False,0
+10.2,Classification evaluation engine,0,True,,False,0
+10.3,Baseline models,15,True,,False,0
+10.4,Logistic Regression,15,True,,False,0
+10.5,Random Forest,30,True,,False,0
+10.6,Extra Trees,25,True,,False,0
+10.7,Support Vector Machine,20,True,,False,0
+10.8,Histogram Gradient Boosting,20,True,,False,0
+10.9,XGBoost,25,True,,False,0
+10.10,Preprocessing and imbalance comparison,20,True,,False,0
+10.11,Cross-validation performance comparison,0,True,,False,0
+10.12,Shortlisted model validation,3,True,,False,0
+10.13,Candidate serialization,1,True,8.166954200016335,True,0
+10.14,Completion and handover,0,True,0.0,True,0

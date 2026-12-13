@@ -1,0 +1,10 @@
+{
+    "total_images": 11345,
+    "duplicate_images": 3915,
+    "duplicate_groups": 1658,
+    "asana_conflict_groups": 612,
+    "correctness_conflict_groups": 104,
+    "step_conflict_groups": 1219,
+    "step_only_conflict_groups": 1046,
+    "step_only_conflict_images": 2093
+}

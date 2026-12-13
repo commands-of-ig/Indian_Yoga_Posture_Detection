@@ -1,0 +1,72 @@
+{
+    "source_phase": "9.11",
+    "destination_phase": "9.12",
+    "dataset_loader_module": "src/model_ready_dataset.py",
+    "dataset_loader_sha256": "f0851980b70aeecded34c8388f1bc3d697c34ce6056f3e43ae81944c0e8cf234",
+    "dataset_registry_path": "data/model_preparation/model_ready/dataset_registry.json",
+    "dataset_registry_sha256": "8b34ff57046a2c6f2f0b1fb908afabe34806a7ef29777dce7a8108b8db2dd973",
+    "target_encoding_path": "data/model_preparation/model_ready/target_encodings.json",
+    "target_encoding_sha256": "b73427baf1ceb47ae275653a95c2f7307db0ead4b35a03f17c7ad123e1507ad5",
+    "primary_tasks": [
+        "asana",
+        "supervised_correctness"
+    ],
+    "asana_classes": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Sarvangasana",
+        "Tadasana",
+        "Vajrasana",
+        "Viparita Karani"
+    ],
+    "supported_correctness_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "candidate_pipeline_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+    ],
+    "candidate_imbalance_strategies": [
+        "none",
+        "balanced_weights",
+        "random_oversampling"
+    ],
+    "formal_cv_fold_counts": {
+        "asana": 5,
+        "supervised_correctness": 3
+    },
+    "fit_preprocessing_inside_cv_folds": true,
+    "apply_resampling_inside_cv_folds": true,
+    "preserve_heldout_distribution": true,
+    "reference_binary_training_allowed": false,
+    "validation_for_model_selection_allowed": true,
+    "test_for_model_selection_allowed": false,
+    "final_pipeline_selected": false,
+    "final_preprocessing_policy_frozen": false,
+    "ready_for_phase_9_12": true
+}

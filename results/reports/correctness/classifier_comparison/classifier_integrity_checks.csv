@@ -1,0 +1,105 @@
+check_name,status
+Correct previous phase,PASS
+Baseline training completed,PASS
+Ready for Phase 11.4,PASS
+Correct handover destination,PASS
+Previous integrity checks passed,PASS
+Previous protected artifacts unchanged,PASS
+Correct training record count,PASS
+Correct training group count,PASS
+Correct target encoding,PASS
+Three frozen folds,PASS
+Nine completed baseline fits,PASS
+Complete baseline OOF assignments,PASS
+No previous group leakage,PASS
+Frozen assignments preserved,PASS
+Validation remains reserved,PASS
+Test remains reserved,PASS
+Previous protected artifacts verified,PASS
+Original configuration remains unchanged,PASS
+Six optimized experiments,PASS
+Unique experiment identifiers,PASS
+Eighteen planned classifier fits,PASS
+No diagnostic-only experiments,PASS
+No unnecessary class resampling,PASS
+CE001: tree budget,PASS
+CE001: worker budget,PASS
+CH001: iteration budget,PASS
+CH002: iteration budget,PASS
+CX001: tree budget,PASS
+CX001: worker budget,PASS
+Correct frozen training dimensions,PASS
+Correct binary target distribution,PASS
+Three zero-feature records,PASS
+Existing geometric baseline available,PASS
+Existing baseline has complete OOF cohort,PASS
+Baseline and new experiments use identical records,PASS
+Baseline frozen fold alignment,PASS
+Baseline frozen actual_id alignment,PASS
+Baseline frozen similarity_group_id alignment,PASS
+Independent verification: oof_accuracy,PASS
+Independent verification: oof_macro_f1,PASS
+Independent verification: oof_balanced_accuracy,PASS
+Independent verification: oof_wrong_recall,PASS
+Independent verification: oof_right_recall,PASS
+Independent verification: oof_false_acceptance_rate,PASS
+Independent verification: oof_prediction_coverage,PASS
+Six completed classifier configurations,PASS
+Eighteen completed CV folds,PASS
+Unique experiment-fold combinations,PASS
+Complete OOF prediction records,PASS
+Unique experiment-image predictions,PASS
+Exactly one OOF assignment per record,PASS
+Valid binary predictions and abstentions,PASS
+All experiments eligible for selection,PASS
+Complete per-asana metrics,PASS
+Complete per-class metrics,PASS
+Complete confusion matrix accounting,PASS
+CE001: complete OOF cohort,PASS
+CE001: exactly three abstentions,PASS
+CE001: zero-feature gating,PASS
+CE001: no group leakage,PASS
+CE001: frozen fold alignment,PASS
+CE001: expected feature width,PASS
+CE001: confusion matrix accounting,PASS
+CH001: complete OOF cohort,PASS
+CH001: exactly three abstentions,PASS
+CH001: zero-feature gating,PASS
+CH001: no group leakage,PASS
+CH001: frozen fold alignment,PASS
+CH001: expected feature width,PASS
+CH001: confusion matrix accounting,PASS
+CH002: complete OOF cohort,PASS
+CH002: exactly three abstentions,PASS
+CH002: zero-feature gating,PASS
+CH002: no group leakage,PASS
+CH002: frozen fold alignment,PASS
+CH002: expected feature width,PASS
+CH002: confusion matrix accounting,PASS
+CL001: complete OOF cohort,PASS
+CL001: exactly three abstentions,PASS
+CL001: zero-feature gating,PASS
+CL001: no group leakage,PASS
+CL001: frozen fold alignment,PASS
+CL001: expected feature width,PASS
+CL001: confusion matrix accounting,PASS
+CL002: complete OOF cohort,PASS
+CL002: exactly three abstentions,PASS
+CL002: zero-feature gating,PASS
+CL002: no group leakage,PASS
+CL002: frozen fold alignment,PASS
+CL002: expected feature width,PASS
+CL002: confusion matrix accounting,PASS
+CX001: complete OOF cohort,PASS
+CX001: exactly three abstentions,PASS
+CX001: zero-feature gating,PASS
+CX001: no group leakage,PASS
+CX001: frozen fold alignment,PASS
+CX001: expected feature width,PASS
+CX001: confusion matrix accounting,PASS
+Eighteen completed or resumed fits,PASS
+Preprocessing fit budget respected,PASS
+All protected artifacts remain unchanged,PASS
+Complete paired fold comparison,PASS
+Two conditioning candidates selected,PASS
+Conditioning candidates have distinct families,PASS

@@ -1,0 +1,62 @@
+check,passed
+Previous quality phase completed,True
+Reference verification handover available,True
+Handover integrity verified,True
+Previous phase excluded test refinement,True
+Frozen artifact registry available,True
+Frozen artifact verified: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact verified: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact verified: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact verified: models/optimized/optimized_decision_policy.json,True
+Reference engine synthetic tests passed,True
+125 geometric features available,True
+125 availability masks available,True
+Master identifiers unique,True
+Similarity groups isolated,True
+supervised_correctness/train: unique identifiers,True
+supervised_correctness/train: valid asana labels,True
+supervised_correctness/train: split membership verified,True
+supervised_correctness/train: valid correctness labels,True
+reference/train: unique identifiers,True
+reference/train: valid asana labels,True
+reference/train: split membership verified,True
+reference/train: valid correctness labels,True
+train: reference labels are Right,True
+step/train: unique identifiers,True
+step/train: valid asana labels,True
+step/train: split membership verified,True
+supervised_correctness/validation: unique identifiers,True
+supervised_correctness/validation: valid asana labels,True
+supervised_correctness/validation: split membership verified,True
+supervised_correctness/validation: valid correctness labels,True
+reference/validation: unique identifiers,True
+reference/validation: valid asana labels,True
+reference/validation: split membership verified,True
+reference/validation: valid correctness labels,True
+validation: reference labels are Right,True
+step/validation: unique identifiers,True
+step/validation: valid asana labels,True
+step/validation: split membership verified,True
+Verified correctness identifiers unique,True
+Verified step identifiers unique,True
+Development labels available,True
+Feature identifiers unique,True
+Only development features retained,True
+Feature masks are binary,True
+Available feature values are finite,True
+Right training references available,True
+Validation records available,True
+Reference and validation groups disjoint,True
+At least one usable reference profile,True
+Reference feature support respected,True
+Reference scales positive and finite,True
+Reference feature identities unique,True
+Exactly three scoring approaches per image,True
+No duplicate scoring records,True
+Scoring contains validation records only,True
+Frozen artifact unchanged: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact unchanged: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact unchanged: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact unchanged: models/optimized/optimized_decision_policy.json,True
+Reference construction used Right labels only,True
+Reference construction used training only,True

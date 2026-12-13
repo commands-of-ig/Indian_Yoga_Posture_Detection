@@ -1,0 +1,20 @@
+actual_asana,quality_rejection_reason,records
+Anantasana,accepted,1
+Anantasana,no_pose_detected,3
+Ardhakati Chakrasana,accepted,3
+Ardhakati Chakrasana,no_pose_detected,3
+Bhujangasana,accepted,3
+Bhujangasana,no_pose_detected,3
+Kati Chakrasana,accepted,1
+Kati Chakrasana,no_pose_detected,3
+Marjariasana,accepted,1
+Marjariasana,no_pose_detected,2
+Parvatasana,accepted,2
+Parvatasana,no_pose_detected,2
+Sarvangasana,accepted,1
+Sarvangasana,no_pose_detected,2
+Tadasana,accepted,2
+Tadasana,no_pose_detected,2
+Vajrasana,accepted,2
+Vajrasana,no_pose_detected,2
+Viparita Karani,no_pose_detected,2

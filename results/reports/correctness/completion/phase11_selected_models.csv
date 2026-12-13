@@ -1,0 +1,3 @@
+task,candidate_id,classifier_family,pipeline_id,training_records,validation_records,output_classes,model_path,model_sha256
+asana,SC001,HGB,P02,4515,975,10,models/asana/asana_candidate_SC001.joblib,0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad
+supervised_correctness,CH001,HGB,P02,4416,955,2,models/correctness/correctness_candidate_CH001.joblib,829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316

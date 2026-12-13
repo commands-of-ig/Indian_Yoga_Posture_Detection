@@ -1,0 +1,138 @@
+{
+    "policy_version": "1.0-draft",
+    "phase": "7.3",
+    "policy_status": "pending_training_coverage_review",
+    "normalization_configuration_frozen": false,
+    "primary_dataset": {
+        "source": "baseline_landmarks_only",
+        "merge_recovered_landmarks": false,
+        "preserve_original_split_assignments": true,
+        "drop_images_during_normalization": false
+    },
+    "landmark_schema": {
+        "landmark_count": 33,
+        "landmark_names": [
+            "nose",
+            "left_eye_inner",
+            "left_eye",
+            "left_eye_outer",
+            "right_eye_inner",
+            "right_eye",
+            "right_eye_outer",
+            "left_ear",
+            "right_ear",
+            "mouth_left",
+            "mouth_right",
+            "left_shoulder",
+            "right_shoulder",
+            "left_elbow",
+            "right_elbow",
+            "left_wrist",
+            "right_wrist",
+            "left_pinky",
+            "right_pinky",
+            "left_index",
+            "right_index",
+            "left_thumb",
+            "right_thumb",
+            "left_hip",
+            "right_hip",
+            "left_knee",
+            "right_knee",
+            "left_ankle",
+            "right_ankle",
+            "left_heel",
+            "right_heel",
+            "left_foot_index",
+            "right_foot_index"
+        ],
+        "coordinate_attributes": [
+            "x",
+            "y",
+            "z"
+        ],
+        "confidence_attributes": [
+            "visibility",
+            "presence"
+        ],
+        "core_joint_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+        ]
+    },
+    "confidence_policy": {
+        "visibility_threshold": 0.5,
+        "presence_threshold": 0.5,
+        "require_finite_attributes": true,
+        "require_confidence_in_unit_interval": true,
+        "confidence_thresholds_are": "engineering_baseline",
+        "anatomical_accuracy_guaranteed": false
+    },
+    "translation": {
+        "method": "hip_center",
+        "hip_indices": [
+            23,
+            24
+        ],
+        "require_both_hips_reliable": true
+    },
+    "scale_normalization": {
+        "method": "shoulder_to_hip_center_distance",
+        "shoulder_indices": [
+            11,
+            12
+        ],
+        "require_all_four_anchors_reliable": true,
+        "numerical_epsilon": 1e-08,
+        "image_geometry": "2D",
+        "world_geometry": "3D",
+        "proposed_image_minimum_scale": 0.02,
+        "proposed_world_minimum_scale": 0.1,
+        "clamp_small_scale_to_threshold": false
+    },
+    "image_coordinate_conversion": {
+        "x": "x",
+        "y": "y * height / width",
+        "z": "z",
+        "coordinate_units": "image_width_units",
+        "image_z_is_calibrated_metric_depth": false
+    },
+    "world_coordinate_conversion": {
+        "use_original_estimated_coordinates": true,
+        "coordinates_are_estimated": true
+    },
+    "orientation_policy": {
+        "preserve_body_orientation": true,
+        "rotation_alignment": false,
+        "left_right_mirroring": false
+    },
+    "missing_value_policy": {
+        "unreliable_coordinate_value": "NaN",
+        "preserve_visibility": true,
+        "preserve_presence": true,
+        "generate_landmark_reliability_masks": true,
+        "generate_normalized_coordinate_masks": true,
+        "generate_source_eligibility_flags": true,
+        "unreliable_anchor_action": "mark_source_geometry_unavailable",
+        "anchor_fallback_enabled": false,
+        "coordinate_clipping_enabled": false,
+        "imputation_during_normalization": false
+    },
+    "data_leakage_prevention": {
+        "configuration_analysis_partition": "train",
+        "validation_feature_values_used": false,
+        "test_feature_values_used": false,
+        "fit_future_imputers_on_training_only": true,
+        "fit_future_scalers_on_training_only": true
+    }
+}

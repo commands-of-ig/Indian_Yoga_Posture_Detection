@@ -1,0 +1,4 @@
+fold,fit_records,evaluation_records,fit_groups,evaluation_groups,fit_wrong,fit_right,evaluation_wrong,evaluation_right,group_leakage
+1,2950,1466,2255,1183,1454,1496,724,742,0
+2,2951,1465,2257,1181,1455,1496,723,742,0
+3,2931,1485,2364,1074,1447,1484,731,754,0

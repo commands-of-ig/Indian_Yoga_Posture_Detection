@@ -1,0 +1,19 @@
+asana,correctness,records,matching_steps,step_agreement_rate
+Anantasana,Right,36,25,0.6944444444444444
+Anantasana,Wrong,38,14,0.3684210526315789
+Ardhakati Chakrasana,Right,54,35,0.6481481481481481
+Ardhakati Chakrasana,Wrong,58,32,0.5517241379310345
+Bhujangasana,Right,25,25,1.0
+Bhujangasana,Wrong,21,21,1.0
+Kati Chakrasana,Right,36,17,0.4722222222222222
+Kati Chakrasana,Wrong,29,12,0.41379310344827586
+Marjariasana,Right,89,24,0.2696629213483146
+Marjariasana,Wrong,78,26,0.3333333333333333
+Parvatasana,Right,154,92,0.5974025974025974
+Parvatasana,Wrong,167,77,0.46107784431137727
+Sarvangasana,Right,7,7,1.0
+Tadasana,Right,24,24,1.0
+Tadasana,Wrong,11,11,1.0
+Vajrasana,Right,8,3,0.375
+Vajrasana,Wrong,9,3,0.3333333333333333
+Viparita Karani,Right,13,13,1.0

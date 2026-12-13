@@ -1,0 +1,48 @@
+{
+    "source_phase": "12.9.3",
+    "destination_phase": "12.9.4",
+    "destination_task": "step_aware_geometric_reference_verification",
+    "quality_policy_path": "models/refined/provisional_input_quality_policy.json",
+    "quality_configuration": {
+        "configuration_id": "QG001",
+        "minimum_available_features": 1,
+        "minimum_reliable_landmarks": 0,
+        "minimum_asana_confidence": 0.0,
+        "require_reliable_torso": false,
+        "require_upper_and_lower_body": false
+    },
+    "quality_policy_deployed": false,
+    "recommend_further_quality_validation": false,
+    "reference_construction_split": "train",
+    "reference_evaluation_split": "validation",
+    "reference_labels": [
+        "Right"
+    ],
+    "require_step_label_verification": true,
+    "allow_assuming_last_step_is_final_pose": false,
+    "require_similarity_group_support": true,
+    "require_feature_availability_masks": true,
+    "allow_test_records": false,
+    "allow_classifier_retraining": false,
+    "maximum_threads": 2,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "quality_artifact_sha256": {
+        "results/reports/refinement/quality/large_validation_quality_comparison.csv": "8b903c899516d18b8a964121245def164541ee7d76d887db433244034019f16a",
+        "results/reports/refinement/quality/per_asana_quality_performance.csv": "02b536fb604097ec0b9853b193e2b341a1ac00dcc4dbf8e82ccb93954a92aff9",
+        "results/reports/refinement/quality/quality_gated_recovery_validation.csv": "6ab0fd76af2253d512acc15f5a796f73ae4fbf6cd6426fa2ef28c091c7a2b647",
+        "results/reports/refinement/quality/quality_gating_integrity_checks.csv": "cb72f2b6f6e413654bd0c7df9d2847171b6bac71082842425ef215f87e851020",
+        "results/reports/refinement/quality/quality_rejection_reasons.csv": "450ad0750d84b1c059bbb7405e058cbe1df374c478b3f0f7caacc1b7317c10fd",
+        "results/reports/refinement/quality/recovery_validation_quality_comparison.csv": "cbc488dce5e3f94dfb13297daefeda0cd30352e628168fc345174dcd9f8f128b",
+        "results/reports/refinement/quality/training_quality_configuration_grid.csv": "8959f5674f69dc1cb3ce575308873c6175053ad67c331766bb809edf299b5314",
+        "data/model_refinement/quality/asana_partial_quality_validation.csv": "f4fcdec98ba1ca5130e1c88633e0d91394c93d076c92c36a881f116242958779",
+        "data/model_refinement/quality/correctness_partial_quality_validation.csv": "778e7b414c75d05a8f4cae59e61adcb238b5c30f52d024573e8e3521d5cd48af",
+        "models/refined/provisional_input_quality_policy.json": "0985bed3563352aff80a5d12162c0444cca8759df74d7f9cfd6a58f59ba306b7"
+    },
+    "clinical_safety_validated": false,
+    "ready_for_phase_12_9_4": true
+}

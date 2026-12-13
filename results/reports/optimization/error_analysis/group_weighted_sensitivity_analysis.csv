@@ -1,0 +1,3 @@
+task,records,similarity_groups,largest_group_records,largest_group_fraction,image_weighted_accuracy,equal_group_weighted_accuracy,image_weighted_coverage,equal_group_weighted_coverage,accuracy_difference_percentage_points
+asana,939,905,10,0.010649627263045794,0.8423855165069223,0.8419152854511971,1.0,1.0,-0.047023105572518986
+correctness,915,881,10,0.01092896174863388,0.5693989071038251,0.5733257661748014,0.7213114754098361,0.7276958002270147,0.39268590709762297

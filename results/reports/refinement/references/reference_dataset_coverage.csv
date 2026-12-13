@@ -1,0 +1,37 @@
+split,asana,correctness,total_records,feature_records,verified_step_records,feature_record_coverage
+train,Anantasana,Right,198,167,198,0.8434343434343434
+train,Anantasana,Wrong,206,187,206,0.9077669902912622
+train,Ardhakati Chakrasana,Right,357,282,357,0.7899159663865546
+train,Ardhakati Chakrasana,Wrong,294,252,294,0.8571428571428571
+train,Bhujangasana,Right,305,228,131,0.7475409836065574
+train,Bhujangasana,Wrong,227,182,123,0.801762114537445
+train,Kati Chakrasana,Right,224,156,224,0.6964285714285714
+train,Kati Chakrasana,Wrong,157,131,157,0.8343949044585988
+train,Marjariasana,Right,591,410,591,0.6937394247038917
+train,Marjariasana,Wrong,524,383,524,0.7309160305343512
+train,Parvatasana,Right,962,693,962,0.7203742203742204
+train,Parvatasana,Wrong,982,777,982,0.7912423625254582
+train,Sarvangasana,Right,66,42,66,0.6363636363636364
+train,Tadasana,Right,361,269,125,0.7451523545706371
+train,Tadasana,Wrong,289,220,77,0.7612456747404844
+train,Vajrasana,Right,45,33,45,0.7333333333333333
+train,Vajrasana,Wrong,60,46,60,0.7666666666666667
+train,Viparita Karani,Right,86,57,86,0.6627906976744186
+validation,Anantasana,Right,42,36,42,0.8571428571428571
+validation,Anantasana,Wrong,44,38,44,0.8636363636363636
+validation,Ardhakati Chakrasana,Right,75,54,75,0.72
+validation,Ardhakati Chakrasana,Wrong,63,58,63,0.9206349206349206
+validation,Bhujangasana,Right,65,49,28,0.7538461538461538
+validation,Bhujangasana,Wrong,49,43,24,0.8775510204081632
+validation,Kati Chakrasana,Right,48,36,48,0.75
+validation,Kati Chakrasana,Wrong,34,29,34,0.8529411764705882
+validation,Marjariasana,Right,127,89,127,0.7007874015748031
+validation,Marjariasana,Wrong,112,78,112,0.6964285714285714
+validation,Parvatasana,Right,206,154,206,0.7475728155339806
+validation,Parvatasana,Wrong,210,167,210,0.7952380952380952
+validation,Sarvangasana,Right,14,7,14,0.5
+validation,Tadasana,Right,78,65,27,0.8333333333333334
+validation,Tadasana,Wrong,62,41,15,0.6612903225806451
+validation,Vajrasana,Right,10,9,10,0.9
+validation,Vajrasana,Wrong,13,9,13,0.6923076923076923
+validation,Viparita Karani,Right,18,13,18,0.7222222222222222

@@ -1,0 +1,226 @@
+{
+    "phase": "9.1",
+    "phase_name": "Model Preparation Handover and Input Verification",
+    "created_at_utc": "2026-12-12T20:10:20.645233+00:00",
+    "source_phase": "8.16",
+    "phase_8_verified": true,
+    "phase_8_completion_checks_passed": 19,
+    "handover_checks": {
+        "phase_8_completed": true,
+        "feature_engineering_completed": true,
+        "ready_for_phase_9": true,
+        "all_completion_checks_passed": true,
+        "primary_records_preserved": true,
+        "all_features_validated": true,
+        "zero_numerical_mismatches": true,
+        "zero_mask_mismatches": true,
+        "zero_hash_leakage": true,
+        "zero_similarity_group_leakage": true,
+        "protected_files_unchanged": true,
+        "frozen_implementations_unchanged": true,
+        "handover_ready": true,
+        "correct_destination_phase": true,
+        "no_models_trained": true,
+        "no_preprocessing_fitted": true,
+        "no_feature_selection": true,
+        "no_imputation": true,
+        "no_scaling": true,
+        "direct_model_fitting_not_yet_approved": true
+    },
+    "handover_checks_passed": 20,
+    "handover_checks_total": 20,
+    "primary_records_verified": 6920,
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "candidate_predictors": 250,
+    "primary_tasks": [
+        "asana",
+        "supervised_correctness"
+    ],
+    "tasks_verified": 6,
+    "task_datasets_verified": 18,
+    "phase_8_inventory_artifacts_verified": 103,
+    "historical_artifacts_verified": 106,
+    "completion_summary_current_sha256": "858419b02bf6bf4aec9ac5dbc318b8a50854d2df2614c060ecd5d366c39e6a88",
+    "task_schema_report_rows": 18,
+    "training_class_report_rows": 97,
+    "preparation_requirements_verified": 16,
+    "task_summary": {
+        "asana": {
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "total_records": 6429,
+            "task_classes": 10,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 4515,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "available_measurements": 305659,
+                "missing_measurements": 258716,
+                "feature_availability_percentage": 54.158848283499445,
+                "class_imbalance_ratio": 35.0
+            },
+            "verification_passed": true
+        },
+        "correctness": {
+            "split_distribution": {
+                "train": 4785,
+                "validation": 1044,
+                "test": 1003
+            },
+            "total_records": 6832,
+            "task_classes": 2,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 4785,
+                "zero_feature_records": 3,
+                "complete_feature_records": 451,
+                "available_measurements": 327570,
+                "missing_measurements": 270555,
+                "feature_availability_percentage": 54.76614420062696,
+                "class_imbalance_ratio": 1.0759219088937093
+            },
+            "verification_passed": true
+        },
+        "conditioned_correctness": {
+            "split_distribution": {
+                "train": 4515,
+                "validation": 975,
+                "test": 939
+            },
+            "total_records": 6429,
+            "task_classes": 18,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 4515,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "available_measurements": 305659,
+                "missing_measurements": 258716,
+                "feature_availability_percentage": 54.158848283499445,
+                "class_imbalance_ratio": 23.545454545454547
+            },
+            "verification_passed": true
+        },
+        "supervised_correctness": {
+            "split_distribution": {
+                "train": 4416,
+                "validation": 955,
+                "test": 915
+            },
+            "total_records": 6286,
+            "task_classes": 16,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 4416,
+                "zero_feature_records": 3,
+                "complete_feature_records": 419,
+                "available_measurements": 299636,
+                "missing_measurements": 252364,
+                "feature_availability_percentage": 54.28188405797101,
+                "class_imbalance_ratio": 23.545454545454547
+            },
+            "verification_passed": true
+        },
+        "reference": {
+            "split_distribution": {
+                "train": 99,
+                "validation": 20,
+                "test": 24
+            },
+            "total_records": 143,
+            "task_classes": 2,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 99,
+                "zero_feature_records": 0,
+                "complete_feature_records": 0,
+                "available_measurements": 6023,
+                "missing_measurements": 6352,
+                "feature_availability_percentage": 48.670707070707074,
+                "class_imbalance_ratio": 1.3571428571428572
+            },
+            "verification_passed": true
+        },
+        "step": {
+            "split_distribution": {
+                "train": 4005,
+                "validation": 858,
+                "test": 826
+            },
+            "total_records": 5689,
+            "task_classes": 49,
+            "hash_leakage": 0,
+            "similarity_group_leakage": 0,
+            "training_statistics": {
+                "training_records": 4005,
+                "zero_feature_records": 1,
+                "complete_feature_records": 348,
+                "available_measurements": 274672,
+                "missing_measurements": 225953,
+                "feature_availability_percentage": 54.8658177278402,
+                "class_imbalance_ratio": 15.266666666666667
+            },
+            "verification_passed": true
+        }
+    },
+    "software_environment": {
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scipy": "1.17.1",
+        "scikit-learn": "1.9.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "joblib": "1.6.0",
+        "imbalanced-learn": "not_installed",
+        "xgboost": "3.2.0",
+        "lightgbm": "not_installed",
+        "catboost": "not_installed"
+    },
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "identity_columns_excluded_from_predictors": true,
+    "target_columns_excluded_from_predictors": true,
+    "original_task_membership_verified": true,
+    "original_available_target_fields_verified": true,
+    "frozen_feature_order_preserved": true,
+    "frozen_implementations_unchanged": true,
+    "protected_files_unchanged": true,
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "cross_partition_hash_leakage": 0,
+    "similarity_group_leakage": 0,
+    "availability_masks_binary": true,
+    "missing_values_preserved_as_nan": true,
+    "exploratory_analysis_partition": "train",
+    "validation_used_for_feature_selection": false,
+    "test_used_for_feature_selection": false,
+    "test_used_for_model_selection": false,
+    "feature_selection_applied": false,
+    "imputation_applied": false,
+    "feature_scaling_applied": false,
+    "resampling_applied": false,
+    "preprocessing_parameters_fitted": false,
+    "primary_records_removed": 0,
+    "models_trained": 0,
+    "anatomical_accuracy_established": false,
+    "output_file_sha256": {
+        "results/reports/model_preparation_input_inventory.csv": "80834e8c30784dc50d8ea892eac6f3bca811b9bbfc54fdc59e9eddda2211bcf9",
+        "results/reports/model_preparation_task_schema.csv": "10d35bb75a56350cf284732b50a7bb5e6319d4ef454bba6760a6d1700bb3b839",
+        "results/reports/model_preparation_training_classes.csv": "181521f796c454ecff2966b4ebb15fb5eb4f4c5b3acd041103c8d41bae58e0be"
+    },
+    "model_preparation_input_verification_passed": true,
+    "ready_for_predictor_target_separation": true,
+    "ready_for_direct_model_fitting": false
+}

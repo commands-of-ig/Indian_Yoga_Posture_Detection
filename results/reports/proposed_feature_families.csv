@@ -1,0 +1,8 @@
+feature_family,coordinate_source,geometry,proposed_feature_count,unit,requires_torso_normalization,definition_status
+joint_angles_2d,baseline_image,aspect_corrected_xy,10.0,degrees,False,proposed
+joint_angles_3d,baseline_world,xyz,10.0,degrees,False,proposed
+torso_orientation,image_and_world,camera_relative,,to_be_defined,False,proposed
+bilateral_symmetry,derived_features,left_right_comparison,,to_be_defined,,proposed
+normalized_distances,normalized_landmarks,2d_and_3d,,torso_units,True,proposed
+distance_ratios,reliable_geometry,distance_ratios,,dimensionless,False,proposed
+availability_masks,derived_features,binary_availability,,binary,,proposed

@@ -1,0 +1,17 @@
+asana_name,correctness,image_count,unique_groups,largest_class_group,largest_group_percentage
+Anantasana,Right,283,261,6,2.12
+Anantasana,Wrong,294,278,4,1.36
+Ardhakati Chakrasana,Right,507,259,152,29.98
+Ardhakati Chakrasana,Wrong,420,216,107,25.48
+Bhujangasana,Right,435,381,4,0.92
+Bhujangasana,Wrong,325,298,3,0.92
+Kati Chakrasana,Right,320,251,18,5.62
+Kati Chakrasana,Wrong,225,137,28,12.44
+Marjariasana,Right,845,780,4,0.47
+Marjariasana,Wrong,748,696,3,0.4
+Parvatasana,Right,1375,1095,12,0.87
+Parvatasana,Wrong,1402,1144,6,0.43
+Tadasana,Right,516,499,3,0.58
+Tadasana,Wrong,413,400,4,0.97
+Vajrasana,Right,65,65,1,1.54
+Vajrasana,Wrong,86,86,1,1.16

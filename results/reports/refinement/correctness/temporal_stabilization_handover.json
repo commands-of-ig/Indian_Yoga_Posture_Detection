@@ -1,0 +1,53 @@
+{
+    "source_phase": "12.9.5",
+    "destination_phase": "12.9.6",
+    "destination_task": "lightweight_temporal_prediction_stabilization",
+    "correctness_refinement_policy_path": "models/refined/provisional_correctness_refinement_policy.json",
+    "correctness_refinement_policy_sha256": "3ce6bc45f45e3ee6e5e331a55be5dd6c89d98c7289fe1e1d6bb7dce80ad6ac14",
+    "geometric_refinement_candidate_accepted": false,
+    "recommended_thresholds": {
+        "Anantasana": null,
+        "Ardhakati Chakrasana": null,
+        "Bhujangasana": null,
+        "Kati Chakrasana": null,
+        "Marjariasana": null,
+        "Parvatasana": null,
+        "Tadasana": null,
+        "Vajrasana": null
+    },
+    "recommended_temporal_window_sizes": [
+        3,
+        5,
+        7
+    ],
+    "maximum_threads": 2,
+    "allow_test_records": false,
+    "allow_classifier_retraining": false,
+    "allow_frozen_model_modification": false,
+    "require_abstention_preservation": true,
+    "require_pose_loss_reset": true,
+    "require_temporal_latency_evaluation": true,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "refinement_artifact_sha256": {
+        "data/model_refinement/correctness/predicted_asana_reference_scores.csv": "5456d4fe1c769fbe5ea42f09840ec1945a20f3a1e1c7337c2d332e4effea70a6",
+        "data/model_refinement/correctness/correctness_refinement_partition.csv": "c353831adcae1eed8aba8839169245e5e85d1161ff0cb44485bac210cca8a79b",
+        "results/reports/refinement/correctness/asana_conditioned_threshold_grid.csv": "7301add6efb2ab9f068217e6a04b4f627a539f51d9855cb5ae372146ce1da5fc",
+        "results/reports/refinement/correctness/selected_asana_thresholds.csv": "015e0a382131c10e52964b928174972c4c23e41c037a3e17cb92f7ebc8755e0f",
+        "results/reports/refinement/correctness/correctness_refinement_comparison.csv": "a13fb0351df6a1eb7d8c5f6b4bc3ae379f2e2ee1049416fd01adeeeb2dcd4756",
+        "data/model_refinement/correctness/refined_correctness_assessment.csv": "df4748a9ee72a0f0524d8baba2604507f18fe9e7651a413012c492f88490dd7b",
+        "results/reports/refinement/correctness/per_asana_correctness_refinement.csv": "36d59bec1039934673f051d510240b1099bfe28d2fd4f77a98a8a58a6f8f5de3",
+        "results/reports/refinement/correctness/joint_refinement_performance.csv": "44eaacfd0ae881dc7bbb503dc63c2c4b768011fe9b54064d3df794b92bc9fc0c",
+        "results/reports/refinement/correctness/geometric_rejection_records.csv": "1073462ffb077284a74d15c14d38fc5b09b7395c38e5a825253761e8a5abe04d",
+        "results/reports/refinement/correctness/predicted_asana_reference_coverage.csv": "236570505f219534985815346afe665e44abe8ac78871675af267aaa912516e2",
+        "results/reports/refinement/correctness/refinement_acceptance_criteria.csv": "24626f27a743b79aa5198b0e87545f5a0c08d15a45e2e7f5f0cc3c511ce5948a",
+        "results/reports/refinement/correctness/correctness_refinement_integrity.csv": "1dc703c0fff78d4770c8abb92b5b17b30f2cac79270927f6b92e0497f5072538",
+        "models/refined/provisional_correctness_refinement_policy.json": "3ce6bc45f45e3ee6e5e331a55be5dd6c89d98c7289fe1e1d6bb7dce80ad6ac14"
+    },
+    "clinical_safety_validated": false,
+    "ready_for_phase_12_9_6": true
+}

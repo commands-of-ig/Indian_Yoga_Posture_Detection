@@ -1,0 +1,4 @@
+asana_outcome,records,similarity_groups,covered_records,abstained_records,correct_predictions,incorrect_accepted_predictions,high_confidence_errors,accuracy,coverage,covered_accuracy,mean_available_features,wrong_records,right_records,false_acceptances,false_rejections,false_acceptance_rate,covered_false_acceptance_rate,false_rejection_rate,joint_accuracy
+asana_recognized_correctly,781,753,576,205,463,113,6,0.5928297055057619,0.737516005121639,0.8038194444444444,69.17029449423815,389,392,36,77,0.09254498714652956,0.11920529801324503,0.19642857142857142,0.5928297055057619
+asana_misclassified,134,131,84,50,58,26,2,0.43283582089552236,0.6268656716417911,0.6904761904761905,59.32835820895522,63,71,7,19,0.1111111111111111,0.16666666666666666,0.2676056338028169,0.0
+asana_abstained,0,0,0,0,0,0,0,,,,,0,0,0,0,,,,

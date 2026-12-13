@@ -1,0 +1,7 @@
+experiment_id,model_name,representation,cv_macro_f1_mean,cv_macro_f1_std,source_phase
+E003,Logistic Regression,geometry,0.5986537820019713,0.0193940339240013,10.3
+E002,Logistic Regression,masks,0.2181651840597098,0.02022214787665238,10.3
+E001,Dummy Classifier,masks,0.04920722397840057,0.0018681361811621294,10.3
+LR002,Logistic Regression,combined,0.6047338829482306,0.01585733468264461,10.4
+LR003,Logistic Regression,combined,0.5964219828426691,0.02217732216690576,10.4
+LR006,Logistic Regression,combined,0.5742950152625601,0.02394810383243769,10.4

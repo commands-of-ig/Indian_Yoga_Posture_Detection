@@ -1,0 +1,5 @@
+task,policy,records,correct_predictions,covered_records,accuracy,coverage,covered_accuracy,wrong_records,false_acceptances,false_acceptance_rate,joint_accuracy
+asana,base,1,1,1,1.0,1.0,1.0,,,,
+asana,optimized,1,1,1,1.0,1.0,1.0,,,,
+correctness,base,1,1,1,1.0,1.0,1.0,0.0,0.0,,1.0
+correctness,optimized,1,1,1,1.0,1.0,1.0,0.0,0.0,,1.0

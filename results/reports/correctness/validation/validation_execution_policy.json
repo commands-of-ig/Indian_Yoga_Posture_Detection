@@ -1,0 +1,88 @@
+{
+    "phase": "11.6",
+    "roadmap_version": "optimized_8_subphases",
+    "shortlist": [
+        {
+            "experiment_id": "CH001",
+            "conditioning_mode": "pooled",
+            "configuration": {
+                "experiment_id": "CH001",
+                "classifier_family": "HGB",
+                "classifier_name": "Histogram Gradient Boosting",
+                "pipeline_id": "P02",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Geometry-only HGB with native missing values",
+                "parameters": {
+                    "loss": "log_loss",
+                    "learning_rate": 0.1,
+                    "max_iter": 100,
+                    "max_leaf_nodes": 15,
+                    "max_depth": null,
+                    "min_samples_leaf": 20,
+                    "l2_regularization": 1.0,
+                    "max_bins": 64,
+                    "early_stopping": false,
+                    "random_state": 42
+                }
+            },
+            "cv_macro_f1_mean": 0.6855768219769308,
+            "cv_balanced_accuracy_mean": 0.6857426617775486,
+            "cv_macro_f1_std": 0.0120164463180245
+        },
+        {
+            "experiment_id": "CC001",
+            "conditioning_mode": "one_hot_asana",
+            "configuration": {
+                "experiment_id": "CC001",
+                "classifier_family": "HGB",
+                "classifier_name": "Histogram Gradient Boosting",
+                "pipeline_id": "P02",
+                "imbalance_strategy": "none",
+                "diagnostic_only": false,
+                "description": "Geometry-only HGB with native missing values",
+                "parameters": {
+                    "loss": "log_loss",
+                    "learning_rate": 0.1,
+                    "max_iter": 100,
+                    "max_leaf_nodes": 15,
+                    "max_depth": null,
+                    "min_samples_leaf": 20,
+                    "l2_regularization": 1.0,
+                    "max_bins": 64,
+                    "early_stopping": false,
+                    "random_state": 42
+                },
+                "parent_experiment_id": "CH001",
+                "conditioning_mode": "one_hot_asana",
+                "conditioning_source": "ground_truth",
+                "conditioning_features": 8
+            },
+            "cv_macro_f1_mean": 0.7059247670585055,
+            "cv_balanced_accuracy_mean": 0.7059376642672174,
+            "cv_macro_f1_std": 0.010265767799880029
+        }
+    ],
+    "training_records": 4416,
+    "validation_records": 955,
+    "planned_classifier_fits": 2,
+    "maximum_parallel_workers": 2,
+    "asana_model_sha256": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+    "selection_metric": "validation_macro_f1",
+    "selection_tie_breakers": [
+        "validation_balanced_accuracy_desc",
+        "predictor_count_asc",
+        "cv_macro_f1_mean_desc",
+        "experiment_id_asc"
+    ],
+    "diagnostic_scenarios_eligible": false,
+    "test_evaluation_allowed": false,
+    "software_environment": {
+        "python": "3.11.9",
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.9.1",
+        "xgboost": "3.2.0",
+        "joblib": "1.6.0"
+    }
+}

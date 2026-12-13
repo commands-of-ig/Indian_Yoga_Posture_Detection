@@ -1,0 +1,33 @@
+task,analysis_scope,fold,fitting_records,evaluation_records,fitting_classes,evaluation_classes,fitting_groups,evaluation_groups,group_leakage,class_coverage_verified
+asana,overall,1,3527,988,10,10,2865,668,0,True
+asana,overall,2,3633,882,10,10,2831,702,0,True
+asana,overall,3,3633,882,10,10,2818,715,0,True
+asana,overall,4,3634,881,10,10,2813,720,0,True
+asana,overall,5,3633,882,10,10,2805,728,0,True
+supervised_correctness,overall,1,2950,1466,2,2,2255,1183,0,True
+supervised_correctness,overall,2,2951,1465,2,2,2257,1181,0,True
+supervised_correctness,overall,3,2931,1485,2,2,2364,1074,0,True
+supervised_correctness,Anantasana,1,235,119,2,2,213,108,0,True
+supervised_correctness,Anantasana,2,236,118,2,2,214,107,0,True
+supervised_correctness,Anantasana,3,237,117,2,2,215,106,0,True
+supervised_correctness,Ardhakati Chakrasana,1,365,169,2,2,113,106,0,True
+supervised_correctness,Ardhakati Chakrasana,2,365,169,2,2,107,112,0,True
+supervised_correctness,Ardhakati Chakrasana,3,338,196,2,2,218,1,0,True
+supervised_correctness,Bhujangasana,1,273,137,2,2,242,120,0,True
+supervised_correctness,Bhujangasana,2,273,137,2,2,241,121,0,True
+supervised_correctness,Bhujangasana,3,274,136,2,2,241,121,0,True
+supervised_correctness,Kati Chakrasana,1,191,96,2,2,115,62,0,True
+supervised_correctness,Kati Chakrasana,2,191,96,2,2,124,53,0,True
+supervised_correctness,Kati Chakrasana,3,192,95,2,2,115,62,0,True
+supervised_correctness,Marjariasana,1,528,265,2,2,478,240,0,True
+supervised_correctness,Marjariasana,2,528,265,2,2,478,240,0,True
+supervised_correctness,Marjariasana,3,530,263,2,2,480,238,0,True
+supervised_correctness,Parvatasana,1,980,490,2,2,735,366,0,True
+supervised_correctness,Parvatasana,2,980,490,2,2,733,368,0,True
+supervised_correctness,Parvatasana,3,980,490,2,2,734,367,0,True
+supervised_correctness,Tadasana,1,325,164,2,2,306,155,0,True
+supervised_correctness,Tadasana,2,326,163,2,2,308,153,0,True
+supervised_correctness,Tadasana,3,327,162,2,2,308,153,0,True
+supervised_correctness,Vajrasana,1,53,26,2,2,53,26,0,True
+supervised_correctness,Vajrasana,2,52,27,2,2,52,27,0,True
+supervised_correctness,Vajrasana,3,53,26,2,2,53,26,0,True

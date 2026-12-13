@@ -1,0 +1,6 @@
+status,records
+prediction_available,1722
+no_pose_detected,210
+correctness_uncertain,188
+insufficient_features,156
+correctness_unsupported,7

@@ -1,0 +1,4 @@
+source,records,mean_available_features,median_available_features,mean_availability_percentage,zero_feature_records,records_below_20_features,records_below_30_features
+asana_validation,975,67.3928205128205,63.0,53.9142564102564,1,1,98
+correctness_validation,955,67.45968586387434,63.0,53.96774869109947,1,1,97
+webcam_pose_detected,3587,29.165597992751604,2.0,23.332478394201285,44,1939,1952

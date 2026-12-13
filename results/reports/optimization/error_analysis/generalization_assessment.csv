@@ -1,0 +1,11 @@
+dimension,status,limitation
+Exact image isolation,verified,Does not establish subject independence
+Similarity group isolation,verified,Perceptual grouping is heuristic
+Independent participant testing,not_evaluated,Source dataset has a single-performer limitation
+Camera viewpoint robustness,not_evaluated,No controlled multi-view test protocol
+Lighting and background robustness,not_evaluated,No independent environmental stress test
+Body diversity,not_evaluated,No representative multi-participant evaluation
+Pose detection failures,conditional_evaluation,Model-ready test data excludes failed pose extraction
+Reference-only asana correctness,unsupported,Sarvangasana and Viparita Karani lack reliable supervised Wrong labels
+Real-time generalization,preliminary_smoke_test_only,Webcam throughput is not webcam accuracy
+Clinical safety,not_validated,Classifier outputs are not clinical assessments

@@ -1,0 +1,4 @@
+first_experiment_id,second_experiment_id,validation_records,matching_predictions,different_predictions,full_prediction_agreement,covered_prediction_agreement,identical_predictions
+HGB004,SC001,975,975,0,1.0,1.0,True
+HGB004,SC002,975,920,55,0.9435897435897436,0.9435318275154004,False
+SC001,SC002,975,920,55,0.9435897435897436,0.9435318275154004,False

@@ -1,0 +1,11 @@
+joint_name,feature_name,training_images,available_angles,unavailable_angles,availability_percentage,unreliable_landmark_failures,degenerate_vector_failures
+left_elbow,world_left_elbow_angle,4846,2310,2536,47.66817994222039,2536,0
+right_elbow,world_right_elbow_angle,4846,2193,2653,45.253817581510525,2653,0
+left_shoulder,world_left_shoulder_angle,4846,2939,1907,60.64795707800248,1907,0
+right_shoulder,world_right_shoulder_angle,4846,2707,2139,55.86050350804788,2139,0
+left_hip,world_left_hip_angle,4846,3475,1371,71.70862567065622,1371,0
+right_hip,world_right_hip_angle,4846,3326,1520,68.63392488650433,1520,0
+left_knee,world_left_knee_angle,4846,2640,2206,54.477919933966156,2206,0
+right_knee,world_right_knee_angle,4846,2351,2495,48.51423854725547,2495,0
+left_ankle,world_left_ankle_angle,4846,2549,2297,52.60008254230293,2297,0
+right_ankle,world_right_ankle_angle,4846,2277,2569,46.98720594304581,2569,0

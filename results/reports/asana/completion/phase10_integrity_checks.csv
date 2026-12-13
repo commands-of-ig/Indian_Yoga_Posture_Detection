@@ -1,0 +1,146 @@
+check_name,status
+Correct previous phase,PASS
+Serialization completed,PASS
+Ready for Phase 10.14,PASS
+Correct handover destination,PASS
+Selected candidate consistency,PASS
+Correct classifier,PASS
+Correct preprocessing,PASS
+Correct imbalance strategy,PASS
+Correct training records,PASS
+Correct validation records,PASS
+Correct raw feature count,PASS
+Correct transformed feature count,PASS
+One classifier fit,PASS
+One serialized candidate,PASS
+No additional CV fits,PASS
+Historical prediction reproduction,PASS
+Serialization prediction reproduction,PASS
+Exact probability reproduction,PASS
+All inference tests passed,PASS
+Zero group leakage,PASS
+No validation fitting,PASS
+No test analysis,PASS
+No test model selection,PASS
+Protected artifacts unchanged,PASS
+Final test model not yet frozen,PASS
+Consistent serialized model hash,PASS
+Inherited artifact integrity,PASS
+Phase 10.1 identity,PASS
+Phase 10.1 completion handover,PASS
+Phase 10.1 test isolation,PASS
+Phase 10.1 no test selection,PASS
+Phase 10.1 protected artifacts,PASS
+Phase 10.2 identity,PASS
+Phase 10.2 completion handover,PASS
+Phase 10.2 test isolation,PASS
+Phase 10.2 no test selection,PASS
+Phase 10.2 protected artifacts,PASS
+Phase 10.3 identity,PASS
+Phase 10.3 completion handover,PASS
+Phase 10.3 test isolation,PASS
+Phase 10.3 no test selection,PASS
+Phase 10.3 protected artifacts,PASS
+Phase 10.4 identity,PASS
+Phase 10.4 completion handover,PASS
+Phase 10.4 test isolation,PASS
+Phase 10.4 no test selection,PASS
+Phase 10.4 protected artifacts,PASS
+Phase 10.5 identity,PASS
+Phase 10.5 completion handover,PASS
+Phase 10.5 test isolation,PASS
+Phase 10.5 no test selection,PASS
+Phase 10.5 protected artifacts,PASS
+Phase 10.6 identity,PASS
+Phase 10.6 completion handover,PASS
+Phase 10.6 test isolation,PASS
+Phase 10.6 no test selection,PASS
+Phase 10.6 protected artifacts,PASS
+Phase 10.7 identity,PASS
+Phase 10.7 completion handover,PASS
+Phase 10.7 test isolation,PASS
+Phase 10.7 no test selection,PASS
+Phase 10.7 protected artifacts,PASS
+Phase 10.8 identity,PASS
+Phase 10.8 completion handover,PASS
+Phase 10.8 test isolation,PASS
+Phase 10.8 no test selection,PASS
+Phase 10.8 protected artifacts,PASS
+Phase 10.9 identity,PASS
+Phase 10.9 completion handover,PASS
+Phase 10.9 test isolation,PASS
+Phase 10.9 no test selection,PASS
+Phase 10.9 protected artifacts,PASS
+Phase 10.10 identity,PASS
+Phase 10.10 completion handover,PASS
+Phase 10.10 test isolation,PASS
+Phase 10.10 no test selection,PASS
+Phase 10.10 protected artifacts,PASS
+Phase 10.11 identity,PASS
+Phase 10.11 completion handover,PASS
+Phase 10.11 test isolation,PASS
+Phase 10.11 no test selection,PASS
+Phase 10.11 protected artifacts,PASS
+Phase 10.12 identity,PASS
+Phase 10.12 completion handover,PASS
+Phase 10.12 test isolation,PASS
+Phase 10.12 no test selection,PASS
+Phase 10.12 protected artifacts,PASS
+Phase 10.13 identity,PASS
+Phase 10.13 completion handover,PASS
+Phase 10.13 test isolation,PASS
+Phase 10.13 no test selection,PASS
+Phase 10.13 protected artifacts,PASS
+All thirteen historical phases verified,PASS
+Serialized model reload,PASS
+Serialized model size,PASS
+Serialized model class ordering,PASS
+Serialized model feature dimensions,PASS
+Frozen validation dimensions,PASS
+Frozen raw predictor ordering,PASS
+Complete saved validation predictions,PASS
+Validation image identity,PASS
+Validation target identity,PASS
+Independent historical prediction reproduction,PASS
+Independent serialized prediction reproduction,PASS
+Complete saved probability report,PASS
+Probability report image identity,PASS
+Independent probability reproduction,PASS
+Frozen abstention policy,PASS
+Independent validation full_accuracy,PASS
+Independent validation full_macro_f1,PASS
+Independent validation full_balanced_accuracy,PASS
+Independent validation prediction_coverage,PASS
+Zero-feature abstention after fresh reload,PASS
+Unique historical experiment identities,PASS
+Unique eligible experiment identities,PASS
+Eligible ranking is a subset of all experiments,PASS
+All six classifier families available,PASS
+Diagnostic baselines excluded from eligible ranking,PASS
+Geometry baseline remains eligible,PASS
+Selected SC001 candidate exists,PASS
+Expected historical experiment count,PASS
+Expected eligible experiment count,PASS
+Eight supervised correctness asanas,PASS
+Two reference-only asanas,PASS
+Correctness support categories disjoint,PASS
+Correctness support covers all asana classes,PASS
+Correctness training matrix dimensions,PASS
+Correctness target encoding,PASS
+Correctness training Right count,PASS
+Correctness training Wrong count,PASS
+Correctness training similarity groups,PASS
+Correctness supported asanas,PASS
+Correctness zero-feature training records,PASS
+Correctness fold 1 group isolation,PASS
+Correctness fold 2 group isolation,PASS
+Correctness fold 3 group isolation,PASS
+Three frozen correctness CV folds,PASS
+No additional classifier fits,PASS
+No additional preprocessing fits,PASS
+All ten asana classes preserved,PASS
+Validation prediction count preserved,PASS
+All inherited protected artifacts unchanged,PASS
+Serialized model remains unchanged,PASS
+Fourteen Phase 10 subphases,PASS
+All integrity checks passed,PASS

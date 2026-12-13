@@ -1,0 +1,11 @@
+task,analysis_scope,n_splits,random_state,records,classes,similarity_groups,maximum_class_deviation,maximum_size_deviation,group_leakage,configuration_acceptable
+asana,overall,5,42,4515,10,3533,0.16704119850187266,0.018826135105204866,0,True
+supervised_correctness,overall,3,42,4416,2,3438,0.00357462019660415,0.002943840579710144,0,True
+supervised_correctness,Anantasana,3,42,354,2,321,0.003992015968063867,0.0028248587570621764,0,True
+supervised_correctness,Ardhakati Chakrasana,3,42,534,2,219,0.035460992907801414,0.03370786516853935,0,True
+supervised_correctness,Bhujangasana,3,42,410,2,362,0.00366300366300365,0.001626016260162566,0,True
+supervised_correctness,Kati Chakrasana,3,42,287,2,177,0.005089058524173018,0.0023228803716608404,0,True
+supervised_correctness,Marjariasana,3,42,793,2,718,0.001740644038294159,0.0016813787305590133,0,True
+supervised_correctness,Parvatasana,3,42,1470,2,1101,0.0,0.0,0,True
+supervised_correctness,Tadasana,3,42,489,2,461,0.00303030303030305,0.0020449897750511314,0,True
+supervised_correctness,Vajrasana,3,42,79,2,79,0.014492753623188415,0.008438818565400852,0,True

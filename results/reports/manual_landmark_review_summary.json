@@ -1,0 +1,12 @@
+{
+    "total_recovered_images": 267,
+    "manually_reviewed_images": 76,
+    "acceptable_images": 5,
+    "partially_acceptable_images": 6,
+    "anatomically_incorrect_images": 15,
+    "uncertain_images": 50,
+    "unreviewed_images": 191,
+    "low_reliability_images_reviewed": 35,
+    "low_reliability_images_remaining": 0,
+    "test_images_processed": 0
+}

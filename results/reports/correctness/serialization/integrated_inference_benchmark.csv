@@ -1,0 +1,31 @@
+row_index,available_features,asana_name,correctness,inference_time_ms
+610,77,Marjariasana,Wrong,17.423999990569428
+491,47,Bhujangasana,Right,18.650000012712553
+401,125,Tadasana,Wrong,24.731399986194447
+797,81,Bhujangasana,Wrong,20.05059999646619
+83,79,Tadasana,Right,19.291100004920736
+88,47,Parvatasana,Right,16.14490000065416
+173,125,Ardhakati Chakrasana,Wrong,15.800499997567385
+782,81,Marjariasana,Right,15.486299991607666
+737,91,Marjariasana,Right,15.410699998028576
+648,35,Parvatasana,Right,15.428499988047406
+121,79,Marjariasana,Right,15.917099983198568
+188,31,Tadasana,Right,15.79390000551939
+913,59,Kati Chakrasana,Right,16.023999982280657
+482,91,Marjariasana,Right,16.515800001798198
+791,49,Ardhakati Chakrasana,Right,17.929299996467307
+740,91,Bhujangasana,Right,16.569400002481416
+350,39,Parvatasana,Right,15.861899999435991
+688,59,Ardhakati Chakrasana,Wrong,16.6742000146769
+382,59,Ardhakati Chakrasana,Right,17.120299977250397
+406,37,Parvatasana,Wrong,17.77350000338629
+422,59,Ardhakati Chakrasana,Wrong,17.922200000612065
+519,91,Ardhakati Chakrasana,Right,23.239400004968047
+424,61,Tadasana,Right,19.83710000058636
+472,125,Kati Chakrasana,Wrong,18.567899998743087
+715,23,Tadasana,Right,18.42979999491945
+878,87,Marjariasana,Right,19.486400007735938
+672,25,Parvatasana,Right,17.030299990437925
+605,25,Bhujangasana,Right,16.249300009803846
+80,35,Anantasana,Right,15.647899999748915
+712,39,Parvatasana,Right,17.713299981551245

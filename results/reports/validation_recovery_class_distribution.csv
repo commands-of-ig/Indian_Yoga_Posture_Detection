@@ -1,0 +1,12 @@
+asana_name,failed_baseline_images,recovered_images,remaining_failures,recovery_rate
+Ambiguous,10,10,0,100.0
+Anantasana,12,11,1,91.667
+Ardhakati Chakrasana,26,20,6,76.923
+Bhujangasana,22,19,3,86.364
+Kati Chakrasana,17,14,3,82.353
+Marjariasana,72,66,6,91.667
+Parvatasana,95,84,11,88.421
+Sarvangasana,7,7,0,100.0
+Tadasana,34,28,6,82.353
+Vajrasana,5,4,1,80.0
+Viparita Karani,5,4,1,80.0

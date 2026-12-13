@@ -1,0 +1,49 @@
+task,analysis_scope,split,records,predictors,target_classes,similarity_groups,target_dtype,predictor_dtype,reference_only,row_alignment_verified,encoding_verified,schema_verified
+asana,overall,train,4515,250,10,3533,int64,float64,False,True,True,True
+asana,overall,validation,975,250,10,957,int64,float64,False,True,True,True
+asana,overall,test,939,250,10,905,int64,float64,False,True,True,True
+correctness,overall,train,4785,250,2,3765,int64,float64,False,True,True,True
+correctness,overall,validation,1044,250,2,1025,int64,float64,False,True,True,True
+correctness,overall,test,1003,250,2,969,int64,float64,False,True,True,True
+conditioned_correctness,overall,train,4515,250,18,3533,int64,float64,False,True,True,True
+conditioned_correctness,overall,validation,975,250,18,957,int64,float64,False,True,True,True
+conditioned_correctness,overall,test,939,250,18,905,int64,float64,False,True,True,True
+supervised_correctness,overall,train,4416,250,2,3438,int64,float64,False,True,True,True
+supervised_correctness,overall,validation,955,250,2,937,int64,float64,False,True,True,True
+supervised_correctness,overall,test,915,250,2,881,int64,float64,False,True,True,True
+reference,overall,train,99,250,2,95,int64,float64,True,True,True,True
+reference,overall,validation,20,250,2,20,int64,float64,True,True,True,True
+reference,overall,test,24,250,2,24,int64,float64,True,True,True,True
+step,overall,train,4005,250,49,3077,int64,float64,False,True,True,True
+step,overall,validation,858,250,49,840,int64,float64,False,True,True,True
+step,overall,test,826,250,49,792,int64,float64,False,True,True,True
+supervised_correctness,Anantasana,train,354,250,2,321,int64,float64,False,True,True,True
+supervised_correctness,Anantasana,validation,74,250,2,74,int64,float64,False,True,True,True
+supervised_correctness,Anantasana,test,73,250,2,73,int64,float64,False,True,True,True
+supervised_correctness,Ardhakati Chakrasana,train,534,250,2,219,int64,float64,False,True,True,True
+supervised_correctness,Ardhakati Chakrasana,validation,112,250,2,97,int64,float64,False,True,True,True
+supervised_correctness,Ardhakati Chakrasana,test,111,250,2,83,int64,float64,False,True,True,True
+supervised_correctness,Bhujangasana,train,410,250,2,362,int64,float64,False,True,True,True
+supervised_correctness,Bhujangasana,validation,92,250,2,92,int64,float64,False,True,True,True
+supervised_correctness,Bhujangasana,test,83,250,2,83,int64,float64,False,True,True,True
+supervised_correctness,Kati Chakrasana,train,287,250,2,177,int64,float64,False,True,True,True
+supervised_correctness,Kati Chakrasana,validation,65,250,2,62,int64,float64,False,True,True,True
+supervised_correctness,Kati Chakrasana,test,64,250,2,60,int64,float64,False,True,True,True
+supervised_correctness,Marjariasana,train,793,250,2,718,int64,float64,False,True,True,True
+supervised_correctness,Marjariasana,validation,167,250,2,167,int64,float64,False,True,True,True
+supervised_correctness,Marjariasana,test,170,250,2,170,int64,float64,False,True,True,True
+supervised_correctness,Parvatasana,train,1470,250,2,1101,int64,float64,False,True,True,True
+supervised_correctness,Parvatasana,validation,321,250,2,321,int64,float64,False,True,True,True
+supervised_correctness,Parvatasana,test,299,250,2,299,int64,float64,False,True,True,True
+supervised_correctness,Tadasana,train,489,250,2,461,int64,float64,False,True,True,True
+supervised_correctness,Tadasana,validation,106,250,2,106,int64,float64,False,True,True,True
+supervised_correctness,Tadasana,test,106,250,2,104,int64,float64,False,True,True,True
+supervised_correctness,Vajrasana,train,79,250,2,79,int64,float64,False,True,True,True
+supervised_correctness,Vajrasana,validation,18,250,2,18,int64,float64,False,True,True,True
+supervised_correctness,Vajrasana,test,9,250,2,9,int64,float64,False,True,True,True
+reference,Sarvangasana,train,42,250,1,40,int64,float64,True,True,True,True
+reference,Sarvangasana,validation,7,250,1,7,int64,float64,True,True,True,True
+reference,Sarvangasana,test,7,250,1,7,int64,float64,True,True,True,True
+reference,Viparita Karani,train,57,250,1,55,int64,float64,True,True,True,True
+reference,Viparita Karani,validation,13,250,1,13,int64,float64,True,True,True,True
+reference,Viparita Karani,test,17,250,1,17,int64,float64,True,True,True,True

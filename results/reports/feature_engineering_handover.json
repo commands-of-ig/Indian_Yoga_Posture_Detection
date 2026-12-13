@@ -1,0 +1,162 @@
+{
+    "handover_version": "1.0",
+    "source_phase": "7",
+    "destination_phase": "8",
+    "destination_name": "Joint-angle Feature Engineering",
+    "handover_status": "ready_for_feature_engineering",
+    "primary_dataset": {
+        "landmark_source": "baseline_mediapipe_full",
+        "total_images": 6920,
+        "split_distribution": {
+            "train": 4846,
+            "validation": 1058,
+            "test": 1016
+        },
+        "landmarks_per_image": 33,
+        "recovered_landmarks_included": false,
+        "preserve_all_primary_records": true
+    },
+    "input_files": {
+        "baseline_image_landmarks": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\data\\landmarks\\pose_landmarks.csv",
+        "baseline_world_landmarks": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\data\\landmarks\\pose_world_landmarks.csv",
+        "normalized_image_landmarks": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\data\\normalized\\normalized_image_landmarks.csv",
+        "normalized_world_landmarks": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\data\\normalized\\normalized_world_landmarks.csv",
+        "normalization_metadata": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\data\\normalized\\normalization_metadata.csv",
+        "normalization_policy": "C:\\Users\\INDRADIP\\Indian_Yoga_Posture_Detection\\results\\reports\\final_normalization_policy.json"
+    },
+    "protected_input_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalized_image_landmarks": "eeb7cbaf806e921b033f9be04804b340f4c2f3af5c6ed644e2c142e684127555",
+        "normalized_world_landmarks": "d0f5172df47224b73d1766f045156efdeda0732bf4e99687c70f0384db103053",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "final_normalization_policy": "0e35d9c4185f15e19835666852b6a0783f5d1cbdd24da18bef4d365d11e7b25b"
+    },
+    "confidence_policy": {
+        "visibility_threshold": 0.5,
+        "presence_threshold": 0.5,
+        "require_finite_attributes": true,
+        "require_confidence_in_unit_interval": true,
+        "confidence_thresholds_are": "engineering_baseline",
+        "anatomical_accuracy_guaranteed": false
+    },
+    "feature_engineering_requirements": {
+        "calculate_2d_joint_angles": true,
+        "calculate_3d_joint_angles": true,
+        "use_aspect_corrected_image_geometry": true,
+        "treat_image_z_as_metric_depth": false,
+        "require_reliable_angle_landmarks": true,
+        "mask_degenerate_angle_vectors": true,
+        "clip_cosine_for_numerical_safety": true,
+        "preserve_angle_availability_masks": true,
+        "allow_angles_from_reliable_raw_geometry": true,
+        "require_torso_normalization_for_all_angles": false,
+        "require_normalized_coordinates_for_normalized_distance_features": true,
+        "preserve_camera_relative_orientation": true,
+        "assume_calibrated_gravity_direction": false,
+        "impute_during_feature_extraction": false,
+        "drop_primary_records": false
+    },
+    "proposed_feature_families": [
+        "bilateral_elbow_angles",
+        "bilateral_shoulder_angles",
+        "bilateral_hip_angles",
+        "bilateral_knee_angles",
+        "bilateral_ankle_angles",
+        "torso_orientation",
+        "body_symmetry",
+        "normalized_skeletal_distances",
+        "skeletal_distance_ratios",
+        "feature_availability_masks"
+    ],
+    "task_policy": {
+        "asana_recognition_classes": 10,
+        "global_correctness_classes": 2,
+        "conditioned_correctness_classes": 18,
+        "supervised_correctness_classes": 16,
+        "supervised_correctness_asanas": 8,
+        "reference_only_asanas": [
+            "Sarvangasana",
+            "Viparita Karani"
+        ],
+        "reference_correctness_validated": false,
+        "step_recognition_classes": 49,
+        "task_totals": {
+            "asana": {
+                "original_images": 8476,
+                "baseline_landmark_images": 6429,
+                "image_normalization_valid": 6407,
+                "world_normalization_valid": 6411,
+                "both_sources_available": 6404,
+                "at_least_one_source_available": 6414,
+                "classes": 10
+            },
+            "correctness": {
+                "original_images": 8984,
+                "baseline_landmark_images": 6832,
+                "image_normalization_valid": 6809,
+                "world_normalization_valid": 6814,
+                "both_sources_available": 6806,
+                "at_least_one_source_available": 6817,
+                "classes": 2
+            },
+            "conditioned_correctness": {
+                "original_images": 8476,
+                "baseline_landmark_images": 6429,
+                "image_normalization_valid": 6407,
+                "world_normalization_valid": 6411,
+                "both_sources_available": 6404,
+                "at_least_one_source_available": 6414,
+                "classes": 18
+            },
+            "supervised_correctness": {
+                "original_images": 8259,
+                "baseline_landmark_images": 6286,
+                "image_normalization_valid": 6264,
+                "world_normalization_valid": 6269,
+                "both_sources_available": 6262,
+                "at_least_one_source_available": 6271,
+                "classes": 16
+            },
+            "reference": {
+                "original_images": 217,
+                "baseline_landmark_images": 143,
+                "image_normalization_valid": 143,
+                "world_normalization_valid": 142,
+                "both_sources_available": 142,
+                "at_least_one_source_available": 143,
+                "classes": 2
+            },
+            "step": {
+                "original_images": 7430,
+                "baseline_landmark_images": 5689,
+                "image_normalization_valid": 5670,
+                "world_normalization_valid": 5674,
+                "both_sources_available": 5667,
+                "at_least_one_source_available": 5677,
+                "classes": 49
+            }
+        }
+    },
+    "data_leakage_prevention": {
+        "preserve_original_splits": true,
+        "preserve_similarity_groups": true,
+        "feature_definition_analysis_partition": "train",
+        "fit_future_imputers_on_training_only": true,
+        "fit_future_scalers_on_training_only": true,
+        "use_test_for_feature_selection": false,
+        "use_test_for_threshold_selection": false,
+        "use_test_for_model_selection": false
+    },
+    "limitations": [
+        "Landmarks are model estimates, not ground truth.",
+        "Normalization coverage is not anatomical accuracy.",
+        "Feature availability must be validated separately.",
+        "Reference-only correctness assessment requires validation.",
+        "Independent participant validation remains necessary.",
+        "Clinical effectiveness has not been established."
+    ],
+    "feature_definitions_frozen": false,
+    "feature_engineering_completed": false,
+    "ready_for_phase_8": true
+}

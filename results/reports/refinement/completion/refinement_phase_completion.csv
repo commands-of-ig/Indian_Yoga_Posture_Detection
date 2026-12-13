@@ -1,0 +1,7 @@
+phase,description,summary_path,completed,test_records_used,registered_output_artifacts,registered_source_artifacts,integrity_checks_passed,integrity_checks_total,wall_time_seconds
+12.9.1,Comprehensive failure audit,results/reports/refinement/audit/pose_classification_failure_audit_summary.json,True,0,25,1,43,43,1.1956792999990284
+12.9.2,Adaptive MediaPipe pose recovery,results/reports/refinement/recovery/adaptive_pose_recovery_summary.json,True,0,11,2,36,36,20.296442900027614
+12.9.3,Landmark reliability and quality gating,results/reports/refinement/quality/input_quality_gating_summary.json,True,0,10,2,37,37,0.2959699000348337
+12.9.4,Step-aware geometric verification,results/reports/refinement/references/step_reference_verification_summary.json,True,0,13,2,61,61,2.476271999999881
+12.9.5,Asana-conditioned correctness refinement,results/reports/refinement/correctness/correctness_refinement_summary.json,True,0,13,2,63,63,1.233304399996996
+12.9.6,Temporal stabilization,results/reports/refinement/temporal/temporal_stabilization_summary.json,True,0,12,2,44,44,0.8402720000012778

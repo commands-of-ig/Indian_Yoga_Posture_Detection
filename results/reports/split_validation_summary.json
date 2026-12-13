@@ -1,0 +1,426 @@
+{
+    "master_images": 9088,
+    "master_similarity_groups": 7518,
+    "datasets_validated": 6,
+    "all_images_preserved": true,
+    "all_datasets_leakage_free": true,
+    "principal_tasks_complete_coverage": true,
+    "all_datasets_complete_coverage": true,
+    "phase_5_core_validation_passed": true,
+    "datasets": {
+        "asana": {
+            "source_images": 8476,
+            "partitioned_images": 8476,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 10,
+                    "actual_classes": 10,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 10,
+                    "actual_classes": 10,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 10,
+                    "actual_classes": 10,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 5934,
+                    "groups": 4517,
+                    "actual_percentage": 70.009,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": 0.009
+                },
+                "validation": {
+                    "images": 1270,
+                    "groups": 1244,
+                    "actual_percentage": 14.983,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.017
+                },
+                "test": {
+                    "images": 1272,
+                    "groups": 1228,
+                    "actual_percentage": 15.007,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.007
+                }
+            }
+        },
+        "correctness": {
+            "source_images": 8984,
+            "partitioned_images": 8984,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 6288,
+                    "groups": 4812,
+                    "actual_percentage": 69.991,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": -0.009
+                },
+                "validation": {
+                    "images": 1348,
+                    "groups": 1320,
+                    "actual_percentage": 15.004,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.004
+                },
+                "test": {
+                    "images": 1348,
+                    "groups": 1304,
+                    "actual_percentage": 15.004,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.004
+                }
+            }
+        },
+        "conditioned_correctness": {
+            "source_images": 8476,
+            "partitioned_images": 8476,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 18,
+                    "actual_classes": 18,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 18,
+                    "actual_classes": 18,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 18,
+                    "actual_classes": 18,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 5934,
+                    "groups": 4517,
+                    "actual_percentage": 70.009,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": 0.009
+                },
+                "validation": {
+                    "images": 1270,
+                    "groups": 1244,
+                    "actual_percentage": 14.983,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.017
+                },
+                "test": {
+                    "images": 1272,
+                    "groups": 1228,
+                    "actual_percentage": 15.007,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.007
+                }
+            }
+        },
+        "supervised_correctness": {
+            "source_images": 8259,
+            "partitioned_images": 8259,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 16,
+                    "actual_classes": 16,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 16,
+                    "actual_classes": 16,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 16,
+                    "actual_classes": 16,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 5782,
+                    "groups": 4369,
+                    "actual_percentage": 70.008,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": 0.008
+                },
+                "validation": {
+                    "images": 1238,
+                    "groups": 1212,
+                    "actual_percentage": 14.99,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.01
+                },
+                "test": {
+                    "images": 1239,
+                    "groups": 1195,
+                    "actual_percentage": 15.002,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.002
+                }
+            }
+        },
+        "reference": {
+            "source_images": 217,
+            "partitioned_images": 217,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 2,
+                    "actual_classes": 2,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 152,
+                    "groups": 148,
+                    "actual_percentage": 70.046,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": 0.046
+                },
+                "validation": {
+                    "images": 32,
+                    "groups": 32,
+                    "actual_percentage": 14.747,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.253
+                },
+                "test": {
+                    "images": 33,
+                    "groups": 33,
+                    "actual_percentage": 15.207,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": 0.207
+                }
+            }
+        },
+        "step": {
+            "source_images": 7430,
+            "partitioned_images": 7430,
+            "all_images_preserved": true,
+            "original_labels_preserved": true,
+            "master_assignment_consistent": true,
+            "leakage_free": true,
+            "complete_class_coverage": true,
+            "overlap_checks": {
+                "train_vs_validation": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "train_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                },
+                "validation_vs_test": {
+                    "sha256_overlap": 0,
+                    "similarity_group_overlap": 0
+                }
+            },
+            "class_coverage": {
+                "train": {
+                    "expected_classes": 49,
+                    "actual_classes": 49,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "validation": {
+                    "expected_classes": 49,
+                    "actual_classes": 49,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                },
+                "test": {
+                    "expected_classes": 49,
+                    "actual_classes": 49,
+                    "missing_classes": [],
+                    "unexpected_classes": [],
+                    "complete_coverage": true
+                }
+            },
+            "distribution": {
+                "train": {
+                    "images": 5208,
+                    "groups": 3881,
+                    "actual_percentage": 70.094,
+                    "target_percentage": 70.0,
+                    "deviation_percentage_points": 0.094
+                },
+                "validation": {
+                    "images": 1110,
+                    "groups": 1084,
+                    "actual_percentage": 14.939,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.061
+                },
+                "test": {
+                    "images": 1112,
+                    "groups": 1068,
+                    "actual_percentage": 14.966,
+                    "target_percentage": 15.0,
+                    "deviation_percentage_points": -0.034
+                }
+            }
+        }
+    }
+}

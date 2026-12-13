@@ -1,0 +1,2 @@
+sha256,similarity_group_id,actual_asana,actual_correctness,predicted_asana,base_correctness,available_features,score_available,median_deviation,comparable_features,matched_step,reference_id,refinement_partition,refined_correctness,geometric_rejection,refinement_status
+5d9da1a0e54452d8745e1775cde950684fde0c8338815177a72047d35afef3f6,SG_002958,Tadasana,Right,Tadasana,Right,59,True,1.859799746643912,59,3,Tadasana|step|3,assessment,Uncertain,True,geometric_disagreement

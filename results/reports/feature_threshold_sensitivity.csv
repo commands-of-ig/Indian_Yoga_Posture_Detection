@@ -1,0 +1,10 @@
+minimum_feature_availability,candidate_features_retained,candidate_features_excluded,feature_retention_percentage,mean_subset_availability,images_with_all_subset_features,images_with_any_subset_features,training_images_removed,feature_selection_applied
+25.0,125,0,100.0,54.914238547255465,453,4843,0,False
+50.0,59,66,47.2,74.17720013710417,494,4843,0,False
+60.0,33,92,26.4,89.1400592803812,1191,4843,0,False
+70.0,25,100,20.0,97.52620718118035,3465,4843,0,False
+75.0,23,102,18.4,99.77121426905202,4824,4843,0,False
+80.0,23,102,18.4,99.77121426905202,4824,4843,0,False
+90.0,23,102,18.4,99.77121426905202,4824,4843,0,False
+95.0,23,102,18.4,99.77121426905202,4824,4843,0,False
+100.0,0,125,0.0,,0,0,0,False

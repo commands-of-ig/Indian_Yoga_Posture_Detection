@@ -1,0 +1,38 @@
+check,passed
+Previous recovery phase completed,True
+Quality gating handover available,True
+Handover integrity verified,True
+Previous phase excluded test refinement,True
+Frozen artifact registry available,True
+Frozen artifact verified: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact verified: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact verified: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact verified: models/optimized/optimized_decision_policy.json,True
+Quality engine synthetic tests passed,True
+Master identifiers unique,True
+Master groups isolated across splits,True
+Recovery predictions registered,True
+Recovery prediction integrity verified,True
+Recovery policy records available,True
+Recovery image identifiers unique,True
+Recovery sample contains development only,True
+Recovery records match master assignment,True
+Recovery sample is group-aware,True
+Recovery feature counts valid,True
+Recovery landmark counts valid,True
+Recovery confidence values valid,True
+Both development samples available,True
+Exactly 36 quality configurations,True
+asana: unique validation hashes,True
+asana: validation records only,True
+asana: valid feature counts,True
+asana: valid confidence values,True
+correctness: unique validation hashes,True
+correctness: validation records only,True
+Correctness cache labels valid,True
+correctness: valid feature counts,True
+correctness: valid confidence values,True
+Frozen artifact unchanged: models/asana/asana_candidate_SC001.joblib,True
+Frozen artifact unchanged: models/correctness/correctness_candidate_CH001.joblib,True
+Frozen artifact unchanged: models/optimized/probability_calibration_parameters.json,True
+Frozen artifact unchanged: models/optimized/optimized_decision_policy.json,True

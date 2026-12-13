@@ -1,0 +1,6 @@
+feature_family,features,candidate_measurements,available_measurements,unavailable_measurements,availability_percentage,images_with_all_family_features,images_without_family_features
+joint_angles_2d,10,48460,26767,21693,55.23524556335122,454,157
+joint_angles_3d,10,48460,26767,21693,55.23524556335122,454,157
+body_orientation,13,62998,62893,105,99.83332804216006,4837,3
+bilateral_symmetry,40,193840,75052,118788,38.71853074700784,454,1200
+skeletal_distances,52,251992,141164,110828,56.019238705990674,464,5

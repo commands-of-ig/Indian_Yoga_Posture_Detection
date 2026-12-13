@@ -1,0 +1,55 @@
+{
+    "phase": "12.9.8",
+    "mode": "image",
+    "processed_records": 1,
+    "pose_detected_records": 0,
+    "pose_detection_rate": 0.0,
+    "mean_available_features": 0.0,
+    "eligible_experimental_components": [
+        "temporal_stabilization"
+    ],
+    "active_experimental_components": [],
+    "comparison_type": "identity_control",
+    "identity_control_passed": true,
+    "independent_inference_parity_verified": false,
+    "active_refinement_comparison_completed": false,
+    "version_1_metrics": {
+        "records": 1,
+        "asana_coverage": 0.0,
+        "correctness_coverage": 0.0,
+        "asana_accuracy": 0.0,
+        "correctness_accuracy": null,
+        "joint_accuracy": null,
+        "false_acceptance_rate": null,
+        "asana_labeled_records": 1,
+        "correctness_labeled_records": 0,
+        "actual_wrong_records": 0
+    },
+    "version_2_control_metrics": {
+        "records": 1,
+        "asana_coverage": 0.0,
+        "correctness_coverage": 0.0,
+        "asana_accuracy": 0.0,
+        "correctness_accuracy": null,
+        "joint_accuracy": null,
+        "false_acceptance_rate": null,
+        "asana_labeled_records": 1,
+        "correctness_labeled_records": 0,
+        "actual_wrong_records": 0
+    },
+    "additional_classifier_fits": 0,
+    "additional_calibration_fits": 0,
+    "maximum_threads": 2,
+    "test_records_used_for_refinement": 0,
+    "independent_subject_evaluation_verified": false,
+    "deployment_approved": false,
+    "source_prediction_path": "results/reports/optimization/webcam/20261213T200610934640Z/comparative_predictions.csv",
+    "source_prediction_sha256": "63230f345eb4ec4429119c03103d1e81c8ab3f228daac14fda32ec209951739d",
+    "output_artifact_sha256": {
+        "results/reports/refinement/final_testing/20261213_200619_573200/paired_identity_control_predictions.csv": "731c73f43d663f7dd005a4b95a91b9b1f6a3f6daaab58a65bfa1f3f1104dbc82",
+        "results/reports/refinement/final_testing/20261213_200619_573200/paired_identity_control_metrics.csv": "037603ab3256340533d2de81b331623dfb07c78385139ffa4bfde1b2702cdd05"
+    },
+    "wall_time_seconds": 12.056093399995007,
+    "baseline_mean_processing_ms": 90.08619998348877,
+    "baseline_p95_processing_ms": 90.08619998348877
+}

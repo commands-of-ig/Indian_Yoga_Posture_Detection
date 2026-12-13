@@ -1,0 +1,22 @@
+sha256,similarity_group_id,split,actual_asana_id,actual_asana,raw_asana_id,raw_asana,final_asana_id,final_asana,asana_confidence,available_features,abstained,correct,covered,incorrect_accepted,high_confidence_error,error_category,feature_availability_percentage
+63bf7b5f242390ef2ba394313326074eba2c820831e30c4ed4c5e1e63b83d06d,SG_003152,test,7,Tadasana,3,Kati Chakrasana,3,Kati Chakrasana,0.9923726148518531,125,False,False,True,True,True,asana_misclassification,100.0
+041cbab9ed3b895dbe563d281f9950ede2770f469684621a1f12fa17a0542066,SG_000148,test,1,Ardhakati Chakrasana,7,Tadasana,7,Tadasana,0.9900490506717678,23,False,False,True,True,True,asana_misclassification,18.4
+a7a30a41c1d2e2f3fded2a02f35dd5267d1bb3ef9332f4868640a8988dbf9175,SG_005062,test,1,Ardhakati Chakrasana,7,Tadasana,7,Tadasana,0.975531773167363,27,False,False,True,True,True,asana_misclassification,21.6
+f08ea30d8d7c14233b2f364c3dac03083002fc4a3e6ee60ab86b4e46d037ec34,SG_007088,test,5,Parvatasana,4,Marjariasana,4,Marjariasana,0.9711483374392446,59,False,False,True,True,True,asana_misclassification,47.199999999999996
+ad3b59c59c622df9aa630e03b90d93340683b8099832851a3a83adb8d992b99c,SG_005217,test,5,Parvatasana,0,Anantasana,0,Anantasana,0.9644893624131284,49,False,False,True,True,True,asana_misclassification,39.2
+d2245e17328994b8e681536dcb4a4e9f3057d6f46349de0b52f653bfe0f8e8bc,SG_006237,test,0,Anantasana,5,Parvatasana,5,Parvatasana,0.9635636639689097,71,False,False,True,True,True,asana_misclassification,56.8
+b7b433d2d724e991b2392d1847bc26c65a2ac93e2fadfb730d73b11a19101dd6,SG_005538,test,3,Kati Chakrasana,7,Tadasana,7,Tadasana,0.9578280667678706,125,False,False,True,True,True,asana_misclassification,100.0
+88a5fb49ba91a2726119f978f95481b01e9c408807da1274f153db6f62cc6493,SG_004224,test,9,Viparita Karani,4,Marjariasana,4,Marjariasana,0.954166485996195,91,False,False,True,True,True,asana_misclassification,72.8
+7a330edb345bb3d2f11f9375657043a5a1f52e0c158e689698ebb8f281bc4dc8,SG_003803,test,0,Anantasana,5,Parvatasana,5,Parvatasana,0.9499974204783284,51,False,False,True,True,True,asana_misclassification,40.8
+a66387209dae377fd6802d0780c2977340cec2091c4db92db24afc75caaffd91,SG_005037,test,1,Ardhakati Chakrasana,7,Tadasana,7,Tadasana,0.9495566839450027,23,False,False,True,True,True,asana_misclassification,18.4
+956435cccbd231bc1af679942ce9b4afd1a6934195c9542e4fde9f1ef06cc842,SG_004594,test,2,Bhujangasana,4,Marjariasana,4,Marjariasana,0.9478106292557877,39,False,False,True,True,True,asana_misclassification,31.2
+11b529d78c5d82bae22d3f91bda966b03c88646c8f911803385971060637c580,SG_000556,test,9,Viparita Karani,0,Anantasana,0,Anantasana,0.9449330075483934,81,False,False,True,True,True,asana_misclassification,64.8
+eefe7911b8b6ea2a01e96d17070ad0d8da464daf8cbca3499b1997c501fe13ef,SG_007045,test,5,Parvatasana,4,Marjariasana,4,Marjariasana,0.9407925251933439,59,False,False,True,True,True,asana_misclassification,47.199999999999996
+b373262018de3e1ca2a4d23f5d1443e29001b35fc82ef99824095d6f5072740a,SG_005403,test,7,Tadasana,3,Kati Chakrasana,3,Kati Chakrasana,0.9274003805445628,65,False,False,True,True,True,asana_misclassification,52.0
+2a82f68e35b231a3e4ed4704e9959dbf0064ace2b31478dc4e57e3d80c189c11,SG_001405,test,1,Ardhakati Chakrasana,7,Tadasana,7,Tadasana,0.9236545384485835,25,False,False,True,True,True,asana_misclassification,20.0
+6a94e3cfc448103a9d237e93cec4627adf57497ff6725f70e74157472d4fc25e,SG_003369,test,8,Vajrasana,5,Parvatasana,5,Parvatasana,0.9187818895028373,33,False,False,True,True,True,asana_misclassification,26.400000000000002
+0042bac3c67dd7d5601701aa581c4eb1b6f0204ccfc5c074d726c5b049daa8b4,SG_000009,test,2,Bhujangasana,4,Marjariasana,4,Marjariasana,0.9136662651256526,63,False,False,True,True,True,asana_misclassification,50.4
+ce693ba1245cd52dfc251cdde3569fb699ab4ae14b738128311f75be7b37300c,SG_006120,test,3,Kati Chakrasana,7,Tadasana,7,Tadasana,0.9129937555241333,125,False,False,True,True,True,asana_misclassification,100.0
+45402bc77c875bcc7e75aafceb4df76e34252623767069a50c8dc1e9d7942094,SG_002220,test,5,Parvatasana,0,Anantasana,0,Anantasana,0.9077887717056066,125,False,False,True,True,True,asana_misclassification,100.0
+30ac64f5f58f8eed0c0f5fdd623fc12f626200f60d43df76b99070a50a3d7efc,SG_001584,test,7,Tadasana,5,Parvatasana,5,Parvatasana,0.90645151604142,27,False,False,True,True,True,asana_misclassification,21.6
+975dc03edc43d91b71c2e70b8c57d991c1e25dd4cbf32d5401fbcdc0201d2eb8,SG_004643,test,8,Vajrasana,5,Parvatasana,5,Parvatasana,0.9017614013342098,45,False,False,True,True,True,asana_misclassification,36.0

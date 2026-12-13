@@ -1,0 +1,231 @@
+{
+    "phase": "8.9",
+    "phase_name": "Feature Reliability and Availability Masking",
+    "engine_version": "1.0",
+    "analysis_partition": "train",
+    "synthetic_tests_total": 20,
+    "synthetic_tests_passed": 20,
+    "synthetic_tests_failed": 0,
+    "synthetic_test_results": [
+        {
+            "test": "available_feature_counts",
+            "passed": true
+        },
+        {
+            "test": "missing_feature_counts",
+            "passed": true
+        },
+        {
+            "test": "valid_zero_preserved",
+            "passed": true
+        },
+        {
+            "test": "empty_record_detected",
+            "passed": true
+        },
+        {
+            "test": "complete_record_detected",
+            "passed": true
+        },
+        {
+            "test": "total_available",
+            "passed": true
+        },
+        {
+            "test": "total_missing",
+            "passed": true
+        },
+        {
+            "test": "availability_percentage",
+            "passed": true
+        },
+        {
+            "test": "non_binary_mask_rejected",
+            "passed": true
+        },
+        {
+            "test": "available_nan_rejected",
+            "passed": true
+        },
+        {
+            "test": "available_infinity_rejected",
+            "passed": true
+        },
+        {
+            "test": "unavailable_finite_value_rejected",
+            "passed": true
+        },
+        {
+            "test": "unavailable_infinity_rejected",
+            "passed": true
+        },
+        {
+            "test": "shape_mismatch_rejected",
+            "passed": true
+        },
+        {
+            "test": "duplicate_names_rejected",
+            "passed": true
+        },
+        {
+            "test": "incorrect_feature_count_rejected",
+            "passed": true
+        },
+        {
+            "test": "single_record_available_count",
+            "passed": true
+        },
+        {
+            "test": "single_record_missing_names",
+            "passed": true
+        },
+        {
+            "test": "single_record_missing_mask_rejected",
+            "passed": true
+        },
+        {
+            "test": "empty_matrix_rejected",
+            "passed": true
+        }
+    ],
+    "source_feature_datasets": 5,
+    "training_images_processed": 4846,
+    "training_images_retained": 4846,
+    "asana_labeled_training_images": 4515,
+    "training_images_without_asana_label": 331,
+    "asana_classes_retained": 10,
+    "total_geometric_features": 125,
+    "total_availability_masks": 125,
+    "image_features": 62,
+    "world_features": 63,
+    "total_candidate_measurements": 605750,
+    "available_measurements": 332643,
+    "unavailable_measurements": 273107,
+    "overall_availability_percentage": 54.914238547255465,
+    "mean_available_features_per_image": 68.64279818406933,
+    "median_available_features_per_image": 67.0,
+    "minimum_available_features_per_image": 0,
+    "maximum_available_features_per_image": 125,
+    "images_with_all_features": 453,
+    "images_without_any_features": 3,
+    "unique_missingness_patterns": 279,
+    "features_with_zero_availability": 0,
+    "features_with_complete_availability": 0,
+    "unified_feature_dataset_shape": [
+        4846,
+        254
+    ],
+    "reliability_metadata_shape": [
+        4846,
+        19
+    ],
+    "feature_schema_records": 125,
+    "class_reliability_records": 1250,
+    "feature_family_summary": [
+        {
+            "feature_family": "joint_angles_2d",
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 26767,
+            "unavailable_measurements": 21693,
+            "availability_percentage": 55.23524556335122,
+            "images_with_all_family_features": 454,
+            "images_without_family_features": 157
+        },
+        {
+            "feature_family": "joint_angles_3d",
+            "features": 10,
+            "candidate_measurements": 48460,
+            "available_measurements": 26767,
+            "unavailable_measurements": 21693,
+            "availability_percentage": 55.23524556335122,
+            "images_with_all_family_features": 454,
+            "images_without_family_features": 157
+        },
+        {
+            "feature_family": "body_orientation",
+            "features": 13,
+            "candidate_measurements": 62998,
+            "available_measurements": 62893,
+            "unavailable_measurements": 105,
+            "availability_percentage": 99.83332804216006,
+            "images_with_all_family_features": 4837,
+            "images_without_family_features": 3
+        },
+        {
+            "feature_family": "bilateral_symmetry",
+            "features": 40,
+            "candidate_measurements": 193840,
+            "available_measurements": 75052,
+            "unavailable_measurements": 118788,
+            "availability_percentage": 38.71853074700784,
+            "images_with_all_family_features": 454,
+            "images_without_family_features": 1200
+        },
+        {
+            "feature_family": "skeletal_distances",
+            "features": 52,
+            "candidate_measurements": 251992,
+            "available_measurements": 141164,
+            "unavailable_measurements": 110828,
+            "availability_percentage": 56.019238705990674,
+            "images_with_all_family_features": 464,
+            "images_without_family_features": 5
+        }
+    ],
+    "protected_files_verified": 17,
+    "protected_files_unchanged": true,
+    "protected_file_sha256": {
+        "baseline_image_landmarks": "c67ff067cb0fe7827f527e344404d6d94f2b108e25ccb0ce442aa8100a198861",
+        "baseline_world_landmarks": "910e09c42cf5c8030891aef1f7e3376076e8b386d7a18737889fdcb03b1d50db",
+        "normalized_image_landmarks": "eeb7cbaf806e921b033f9be04804b340f4c2f3af5c6ed644e2c142e684127555",
+        "normalized_world_landmarks": "d0f5172df47224b73d1766f045156efdeda0732bf4e99687c70f0384db103053",
+        "normalization_metadata": "a13472fcfc515e795495125a8a398c384d6a92559941210ef1d1742bc97691f4",
+        "final_normalization_policy": "0e35d9c4185f15e19835666852b6a0783f5d1cbdd24da18bef4d365d11e7b25b",
+        "joint_angles_2d_dataset": "70b52a90394e10d851d6b3887e8202dcd8261c9af4532c01b62a4af48c7edab3",
+        "joint_angles_2d_summary": "64994e59d433c9399ad968a1b8a62de5878dce1a4e3c659c66166af746e3af45",
+        "joint_angles_3d_dataset": "caba0af6fafac52cf994ae877b71e3e12e3fcf8cae7ed946531bdf47af23dc69",
+        "joint_angles_3d_summary": "5d3f50c0e77b164a5a7c40cba532054a15443ecd7b05ec0713f45bc73eb5db4c",
+        "body_orientation_dataset": "51f46884b8faa3235240a36c4f57fbf74222f5853b659be4e0cc015d1113f00b",
+        "body_orientation_summary": "bd192b40625040853aad5543bbd298cc205ca17a86c3434bfc5ec67815816190",
+        "bilateral_symmetry_dataset": "13388be3d1a31a8fb0476bd44ac84f858fd3670e73d173fb4dc14ca64cf63dae",
+        "bilateral_symmetry_summary": "bb3cb85e8034ec08d7d6350fd0440b353de12291e206bb4c2466f1a7fcb84e34",
+        "skeletal_distances_dataset": "9b6b0496b57e81001fdd6a7b539ac40f6f990850802282eb50a5cf0997e6d499",
+        "skeletal_distances_summary": "0dcac2697a64bd0198c783917f5061582bf2ef3c59931feaea57027078841b84",
+        "resolved_asana_manifest": "da377b1e08e13394e64e926171b045e044c7e5e6160c6620c8ea55622a65dfdd"
+    },
+    "output_file_sha256": {
+        "unified_training_features": "1aa259ad73e6500a9a93873e6b8af9e24c8007e809950161df4a5623c3542dc8",
+        "reliability_metadata": "9d6f1f243e58fd77e8a99bdb9f47819b97673f8e9bda1651ad6e02835e3fc352",
+        "feature_schema": "14c3d892246caab86f54a64781d4f3a8c208d7f8a14de1decfe9fa286304e7cd",
+        "feature_reliability": "03cb83b76158e29be7df2fe6aa7faa56d5d349ac39709038dfb7053d733c3e08",
+        "family_reliability": "05d81e56a82d9bb584896e628d2b24054add1b39d03642a6b48228acbaf12d6f",
+        "class_reliability": "6dbf6c6dfd0905d546a77ff64fbd30bd94e9b053163241a9a7c11e637ab43443",
+        "missingness_patterns": "f49912cd378cfe97c252e2d88229b56da725b4fd9cc2118c0160c6465325ca9c"
+    },
+    "original_split_assignments_preserved": true,
+    "original_similarity_groups_preserved": true,
+    "availability_masks_binary": true,
+    "missing_values_preserved_as_nan": true,
+    "metadata_excluded_from_predictors": true,
+    "labels_excluded_from_predictors": true,
+    "serialized_dataset_verified": true,
+    "visualization_figures_generated": 6,
+    "validation_images_processed": 0,
+    "test_images_processed": 0,
+    "imputation_applied": false,
+    "feature_scaling_applied": false,
+    "feature_selection_performed": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "recovered_landmarks_merged": false,
+    "feature_definitions_frozen": false,
+    "anatomical_accuracy_established": false,
+    "verified_feature_measurements": 605750,
+    "verified_availability_masks": 605750,
+    "feature_value_mismatches": 0,
+    "availability_mask_mismatches": 0,
+    "independent_integration_validation_passed": true,
+    "feature_reliability_validation_passed": true,
+    "ready_for_training_feature_availability_analysis": true
+}

@@ -1,0 +1,74 @@
+perceptual_hash,image_count,unique_exact_images,asana_count,correctness_count,asana_labels,correctness_labels,sample_path
+a619d9e6a61b49e4,5,5,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Head/20230311_090123.jpg
+a619d9a6a609e2ee,3,3,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 4/20230311_090537.jpg
+a619d9e6a60b49e6,3,3,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Head/20230311_090121.jpg
+a609c9a68b49eaee,3,3,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085840.jpg
+9f9fad2b426430d2,2,2,1,1,Marjariasana,Right,dataset/raw/Images/Marjariasana/Marjariasana Right Steps/Marjariasana Right Step 1/20230311_151842(0).jpg
+8e8c8cb3e38cf8e1,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 3- Leg and Hand/20230310_154403(0).jpg
+93c59c34e70e6c63,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151736(0).jpg
+999988a6e38f2ee2,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 3- Leg and Hand/20230310_154405(0).jpg
+89c9cbcb72f0943c,8,2,3,2,Anantasana | Sarvangasana | Viparita Karani,Right | Wrong,dataset/raw/Images/Anantasana/Anantasana Right Steps/Anantasana Right Step 4/20230317_073543.jpg
+a4199be6a713c4cd,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 3/20230311_091530.jpg
+a30ccca28e49ebeb,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Head/20230311_090310.jpg
+a1299b73cecc8533,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 3/20230310_153657.jpg
+a0b0964bcb9e9acb,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 2- Leg and Hand/20230310_152452(0).jpg
+a618d9e6a719c2ec,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085642.jpg
+a619bea619e4b117,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 5/20230311_092321.jpg
+a609aba60979f636,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 4/20230311_090642.jpg
+a41b9be4a61b4cec,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 5- Knee/20230311_092649.jpg
+a619d9a68e49caea,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Head/20230311_090208.jpg
+a619d9a68209eeeb,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 4/20230311_090607.jpg
+a619d9a6a609ecec,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085429.jpg
+a619d9a6a609e3ea,2,2,1,2,Ardhakati Chakrasana,Right | Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085440.jpg
+a619d9e68609e2ee,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 5- Knee/20230311_092653.jpg
+a619d9e6a609c3ea,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Ankle/20230311_090048.jpg
+a619d9e6a609c6e6,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 4/20230311_090621.jpg
+a61899e6a619e8ee,2,2,1,1,Ardhakati Chakrasana,Wrong,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Wrong Steps/Ardhakati Chakrasana Wrong Step 2- Ankle/20230311_090037.jpg
+a619d9e6a61b46e4,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 5/20230311_092229.jpg
+a61bd9a68b49e6a8,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 5/20230311_092254.jpg
+a61bd9e6a62949c9,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085652.jpg
+b30caea30c75b715,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 5/20230311_092307.jpg
+b30cccb38a4ce9ad,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 2/20230311_085445.jpg
+b4158bea2cda5339,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 2- Leg and Hand/20230310_152753(0).jpg
+b69e983c66861b69,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151915(0).jpg
+b6b6d92566d63830,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151920(0).jpg
+b7138862f4cdb938,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 4- Hand/20230310_155558(0).jpg
+bbbb946ec88564c4,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 1- Leg and Hand/20230310_150809.jpg
+bf3b9303698c1273,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 2- Hand/20230310_152656(1).jpg
+bf99c466bf5120e0,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151701(0).jpg
+c99594b44cdf9626,2,2,1,1,Anantasana,Right,dataset/raw/Images/Anantasana/Anantasana Right Steps/Anantasana Right Step 2/20230317_075105(0).jpg
+cad2d2d297953525,2,2,1,1,Marjariasana,Wrong,dataset/raw/Images/Marjariasana/Marjariasana Wrong Steps/Marjariasana Wrong Step 2- Legs/20230311_155008.jpg
+cc96964fd3926c61,2,2,1,1,Marjariasana,Right,dataset/raw/Images/Marjariasana/Marjariasana Right Steps/Marjariasana Right Step 1/20230311_151755(0).jpg
+d0d6b4b5392961da,2,2,1,1,Marjariasana,Right,dataset/raw/Images/Marjariasana/Marjariasana Right Steps/Marjariasana Right Step 4/20230311_160654(0).jpg
+d1d1c9cf2e025379,6,2,3,1,Anantasana | Sarvangasana | Viparita Karani,Wrong,dataset/raw/Images/Anantasana/Anantasana Wrong Steps/Anantasana Wrong Step 1-Neck/20230317_073851.jpg
+d515966a6bd586a2,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 3- Leg and Hand/20230310_154139(1).jpg
+ddcf57739888c062,2,2,1,1,Marjariasana,Right,dataset/raw/Images/Marjariasana/Marjariasana Right Steps/Marjariasana Right Step 1/20230311_151925.jpg
+e2d2c9cda5478c9c,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151512.jpg
+e2dad8253669d962,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 3/20230310_153625.jpg
+e2e2d1a0243d7b6b,2,2,1,1,Anantasana,Right,dataset/raw/Images/Anantasana/Anantasana Right Steps/Anantasana Right Step 2/20230317_075310(0).jpg
+e363da3a52cc6d24,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 2- Leg and Hand/20230310_152748(0).jpg
+e39cde6ac4913352,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151804(0).jpg
+e3c3cc4da5478d8c,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151511(0).jpg
+e4ac9a6f35d82233,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 3/20230310_153720(0).jpg
+e4b0da67e158b269,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 3- Leg and Hand/20230310_154148(1).jpg
+e4d092e6197b353c,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 4/20230310_155008(0).jpg
+e4e6dbeba4988894,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 3/20230310_153355(0).jpg
+e4eedbeaa49898a0,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 3/20230310_153359(1).jpg
+e6269919e666639a,2,2,1,2,Kati Chakrasana,Right | Wrong,dataset/raw/Images/Kati Chakrasana/Kati Chakrasana Right Steps/Kati Chakrasana Right Step 2/20230310_120747.jpg
+e626d919a62679d8,2,2,1,1,Kati Chakrasana,Wrong,dataset/raw/Images/Kati Chakrasana/Kati Chakrasana Wrong Steps/Kati Chakrasana Wrong Step 4- Neck/20230310_123404.jpg
+e9e1d42a4bd67621,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 1- Leg and Hand/20230310_151028(0).jpg
+ec1adaec9b1ecc40,2,2,1,1,Ardhakati Chakrasana,Right,dataset/raw/Images/Ardhakati Chakrasana/Ardhakati Chakrasana Right Steps/Ardhakati Chakrasana Right Step 3/20230311_091358.jpg
+f0f8dcbd270b4870,4,2,2,1,Sarvangasana | Viparita Karani,Wrong,dataset/raw/Images/Sarvangasana/Sarvangasana Wrong Steps/Sarvangasana Wrong Step 2- Back (Overbend)/20230317_074702.jpg
+f147ce38c1d366e0,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 2/20230310_151955.jpg
+f2595c6f233191c3,4,2,1,1,Bhujangasana,Right,dataset/raw/Images/Bhujangasana/Bhujangasana Right Steps/Bhujangasana Right Step 1/20230312_111346(1).jpg
+f280cc7f974c2d91,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 4- Hand/20230310_155616(0).jpg
+f30c8ca3e38cd355,2,2,1,1,Tadasana,Wrong,dataset/raw/Images/Tadasana/Tadasana Wrong Steps/Tadasana Wrong Step 3- Legs and Hand/20230312_110456(0).jpg
+f3314c4ccecc3276,2,2,1,1,Kati Chakrasana,Wrong,dataset/raw/Images/Kati Chakrasana/Kati Chakrasana Wrong Steps/Kati Chakrasana Wrong Step 1- Legs/20230310_120425.jpg
+f333cc4cccb23331,2,2,1,1,Kati Chakrasana,Wrong,dataset/raw/Images/Kati Chakrasana/Kati Chakrasana Wrong Steps/Kati Chakrasana Wrong Step 3- Neck/20230310_122716.jpg
+f388d933920cb3b3,2,2,1,1,Parvatasana,Right,dataset/raw/Images/Parvatasana/Parvatasana Right Steps/Parvatasana Right Step 4/20230310_155106(0).jpg
+f64d1db327488b13,4,2,1,1,Tadasana,Wrong,dataset/raw/Images/Tadasana/Tadasana Wrong Steps/Tadasana Wrong Step 1- Legs/20230312_104817(0).jpg
+f70c0837527ae535,4,2,1,1,Bhujangasana,Right,dataset/raw/Images/Bhujangasana/Bhujangasana Right Steps/Bhujangasana Right Step 1/20230312_111315.jpg
+f8dccee0a18534f8,2,2,1,1,Marjariasana,Wrong,dataset/raw/Images/Marjariasana/Marjariasana Wrong Steps/Marjariasana Wrong Step 4- Hand and Legs/20230311_160940.jpg
+fbd193362436921e,2,2,1,1,Marjariasana,Wrong,dataset/raw/Images/Marjariasana/Marjariasana Wrong Steps/Marjariasana Wrong Step 1- Hand and Neck/20230311_152547(0).jpg
+fcc0c73c9487719c,2,2,1,1,Parvatasana,Wrong,dataset/raw/Images/Parvatasana/Parvatasana Wrong Steps/Parvatasana Wrong Step 1- Leg and Hand/20230310_151058(0).jpg
+fce4c5909a9b3b50,2,2,1,1,Marjariasana,Wrong,dataset/raw/Images/Marjariasana/Marjariasana Wrong Steps/Marjariasana Wrong Step 1- Hand and Neck/20230311_152854(0).jpg

@@ -1,0 +1,10 @@
+predicted_asana,records,scoreable_records,geometric_rejections,reference_score_coverage
+Anantasana,38,38,0,1.0
+Ardhakati Chakrasana,38,38,0,1.0
+Bhujangasana,32,32,0,1.0
+Kati Chakrasana,28,28,0,1.0
+Marjariasana,62,62,0,1.0
+Parvatasana,124,124,0,1.0
+Sarvangasana,2,0,0,0.0
+Tadasana,59,59,1,1.0
+Vajrasana,1,1,0,1.0

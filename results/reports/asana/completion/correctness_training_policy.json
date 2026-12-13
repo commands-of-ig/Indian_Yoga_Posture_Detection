@@ -1,0 +1,102 @@
+{
+    "policy_version": "1.0",
+    "policy_status": "phase11_handover",
+    "source_phase": "10.14",
+    "destination_phase": "11.1",
+    "task": "supervised_correctness",
+    "target_encoding": {
+        "Wrong": 0,
+        "Right": 1
+    },
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "reference_assessment_validated": false,
+    "dataset": {
+        "training_records": 4416,
+        "validation_records": 955,
+        "test_records": 915,
+        "total_model_ready_records": 6286,
+        "training_right_records": 2238,
+        "training_wrong_records": 2178,
+        "training_similarity_groups": 3438,
+        "raw_predictors": 250,
+        "geometric_features": 125,
+        "availability_masks": 125,
+        "dataset_counts_source": "Previously established frozen model preparation"
+    },
+    "cross_validation": {
+        "folds": 3,
+        "random_state": 42,
+        "splitter": "StratifiedGroupKFold",
+        "group_column": "similarity_group_id",
+        "stratification_column": "task_class",
+        "conditioning_column": "asana_name",
+        "preserve_frozen_assignments": true,
+        "shared_per_asana_fold_assignments": true
+    },
+    "preprocessing": {
+        "fit_inside_cv_folds": true,
+        "fit_on_training_only_for_validation": true,
+        "preserve_frozen_raw_feature_schema": true,
+        "minimum_available_features": 1,
+        "permanent_resampling_allowed": false
+    },
+    "evaluation": {
+        "primary_metric": "full_macro_f1",
+        "secondary_metric": "full_balanced_accuracy",
+        "report_wrong_recall": true,
+        "report_wrong_precision": true,
+        "report_right_recall": true,
+        "report_false_acceptance_rate": true,
+        "report_per_asana_metrics": true,
+        "report_full_cohort_metrics": true,
+        "report_covered_record_metrics": true,
+        "report_prediction_coverage": true,
+        "report_abstention_rate": true,
+        "false_acceptance_definition": "Wrong records predicted Right / all Wrong records",
+        "cv_standard_deviation_ddof": 1,
+        "test_model_selection_allowed": false
+    },
+    "computational_recommendations": {
+        "maximum_parallel_workers": 2,
+        "use_small_candidate_grids": true,
+        "reuse_fold_preprocessing": true,
+        "use_fold_checkpoints": true,
+        "avoid_exhaustive_hyperparameter_search": true,
+        "compare_pooled_and_conditioned_approaches": true,
+        "prefer_validation_supported_model_selection": true
+    },
+    "deployment": {
+        "asana_candidate": "SC001",
+        "correctness_requires_supported_asana": true,
+        "zero_feature_abstention": true,
+        "unsupported_asana_status": "correctness_assessment_unavailable",
+        "probabilities_are_calibrated": false,
+        "clinical_safety_validated": false
+    },
+    "limitations": [
+        "Dataset originates from a limited performer population.",
+        "Similarity grouping does not establish participant independence.",
+        "Two asanas lack unambiguous supervised Wrong examples.",
+        "Ground-truth-conditioned correctness performance is not equivalent to end-to-end predicted-asana performance.",
+        "Minimum one-feature eligibility does not establish reliable recognition from one feature."
+    ],
+    "correctness_models_trained_in_phase_10_14": 0,
+    "test_records_analyzed_in_phase_10_14": 0,
+    "phase11_configuration_required": true,
+    "training_prerequisites_verified": true,
+    "training_zero_feature_records": 3,
+    "training_gate_eligible_records": 4413
+}

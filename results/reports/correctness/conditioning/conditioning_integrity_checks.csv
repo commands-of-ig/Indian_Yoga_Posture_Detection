@@ -1,0 +1,95 @@
+check_name,status
+Correct previous phase,PASS
+Previous phase completed,PASS
+Ready for Phase 11.5,PASS
+Correct handover destination,PASS
+Optimized roadmap preserved,PASS
+Correct training cohort,PASS
+Correct training groups,PASS
+Three frozen folds,PASS
+Seven eligible global candidates,PASS
+Twenty-seven historical classifier fits,PASS
+Previous integrity checks passed,PASS
+Previous artifacts unchanged,PASS
+Frozen assignments preserved,PASS
+No previous validation analysis,PASS
+No previous test analysis,PASS
+Correct target encoding,PASS
+Correct supported asanas,PASS
+Reference-only policy preserved,PASS
+Historical protected artifacts verified,PASS
+Two shortlisted global candidates,PASS
+Distinct classifier families,PASS
+Six planned classifier fits,PASS
+Frozen training matrix verified,PASS
+Seven complete global OOF cohorts,PASS
+Unique global experiment-image predictions,PASS
+Seven eligible global configurations,PASS
+CB003: identical OOF cohort,PASS
+CB003: fold alignment,PASS
+CB003: actual_id alignment,PASS
+CB003: similarity_group_id alignment,PASS
+CB003: available_features alignment,PASS
+CB003: asana alignment,PASS
+CE001: identical OOF cohort,PASS
+CE001: fold alignment,PASS
+CE001: actual_id alignment,PASS
+CE001: similarity_group_id alignment,PASS
+CE001: available_features alignment,PASS
+CE001: asana alignment,PASS
+CH001: identical OOF cohort,PASS
+CH001: fold alignment,PASS
+CH001: actual_id alignment,PASS
+CH001: similarity_group_id alignment,PASS
+CH001: available_features alignment,PASS
+CH001: asana alignment,PASS
+CH002: identical OOF cohort,PASS
+CH002: fold alignment,PASS
+CH002: actual_id alignment,PASS
+CH002: similarity_group_id alignment,PASS
+CH002: available_features alignment,PASS
+CH002: asana alignment,PASS
+CL001: identical OOF cohort,PASS
+CL001: fold alignment,PASS
+CL001: actual_id alignment,PASS
+CL001: similarity_group_id alignment,PASS
+CL001: available_features alignment,PASS
+CL001: asana alignment,PASS
+CL002: identical OOF cohort,PASS
+CL002: fold alignment,PASS
+CL002: actual_id alignment,PASS
+CL002: similarity_group_id alignment,PASS
+CL002: available_features alignment,PASS
+CL002: asana alignment,PASS
+CX001: identical OOF cohort,PASS
+CX001: fold alignment,PASS
+CX001: actual_id alignment,PASS
+CX001: similarity_group_id alignment,PASS
+CX001: available_features alignment,PASS
+CX001: asana alignment,PASS
+CC001: paired cohort complete,PASS
+CC001: paired targets identical,PASS
+CC001: paired folds identical,PASS
+CC001: eight added predictors,PASS
+CC002: paired cohort complete,PASS
+CC002: paired targets identical,PASS
+CC002: paired folds identical,PASS
+CC002: eight added predictors,PASS
+Two conditioned configurations,PASS
+Six completed CV folds,PASS
+Complete conditioned OOF predictions,PASS
+Unique conditioned experiment-image predictions,PASS
+Exactly one OOF assignment,PASS
+Six total abstentions,PASS
+Six completed or resumed classifier fits,PASS
+Preprocessing budget respected,PASS
+Six paired fold comparisons,PASS
+Sixteen paired asana comparisons,PASS
+Sixteen conditioned per-asana reports,PASS
+Nine eligible configurations,PASS
+Two holdout candidates,PASS
+CC001: zero group leakage,PASS
+CC001: correct abstention gating,PASS
+CC002: zero group leakage,PASS
+CC002: correct abstention gating,PASS
+All protected artifacts remain unchanged,PASS

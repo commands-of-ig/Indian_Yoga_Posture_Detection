@@ -1,0 +1,3 @@
+policy,records,quality_passed_records,asana_covered,asana_correct,asana_coverage,asana_accuracy,asana_covered_accuracy,correctness_labeled,correctness_covered,correctness_correct,correctness_coverage,correctness_accuracy,correctness_covered_accuracy,actual_wrong,false_acceptances,false_acceptance_rate,joint_correct,joint_accuracy
+baseline,40,40,16,5,0.4,0.125,0.3125,35,8,5,0.22857142857142856,0.14285714285714285,0.625,13,3,0.23076923076923078,2,0.05714285714285714
+quality_gated,40,16,16,5,0.4,0.125,0.3125,35,8,5,0.22857142857142856,0.14285714285714285,0.625,13,3,0.23076923076923078,2,0.05714285714285714

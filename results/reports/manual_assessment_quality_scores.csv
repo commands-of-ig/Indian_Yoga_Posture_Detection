@@ -1,0 +1,5 @@
+manual_anatomical_status,count,mean,median,min,max
+Acceptable,5,0.7754,0.7728,0.7214,0.8388
+Anatomically incorrect,15,0.8331,0.8335,0.7267,0.983
+Partially acceptable,6,0.8003,0.7908,0.7378,0.8672
+Uncertain,50,0.8186,0.8123,0.6828,0.9768

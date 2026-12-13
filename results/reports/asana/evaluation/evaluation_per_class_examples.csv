@@ -1,0 +1,51 @@
+scenario,class_id,class_name,precision,recall,f1,support,covered_records,abstained_records,coverage
+perfect,0,Anantasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,1,Ardhakati Chakrasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,2,Bhujangasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,3,Kati Chakrasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,4,Marjariasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,5,Parvatasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,6,Sarvangasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,7,Tadasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,8,Vajrasana,1.0,1.0,1.0,1,1,0,1.0
+perfect,9,Viparita Karani,1.0,1.0,1.0,1,1,0,1.0
+incorrect,0,Anantasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,1,Ardhakati Chakrasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,2,Bhujangasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,3,Kati Chakrasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,4,Marjariasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,5,Parvatasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,6,Sarvangasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,7,Tadasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,8,Vajrasana,0.0,0.0,0.0,1,1,0,1.0
+incorrect,9,Viparita Karani,0.0,0.0,0.0,1,1,0,1.0
+majority,0,Anantasana,0.1,1.0,0.18181818181818182,1,1,0,1.0
+majority,1,Ardhakati Chakrasana,0.0,0.0,0.0,1,1,0,1.0
+majority,2,Bhujangasana,0.0,0.0,0.0,1,1,0,1.0
+majority,3,Kati Chakrasana,0.0,0.0,0.0,1,1,0,1.0
+majority,4,Marjariasana,0.0,0.0,0.0,1,1,0,1.0
+majority,5,Parvatasana,0.0,0.0,0.0,1,1,0,1.0
+majority,6,Sarvangasana,0.0,0.0,0.0,1,1,0,1.0
+majority,7,Tadasana,0.0,0.0,0.0,1,1,0,1.0
+majority,8,Vajrasana,0.0,0.0,0.0,1,1,0,1.0
+majority,9,Viparita Karani,0.0,0.0,0.0,1,1,0,1.0
+partial_abstention,0,Anantasana,0.0,0.0,0.0,1,0,1,0.0
+partial_abstention,1,Ardhakati Chakrasana,0.0,0.0,0.0,1,0,1,0.0
+partial_abstention,2,Bhujangasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,3,Kati Chakrasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,4,Marjariasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,5,Parvatasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,6,Sarvangasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,7,Tadasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,8,Vajrasana,1.0,1.0,1.0,1,1,0,1.0
+partial_abstention,9,Viparita Karani,1.0,1.0,1.0,1,1,0,1.0
+complete_abstention,0,Anantasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,1,Ardhakati Chakrasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,2,Bhujangasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,3,Kati Chakrasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,4,Marjariasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,5,Parvatasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,6,Sarvangasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,7,Tadasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,8,Vajrasana,0.0,0.0,0.0,1,0,1,0.0
+complete_abstention,9,Viparita Karani,0.0,0.0,0.0,1,0,1,0.0

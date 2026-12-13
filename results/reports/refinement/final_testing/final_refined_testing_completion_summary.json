@@ -1,0 +1,59 @@
+{
+    "phase": "12.9.8",
+    "phase_name": "Final Image and Webcam Retesting",
+    "testing_sessions": 3,
+    "image_sessions": 1,
+    "webcam_sessions": 2,
+    "video_sessions": 0,
+    "processed_records": 1998,
+    "pose_detected_records": 1867,
+    "pooled_observed_pose_detection_rate": 0.9344344344344344,
+    "eligible_experimental_components": [
+        "temporal_stabilization"
+    ],
+    "identity_control_completed": true,
+    "practical_baseline_testing_completed": true,
+    "independent_inference_parity_verified": false,
+    "active_refined_pipeline_validated": false,
+    "version_2_superiority_established": false,
+    "independent_subject_evaluation_completed": false,
+    "real_temporal_accuracy_validated": false,
+    "additional_classifier_fits": 0,
+    "additional_calibration_fits": 0,
+    "test_records_used_for_refinement": 0,
+    "maximum_threads": 2,
+    "frozen_deployment_artifacts_unchanged": true,
+    "deployment_approved": false,
+    "clinical_safety_validated": false,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "testing_evidence_sha256": {
+        "results/reports/refinement/final_testing/20261213_200619_573200/refined_testing_summary.json": "c6da31311425ee4f0ba9173558d99e93b5b0ba2790749760ae92a026ec27fd3c",
+        "results/reports/refinement/final_testing/20261213_200619_573200/paired_identity_control_predictions.csv": "731c73f43d663f7dd005a4b95a91b9b1f6a3f6daaab58a65bfa1f3f1104dbc82",
+        "results/reports/refinement/final_testing/20261213_200619_573200/paired_identity_control_metrics.csv": "037603ab3256340533d2de81b331623dfb07c78385139ffa4bfde1b2702cdd05",
+        "results/reports/optimization/webcam/20261213T200610934640Z/comparative_predictions.csv": "63230f345eb4ec4429119c03103d1e81c8ab3f228daac14fda32ec209951739d",
+        "results/reports/refinement/final_testing/20261213_200948_203833/refined_testing_summary.json": "7717009ad0b2667420338f97979a9f4d90d4f8bdd064917e4fe80ce309f1c297",
+        "results/reports/refinement/final_testing/20261213_200948_203833/paired_identity_control_predictions.csv": "a84837e3357b0d531d40abbddaff65eddcf5a1cd2031e0de706bbde85ec9abca",
+        "results/reports/refinement/final_testing/20261213_200948_203833/paired_identity_control_metrics.csv": "fcaccbe7adc8d963aac2bbdaba19da4eb5d7564607c0cc81ef6059632953275b",
+        "results/reports/optimization/webcam/20261213T200840896254Z/comparative_predictions.csv": "00a6b9a31701eb0280897fe2b484b00fcf06288a003243f7a5e79fe85d133c34",
+        "results/reports/refinement/final_testing/20261213_201423_854923/refined_testing_summary.json": "82648a32de3956f1701bffa23c11a1a9bd49050e644d8de8b8836d1a7ab8074c",
+        "results/reports/refinement/final_testing/20261213_201423_854923/paired_identity_control_predictions.csv": "7a85867a975953dc68239c802980707fc1560d51fb0be94b4951dea18e03355f",
+        "results/reports/refinement/final_testing/20261213_201423_854923/paired_identity_control_metrics.csv": "dd01e1a52698a22f4a12669d5d31d5b906d142fc0f08a7bae4c405fb061911a1",
+        "results/reports/optimization/webcam/20261213T201222776881Z/comparative_predictions.csv": "211b6f6ea362e3cca41069016b74666eac83668669e10affce3ceeb0e0ad92a1"
+    },
+    "output_artifact_sha256": {
+        "results/reports/refinement/final_testing/final_testing_session_summary.csv": "12cd340e25f101dbabe27a65700139041cbaee46a2784f70bcb05e5063e69c90",
+        "results/reports/refinement/final_testing/final_testing_classification_metrics.csv": "7336b8c603890c231b210390c37c9d7f9c9dddaaf2f63e17bda44a8d7b0a9d0c",
+        "results/reports/refinement/final_testing/final_refinement_validation_status.csv": "ed87d0fbb1d515f8cb444a9586fab1884ed73e88fc5fdba8cce174ffe6aa2080",
+        "results/reports/refinement/final_testing/posture_correction_refinement_handover.json": "f58049012a67d9d9f660383b3af84abf4e83f9d547639180509938fcdb398683"
+    },
+    "handover_sha256": "f58049012a67d9d9f660383b3af84abf4e83f9d547639180509938fcdb398683",
+    "wall_time_seconds": 0.23391260002972558,
+    "phase_12_9_8_baseline_testing_completed": true,
+    "phase_12_9_8_completed": false,
+    "ready_for_phase_13_1": true
+}

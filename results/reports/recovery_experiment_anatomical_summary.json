@@ -1,0 +1,17 @@
+{
+    "total_recovered_validation_images": 267,
+    "manually_reviewed_images": 76,
+    "acceptable_images": 5,
+    "partially_acceptable_images": 6,
+    "anatomically_incorrect_images": 15,
+    "uncertain_images": 50,
+    "experiments_analyzed": 6,
+    "all_low_reliability_images_reviewed": true,
+    "manual_sample_review_completed": true,
+    "anatomical_accuracy_established": false,
+    "configuration_frozen": false,
+    "test_images_processed": 0,
+    "raw_images_modified": 0,
+    "baseline_landmarks_modified": 0,
+    "recovered_landmarks_deleted": 0
+}

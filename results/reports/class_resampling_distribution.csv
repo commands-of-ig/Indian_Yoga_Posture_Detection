@@ -1,0 +1,757 @@
+task,analysis_scope,fold,strategy_id,class_label,original_records,resulting_records,record_change,unique_source_records,resulting_similarity_groups,resulting_percentage
+asana,overall,1,B01,Anantasana,236,236,0,236,214,7.8824315297261185
+asana,overall,1,B01,Ardhakati Chakrasana,338,338,0,338,218,11.289245156980629
+asana,overall,1,B01,Bhujangasana,274,274,0,274,242,9.151636606546425
+asana,overall,1,B01,Kati Chakrasana,192,192,0,192,115,6.412825651302605
+asana,overall,1,B01,Marjariasana,529,529,0,529,479,17.668670674682698
+asana,overall,1,B01,Parvatasana,980,980,0,980,734,32.732130928523716
+asana,overall,1,B01,Sarvangasana,28,28,0,28,26,0.9352037408149633
+asana,overall,1,B01,Tadasana,326,326,0,326,307,10.888443553774215
+asana,overall,1,B01,Vajrasana,53,53,0,53,53,1.7702070808283232
+asana,overall,1,B01,Viparita Karani,38,38,0,38,36,1.2692050768203074
+asana,overall,1,B02,Anantasana,236,236,0,236,214,7.8824315297261185
+asana,overall,1,B02,Ardhakati Chakrasana,338,338,0,338,218,11.289245156980629
+asana,overall,1,B02,Bhujangasana,274,274,0,274,242,9.151636606546425
+asana,overall,1,B02,Kati Chakrasana,192,192,0,192,115,6.412825651302605
+asana,overall,1,B02,Marjariasana,529,529,0,529,479,17.668670674682698
+asana,overall,1,B02,Parvatasana,980,980,0,980,734,32.732130928523716
+asana,overall,1,B02,Sarvangasana,28,28,0,28,26,0.9352037408149633
+asana,overall,1,B02,Tadasana,326,326,0,326,307,10.888443553774215
+asana,overall,1,B02,Vajrasana,53,53,0,53,53,1.7702070808283232
+asana,overall,1,B02,Viparita Karani,38,38,0,38,36,1.2692050768203074
+asana,overall,1,B03,Anantasana,236,236,0,236,214,7.8824315297261185
+asana,overall,1,B03,Ardhakati Chakrasana,338,338,0,338,218,11.289245156980629
+asana,overall,1,B03,Bhujangasana,274,274,0,274,242,9.151636606546425
+asana,overall,1,B03,Kati Chakrasana,192,192,0,192,115,6.412825651302605
+asana,overall,1,B03,Marjariasana,529,529,0,529,479,17.668670674682698
+asana,overall,1,B03,Parvatasana,980,980,0,980,734,32.732130928523716
+asana,overall,1,B03,Sarvangasana,28,28,0,28,26,0.9352037408149633
+asana,overall,1,B03,Tadasana,326,326,0,326,307,10.888443553774215
+asana,overall,1,B03,Vajrasana,53,53,0,53,53,1.7702070808283232
+asana,overall,1,B03,Viparita Karani,38,38,0,38,36,1.2692050768203074
+asana,overall,1,B04,Anantasana,236,236,0,236,214,7.8824315297261185
+asana,overall,1,B04,Ardhakati Chakrasana,338,338,0,338,218,11.289245156980629
+asana,overall,1,B04,Bhujangasana,274,274,0,274,242,9.151636606546425
+asana,overall,1,B04,Kati Chakrasana,192,192,0,192,115,6.412825651302605
+asana,overall,1,B04,Marjariasana,529,529,0,529,479,17.668670674682698
+asana,overall,1,B04,Parvatasana,980,980,0,980,734,32.732130928523716
+asana,overall,1,B04,Sarvangasana,28,28,0,28,26,0.9352037408149633
+asana,overall,1,B04,Tadasana,326,326,0,326,307,10.888443553774215
+asana,overall,1,B04,Vajrasana,53,53,0,53,53,1.7702070808283232
+asana,overall,1,B04,Viparita Karani,38,38,0,38,36,1.2692050768203074
+asana,overall,1,B05,Anantasana,236,236,0,236,214,7.8824315297261185
+asana,overall,1,B05,Ardhakati Chakrasana,338,338,0,338,218,11.289245156980629
+asana,overall,1,B05,Bhujangasana,274,274,0,274,242,9.151636606546425
+asana,overall,1,B05,Kati Chakrasana,192,192,0,192,115,6.412825651302605
+asana,overall,1,B05,Marjariasana,529,529,0,529,479,17.668670674682698
+asana,overall,1,B05,Parvatasana,980,980,0,980,734,32.732130928523716
+asana,overall,1,B05,Sarvangasana,28,28,0,28,26,0.9352037408149633
+asana,overall,1,B05,Tadasana,326,326,0,326,307,10.888443553774215
+asana,overall,1,B05,Vajrasana,53,53,0,53,53,1.7702070808283232
+asana,overall,1,B05,Viparita Karani,38,38,0,38,36,1.2692050768203074
+asana,overall,1,B06,Anantasana,236,608,372,236,214,9.502969678024382
+asana,overall,1,B06,Ardhakati Chakrasana,338,659,321,338,218,10.300093779306033
+asana,overall,1,B06,Bhujangasana,274,627,353,274,242,9.799937480462644
+asana,overall,1,B06,Kati Chakrasana,192,586,394,192,115,9.159112222569552
+asana,overall,1,B06,Marjariasana,529,755,226,529,479,11.800562675836199
+asana,overall,1,B06,Parvatasana,980,980,0,980,734,15.317286652078774
+asana,overall,1,B06,Sarvangasana,28,504,476,28,26,7.87746170678337
+asana,overall,1,B06,Tadasana,326,653,327,326,307,10.206314473272897
+asana,overall,1,B06,Vajrasana,53,517,464,53,53,8.080650203188496
+asana,overall,1,B06,Viparita Karani,38,509,471,38,36,7.955611128477649
+asana,overall,1,B07,Anantasana,236,980,744,236,214,10.0
+asana,overall,1,B07,Ardhakati Chakrasana,338,980,642,338,218,10.0
+asana,overall,1,B07,Bhujangasana,274,980,706,274,242,10.0
+asana,overall,1,B07,Kati Chakrasana,192,980,788,192,115,10.0
+asana,overall,1,B07,Marjariasana,529,980,451,529,479,10.0
+asana,overall,1,B07,Parvatasana,980,980,0,980,734,10.0
+asana,overall,1,B07,Sarvangasana,28,980,952,28,26,10.0
+asana,overall,1,B07,Tadasana,326,980,654,326,307,10.0
+asana,overall,1,B07,Vajrasana,53,980,927,53,53,10.0
+asana,overall,1,B07,Viparita Karani,38,980,942,38,36,10.0
+asana,overall,1,B08,Anantasana,236,132,-104,132,125,8.058608058608058
+asana,overall,1,B08,Ardhakati Chakrasana,338,183,-155,183,126,11.172161172161172
+asana,overall,1,B08,Bhujangasana,274,151,-123,151,143,9.218559218559218
+asana,overall,1,B08,Kati Chakrasana,192,110,-82,110,72,6.715506715506716
+asana,overall,1,B08,Marjariasana,529,279,-250,279,270,17.032967032967033
+asana,overall,1,B08,Parvatasana,980,504,-476,504,428,30.76923076923077
+asana,overall,1,B08,Sarvangasana,28,28,0,28,26,1.7094017094017093
+asana,overall,1,B08,Tadasana,326,177,-149,177,172,10.805860805860807
+asana,overall,1,B08,Vajrasana,53,41,-12,41,41,2.503052503052503
+asana,overall,1,B08,Viparita Karani,38,33,-5,33,32,2.0146520146520146
+asana,overall,1,B09,Anantasana,236,28,-208,28,28,10.0
+asana,overall,1,B09,Ardhakati Chakrasana,338,28,-310,28,25,10.0
+asana,overall,1,B09,Bhujangasana,274,28,-246,28,28,10.0
+asana,overall,1,B09,Kati Chakrasana,192,28,-164,28,21,10.0
+asana,overall,1,B09,Marjariasana,529,28,-501,28,28,10.0
+asana,overall,1,B09,Parvatasana,980,28,-952,28,28,10.0
+asana,overall,1,B09,Sarvangasana,28,28,0,28,26,10.0
+asana,overall,1,B09,Tadasana,326,28,-298,28,28,10.0
+asana,overall,1,B09,Vajrasana,53,28,-25,28,28,10.0
+asana,overall,1,B09,Viparita Karani,38,28,-10,28,27,10.0
+asana,overall,2,B01,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,2,B01,Ardhakati Chakrasana,365,365,0,365,113,12.094102054340622
+asana,overall,2,B01,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,2,B01,Kati Chakrasana,191,191,0,191,115,6.3286944996686545
+asana,overall,2,B01,Marjariasana,528,528,0,528,478,17.495029821073558
+asana,overall,2,B01,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,2,B01,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,2,B01,Tadasana,326,326,0,326,307,10.801855533465872
+asana,overall,2,B01,Vajrasana,53,53,0,53,53,1.756129887342611
+asana,overall,2,B01,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,2,B02,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,2,B02,Ardhakati Chakrasana,365,365,0,365,113,12.094102054340622
+asana,overall,2,B02,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,2,B02,Kati Chakrasana,191,191,0,191,115,6.3286944996686545
+asana,overall,2,B02,Marjariasana,528,528,0,528,478,17.495029821073558
+asana,overall,2,B02,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,2,B02,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,2,B02,Tadasana,326,326,0,326,307,10.801855533465872
+asana,overall,2,B02,Vajrasana,53,53,0,53,53,1.756129887342611
+asana,overall,2,B02,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,2,B03,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,2,B03,Ardhakati Chakrasana,365,365,0,365,113,12.094102054340622
+asana,overall,2,B03,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,2,B03,Kati Chakrasana,191,191,0,191,115,6.3286944996686545
+asana,overall,2,B03,Marjariasana,528,528,0,528,478,17.495029821073558
+asana,overall,2,B03,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,2,B03,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,2,B03,Tadasana,326,326,0,326,307,10.801855533465872
+asana,overall,2,B03,Vajrasana,53,53,0,53,53,1.756129887342611
+asana,overall,2,B03,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,2,B04,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,2,B04,Ardhakati Chakrasana,365,365,0,365,113,12.094102054340622
+asana,overall,2,B04,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,2,B04,Kati Chakrasana,191,191,0,191,115,6.3286944996686545
+asana,overall,2,B04,Marjariasana,528,528,0,528,478,17.495029821073558
+asana,overall,2,B04,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,2,B04,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,2,B04,Tadasana,326,326,0,326,307,10.801855533465872
+asana,overall,2,B04,Vajrasana,53,53,0,53,53,1.756129887342611
+asana,overall,2,B04,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,2,B05,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,2,B05,Ardhakati Chakrasana,365,365,0,365,113,12.094102054340622
+asana,overall,2,B05,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,2,B05,Kati Chakrasana,191,191,0,191,115,6.3286944996686545
+asana,overall,2,B05,Marjariasana,528,528,0,528,478,17.495029821073558
+asana,overall,2,B05,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,2,B05,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,2,B05,Tadasana,326,326,0,326,307,10.801855533465872
+asana,overall,2,B05,Vajrasana,53,53,0,53,53,1.756129887342611
+asana,overall,2,B05,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,2,B06,Anantasana,236,608,372,236,214,9.483699890812666
+asana,overall,2,B06,Ardhakati Chakrasana,365,673,308,365,113,10.497582280455466
+asana,overall,2,B06,Bhujangasana,273,627,354,273,241,9.780065512400562
+asana,overall,2,B06,Kati Chakrasana,191,586,395,191,115,9.140539697395102
+asana,overall,2,B06,Marjariasana,528,754,226,528,478,11.761035719856496
+asana,overall,2,B06,Parvatasana,980,980,0,980,734,15.286226797691468
+asana,overall,2,B06,Sarvangasana,28,504,476,28,27,7.861488067384183
+asana,overall,2,B06,Tadasana,326,653,327,326,307,10.185618468257681
+asana,overall,2,B06,Vajrasana,53,517,464,53,53,8.064264545312744
+asana,overall,2,B06,Viparita Karani,38,509,471,38,37,7.939479020433629
+asana,overall,2,B07,Anantasana,236,980,744,236,214,10.0
+asana,overall,2,B07,Ardhakati Chakrasana,365,980,615,365,113,10.0
+asana,overall,2,B07,Bhujangasana,273,980,707,273,241,10.0
+asana,overall,2,B07,Kati Chakrasana,191,980,789,191,115,10.0
+asana,overall,2,B07,Marjariasana,528,980,452,528,478,10.0
+asana,overall,2,B07,Parvatasana,980,980,0,980,734,10.0
+asana,overall,2,B07,Sarvangasana,28,980,952,28,27,10.0
+asana,overall,2,B07,Tadasana,326,980,654,326,307,10.0
+asana,overall,2,B07,Vajrasana,53,980,927,53,53,10.0
+asana,overall,2,B07,Viparita Karani,38,980,942,38,37,10.0
+asana,overall,2,B08,Anantasana,236,132,-104,132,121,7.995154451847365
+asana,overall,2,B08,Ardhakati Chakrasana,365,197,-168,197,72,11.932162325863112
+asana,overall,2,B08,Bhujangasana,273,151,-122,151,138,9.145972138098122
+asana,overall,2,B08,Kati Chakrasana,191,110,-81,110,75,6.662628709872805
+asana,overall,2,B08,Marjariasana,528,278,-250,278,253,16.838279830405813
+asana,overall,2,B08,Parvatasana,980,504,-476,504,420,30.52695336159903
+asana,overall,2,B08,Sarvangasana,28,28,0,28,27,1.6959418534221684
+asana,overall,2,B08,Tadasana,326,177,-149,177,169,10.720775287704422
+asana,overall,2,B08,Vajrasana,53,41,-12,41,41,2.483343428225318
+asana,overall,2,B08,Viparita Karani,38,33,-5,33,32,1.9987886129618413
+asana,overall,2,B09,Anantasana,236,28,-208,28,28,10.0
+asana,overall,2,B09,Ardhakati Chakrasana,365,28,-337,28,15,10.0
+asana,overall,2,B09,Bhujangasana,273,28,-245,28,28,10.0
+asana,overall,2,B09,Kati Chakrasana,191,28,-163,28,21,10.0
+asana,overall,2,B09,Marjariasana,528,28,-500,28,28,10.0
+asana,overall,2,B09,Parvatasana,980,28,-952,28,27,10.0
+asana,overall,2,B09,Sarvangasana,28,28,0,28,27,10.0
+asana,overall,2,B09,Tadasana,326,28,-298,28,28,10.0
+asana,overall,2,B09,Vajrasana,53,28,-25,28,28,10.0
+asana,overall,2,B09,Viparita Karani,38,28,-10,28,27,10.0
+asana,overall,3,B01,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,3,B01,Ardhakati Chakrasana,365,365,0,365,107,12.094102054340622
+asana,overall,3,B01,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,3,B01,Kati Chakrasana,191,191,0,191,124,6.3286944996686545
+asana,overall,3,B01,Marjariasana,529,529,0,529,479,17.528164347249835
+asana,overall,3,B01,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,3,B01,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,3,B01,Tadasana,326,326,0,326,308,10.801855533465872
+asana,overall,3,B01,Vajrasana,52,52,0,52,52,1.7229953611663353
+asana,overall,3,B01,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,3,B02,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,3,B02,Ardhakati Chakrasana,365,365,0,365,107,12.094102054340622
+asana,overall,3,B02,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,3,B02,Kati Chakrasana,191,191,0,191,124,6.3286944996686545
+asana,overall,3,B02,Marjariasana,529,529,0,529,479,17.528164347249835
+asana,overall,3,B02,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,3,B02,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,3,B02,Tadasana,326,326,0,326,308,10.801855533465872
+asana,overall,3,B02,Vajrasana,52,52,0,52,52,1.7229953611663353
+asana,overall,3,B02,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,3,B03,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,3,B03,Ardhakati Chakrasana,365,365,0,365,107,12.094102054340622
+asana,overall,3,B03,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,3,B03,Kati Chakrasana,191,191,0,191,124,6.3286944996686545
+asana,overall,3,B03,Marjariasana,529,529,0,529,479,17.528164347249835
+asana,overall,3,B03,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,3,B03,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,3,B03,Tadasana,326,326,0,326,308,10.801855533465872
+asana,overall,3,B03,Vajrasana,52,52,0,52,52,1.7229953611663353
+asana,overall,3,B03,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,3,B04,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,3,B04,Ardhakati Chakrasana,365,365,0,365,107,12.094102054340622
+asana,overall,3,B04,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,3,B04,Kati Chakrasana,191,191,0,191,124,6.3286944996686545
+asana,overall,3,B04,Marjariasana,529,529,0,529,479,17.528164347249835
+asana,overall,3,B04,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,3,B04,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,3,B04,Tadasana,326,326,0,326,308,10.801855533465872
+asana,overall,3,B04,Vajrasana,52,52,0,52,52,1.7229953611663353
+asana,overall,3,B04,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,3,B05,Anantasana,236,236,0,236,214,7.819748177601061
+asana,overall,3,B05,Ardhakati Chakrasana,365,365,0,365,107,12.094102054340622
+asana,overall,3,B05,Bhujangasana,273,273,0,273,241,9.04572564612326
+asana,overall,3,B05,Kati Chakrasana,191,191,0,191,124,6.3286944996686545
+asana,overall,3,B05,Marjariasana,529,529,0,529,479,17.528164347249835
+asana,overall,3,B05,Parvatasana,980,980,0,980,734,32.471835652750165
+asana,overall,3,B05,Sarvangasana,28,28,0,28,27,0.927766732935719
+asana,overall,3,B05,Tadasana,326,326,0,326,308,10.801855533465872
+asana,overall,3,B05,Vajrasana,52,52,0,52,52,1.7229953611663353
+asana,overall,3,B05,Viparita Karani,38,38,0,38,37,1.259111994698476
+asana,overall,3,B06,Anantasana,236,608,372,236,214,9.483699890812666
+asana,overall,3,B06,Ardhakati Chakrasana,365,673,308,365,107,10.497582280455466
+asana,overall,3,B06,Bhujangasana,273,627,354,273,241,9.780065512400562
+asana,overall,3,B06,Kati Chakrasana,191,586,395,191,124,9.140539697395102
+asana,overall,3,B06,Marjariasana,529,755,226,529,479,11.776633910466385
+asana,overall,3,B06,Parvatasana,980,980,0,980,734,15.286226797691468
+asana,overall,3,B06,Sarvangasana,28,504,476,28,27,7.861488067384183
+asana,overall,3,B06,Tadasana,326,653,327,326,308,10.185618468257681
+asana,overall,3,B06,Vajrasana,52,516,464,52,52,8.048666354702855
+asana,overall,3,B06,Viparita Karani,38,509,471,38,37,7.939479020433629
+asana,overall,3,B07,Anantasana,236,980,744,236,214,10.0
+asana,overall,3,B07,Ardhakati Chakrasana,365,980,615,365,107,10.0
+asana,overall,3,B07,Bhujangasana,273,980,707,273,241,10.0
+asana,overall,3,B07,Kati Chakrasana,191,980,789,191,124,10.0
+asana,overall,3,B07,Marjariasana,529,980,451,529,479,10.0
+asana,overall,3,B07,Parvatasana,980,980,0,980,734,10.0
+asana,overall,3,B07,Sarvangasana,28,980,952,28,27,10.0
+asana,overall,3,B07,Tadasana,326,980,654,326,308,10.0
+asana,overall,3,B07,Vajrasana,52,980,928,52,52,10.0
+asana,overall,3,B07,Viparita Karani,38,980,942,38,37,10.0
+asana,overall,3,B08,Anantasana,236,132,-104,132,122,7.995154451847365
+asana,overall,3,B08,Ardhakati Chakrasana,365,197,-168,197,61,11.932162325863112
+asana,overall,3,B08,Bhujangasana,273,151,-122,151,142,9.145972138098122
+asana,overall,3,B08,Kati Chakrasana,191,110,-81,110,80,6.662628709872805
+asana,overall,3,B08,Marjariasana,529,279,-250,279,266,16.89884918231375
+asana,overall,3,B08,Parvatasana,980,504,-476,504,426,30.52695336159903
+asana,overall,3,B08,Sarvangasana,28,28,0,28,27,1.6959418534221684
+asana,overall,3,B08,Tadasana,326,177,-149,177,167,10.720775287704422
+asana,overall,3,B08,Vajrasana,52,40,-12,40,40,2.4227740763173835
+asana,overall,3,B08,Viparita Karani,38,33,-5,33,32,1.9987886129618413
+asana,overall,3,B09,Anantasana,236,28,-208,28,27,10.0
+asana,overall,3,B09,Ardhakati Chakrasana,365,28,-337,28,12,10.0
+asana,overall,3,B09,Bhujangasana,273,28,-245,28,28,10.0
+asana,overall,3,B09,Kati Chakrasana,191,28,-163,28,24,10.0
+asana,overall,3,B09,Marjariasana,529,28,-501,28,28,10.0
+asana,overall,3,B09,Parvatasana,980,28,-952,28,27,10.0
+asana,overall,3,B09,Sarvangasana,28,28,0,28,27,10.0
+asana,overall,3,B09,Tadasana,326,28,-298,28,28,10.0
+asana,overall,3,B09,Vajrasana,52,28,-24,28,28,10.0
+asana,overall,3,B09,Viparita Karani,38,28,-10,28,28,10.0
+supervised_correctness,overall,1,B01,Right,1496,1496,0,1496,1164,50.71186440677966
+supervised_correctness,overall,1,B01,Wrong,1454,1454,0,1454,1122,49.28813559322034
+supervised_correctness,overall,1,B02,Right,1496,1496,0,1496,1164,50.71186440677966
+supervised_correctness,overall,1,B02,Wrong,1454,1454,0,1454,1122,49.28813559322034
+supervised_correctness,overall,1,B03,Right,1496,1496,0,1496,1164,50.71186440677966
+supervised_correctness,overall,1,B03,Wrong,1454,1454,0,1454,1122,49.28813559322034
+supervised_correctness,overall,1,B04,Right,1496,1496,0,1496,1164,50.71186440677966
+supervised_correctness,overall,1,B04,Wrong,1454,1454,0,1454,1122,49.28813559322034
+supervised_correctness,overall,1,B05,Right,1496,1496,0,1496,1164,50.71186440677966
+supervised_correctness,overall,1,B05,Wrong,1454,1454,0,1454,1122,49.28813559322034
+supervised_correctness,overall,1,B06,Right,1496,1496,0,1496,1164,50.35341635812858
+supervised_correctness,overall,1,B06,Wrong,1454,1475,21,1454,1122,49.64658364187142
+supervised_correctness,overall,1,B07,Right,1496,1496,0,1496,1164,50.0
+supervised_correctness,overall,1,B07,Wrong,1454,1496,42,1454,1122,50.0
+supervised_correctness,overall,1,B08,Right,1496,1475,-21,1475,1155,50.3584841242745
+supervised_correctness,overall,1,B08,Wrong,1454,1454,0,1454,1122,49.6415158757255
+supervised_correctness,overall,1,B09,Right,1496,1454,-42,1454,1136,50.0
+supervised_correctness,overall,1,B09,Wrong,1454,1454,0,1454,1122,50.0
+supervised_correctness,overall,2,B01,Right,1496,1496,0,1496,1161,50.69467976956964
+supervised_correctness,overall,2,B01,Wrong,1455,1455,0,1455,1132,49.30532023043036
+supervised_correctness,overall,2,B02,Right,1496,1496,0,1496,1161,50.69467976956964
+supervised_correctness,overall,2,B02,Wrong,1455,1455,0,1455,1132,49.30532023043036
+supervised_correctness,overall,2,B03,Right,1496,1496,0,1496,1161,50.69467976956964
+supervised_correctness,overall,2,B03,Wrong,1455,1455,0,1455,1132,49.30532023043036
+supervised_correctness,overall,2,B04,Right,1496,1496,0,1496,1161,50.69467976956964
+supervised_correctness,overall,2,B04,Wrong,1455,1455,0,1455,1132,49.30532023043036
+supervised_correctness,overall,2,B05,Right,1496,1496,0,1496,1161,50.69467976956964
+supervised_correctness,overall,2,B05,Wrong,1455,1455,0,1455,1132,49.30532023043036
+supervised_correctness,overall,2,B06,Right,1496,1496,0,1496,1161,50.33647375504711
+supervised_correctness,overall,2,B06,Wrong,1455,1476,21,1455,1132,49.66352624495289
+supervised_correctness,overall,2,B07,Right,1496,1496,0,1496,1161,50.0
+supervised_correctness,overall,2,B07,Wrong,1455,1496,41,1455,1132,50.0
+supervised_correctness,overall,2,B08,Right,1496,1476,-20,1476,1148,50.3582395087001
+supervised_correctness,overall,2,B08,Wrong,1455,1455,0,1455,1132,49.6417604912999
+supervised_correctness,overall,2,B09,Right,1496,1455,-41,1455,1132,50.0
+supervised_correctness,overall,2,B09,Wrong,1455,1455,0,1455,1132,50.0
+supervised_correctness,overall,3,B01,Right,1484,1484,0,1484,1217,50.63118389628113
+supervised_correctness,overall,3,B01,Wrong,1447,1447,0,1447,1172,49.36881610371887
+supervised_correctness,overall,3,B02,Right,1484,1484,0,1484,1217,50.63118389628113
+supervised_correctness,overall,3,B02,Wrong,1447,1447,0,1447,1172,49.36881610371887
+supervised_correctness,overall,3,B03,Right,1484,1484,0,1484,1217,50.63118389628113
+supervised_correctness,overall,3,B03,Wrong,1447,1447,0,1447,1172,49.36881610371887
+supervised_correctness,overall,3,B04,Right,1484,1484,0,1484,1217,50.63118389628113
+supervised_correctness,overall,3,B04,Wrong,1447,1447,0,1447,1172,49.36881610371887
+supervised_correctness,overall,3,B05,Right,1484,1484,0,1484,1217,50.63118389628113
+supervised_correctness,overall,3,B05,Wrong,1447,1447,0,1447,1172,49.36881610371887
+supervised_correctness,overall,3,B06,Right,1484,1484,0,1484,1217,50.30508474576271
+supervised_correctness,overall,3,B06,Wrong,1447,1466,19,1447,1172,49.69491525423729
+supervised_correctness,overall,3,B07,Right,1484,1484,0,1484,1217,50.0
+supervised_correctness,overall,3,B07,Wrong,1447,1484,37,1447,1172,50.0
+supervised_correctness,overall,3,B08,Right,1484,1466,-18,1466,1205,50.3261242705115
+supervised_correctness,overall,3,B08,Wrong,1447,1447,0,1447,1172,49.6738757294885
+supervised_correctness,overall,3,B09,Right,1484,1447,-37,1447,1193,50.0
+supervised_correctness,overall,3,B09,Wrong,1447,1447,0,1447,1172,50.0
+supervised_correctness,Anantasana,1,B01,Right,111,111,0,111,102,47.234042553191486
+supervised_correctness,Anantasana,1,B01,Wrong,124,124,0,124,114,52.765957446808514
+supervised_correctness,Anantasana,1,B02,Right,111,111,0,111,102,47.234042553191486
+supervised_correctness,Anantasana,1,B02,Wrong,124,124,0,124,114,52.765957446808514
+supervised_correctness,Anantasana,1,B03,Right,111,111,0,111,102,47.234042553191486
+supervised_correctness,Anantasana,1,B03,Wrong,124,124,0,124,114,52.765957446808514
+supervised_correctness,Anantasana,1,B04,Right,111,111,0,111,102,47.234042553191486
+supervised_correctness,Anantasana,1,B04,Wrong,124,124,0,124,114,52.765957446808514
+supervised_correctness,Anantasana,1,B05,Right,111,111,0,111,102,47.234042553191486
+supervised_correctness,Anantasana,1,B05,Wrong,124,124,0,124,114,52.765957446808514
+supervised_correctness,Anantasana,1,B06,Right,111,118,7,111,102,48.760330578512395
+supervised_correctness,Anantasana,1,B06,Wrong,124,124,0,124,114,51.239669421487605
+supervised_correctness,Anantasana,1,B07,Right,111,124,13,111,102,50.0
+supervised_correctness,Anantasana,1,B07,Wrong,124,124,0,124,114,50.0
+supervised_correctness,Anantasana,1,B08,Right,111,111,0,111,102,48.47161572052402
+supervised_correctness,Anantasana,1,B08,Wrong,124,118,-6,118,109,51.52838427947598
+supervised_correctness,Anantasana,1,B09,Right,111,111,0,111,102,50.0
+supervised_correctness,Anantasana,1,B09,Wrong,124,111,-13,111,102,50.0
+supervised_correctness,Anantasana,2,B01,Right,111,111,0,111,101,47.03389830508475
+supervised_correctness,Anantasana,2,B01,Wrong,125,125,0,125,116,52.96610169491525
+supervised_correctness,Anantasana,2,B02,Right,111,111,0,111,101,47.03389830508475
+supervised_correctness,Anantasana,2,B02,Wrong,125,125,0,125,116,52.96610169491525
+supervised_correctness,Anantasana,2,B03,Right,111,111,0,111,101,47.03389830508475
+supervised_correctness,Anantasana,2,B03,Wrong,125,125,0,125,116,52.96610169491525
+supervised_correctness,Anantasana,2,B04,Right,111,111,0,111,101,47.03389830508475
+supervised_correctness,Anantasana,2,B04,Wrong,125,125,0,125,116,52.96610169491525
+supervised_correctness,Anantasana,2,B05,Right,111,111,0,111,101,47.03389830508475
+supervised_correctness,Anantasana,2,B05,Wrong,125,125,0,125,116,52.96610169491525
+supervised_correctness,Anantasana,2,B06,Right,111,118,7,111,101,48.559670781893004
+supervised_correctness,Anantasana,2,B06,Wrong,125,125,0,125,116,51.440329218106996
+supervised_correctness,Anantasana,2,B07,Right,111,125,14,111,101,50.0
+supervised_correctness,Anantasana,2,B07,Wrong,125,125,0,125,116,50.0
+supervised_correctness,Anantasana,2,B08,Right,111,111,0,111,101,48.47161572052402
+supervised_correctness,Anantasana,2,B08,Wrong,125,118,-7,118,109,51.52838427947598
+supervised_correctness,Anantasana,2,B09,Right,111,111,0,111,101,50.0
+supervised_correctness,Anantasana,2,B09,Wrong,125,111,-14,111,106,50.0
+supervised_correctness,Anantasana,3,B01,Right,112,112,0,112,101,47.257383966244724
+supervised_correctness,Anantasana,3,B01,Wrong,125,125,0,125,116,52.742616033755276
+supervised_correctness,Anantasana,3,B02,Right,112,112,0,112,101,47.257383966244724
+supervised_correctness,Anantasana,3,B02,Wrong,125,125,0,125,116,52.742616033755276
+supervised_correctness,Anantasana,3,B03,Right,112,112,0,112,101,47.257383966244724
+supervised_correctness,Anantasana,3,B03,Wrong,125,125,0,125,116,52.742616033755276
+supervised_correctness,Anantasana,3,B04,Right,112,112,0,112,101,47.257383966244724
+supervised_correctness,Anantasana,3,B04,Wrong,125,125,0,125,116,52.742616033755276
+supervised_correctness,Anantasana,3,B05,Right,112,112,0,112,101,47.257383966244724
+supervised_correctness,Anantasana,3,B05,Wrong,125,125,0,125,116,52.742616033755276
+supervised_correctness,Anantasana,3,B06,Right,112,119,7,112,101,48.77049180327869
+supervised_correctness,Anantasana,3,B06,Wrong,125,125,0,125,116,51.22950819672131
+supervised_correctness,Anantasana,3,B07,Right,112,125,13,112,101,50.0
+supervised_correctness,Anantasana,3,B07,Wrong,125,125,0,125,116,50.0
+supervised_correctness,Anantasana,3,B08,Right,112,112,0,112,101,48.484848484848484
+supervised_correctness,Anantasana,3,B08,Wrong,125,119,-6,119,111,51.515151515151516
+supervised_correctness,Anantasana,3,B09,Right,112,112,0,112,101,50.0
+supervised_correctness,Anantasana,3,B09,Wrong,125,112,-13,112,103,50.0
+supervised_correctness,Ardhakati Chakrasana,1,B01,Right,193,193,0,193,65,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,1,B01,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,1,B02,Right,193,193,0,193,65,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,1,B02,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,1,B03,Right,193,193,0,193,65,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,1,B03,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,1,B04,Right,193,193,0,193,65,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,1,B04,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,1,B05,Right,193,193,0,193,65,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,1,B05,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,1,B06,Right,193,193,0,193,65,51.329787234042556
+supervised_correctness,Ardhakati Chakrasana,1,B06,Wrong,172,183,11,172,51,48.670212765957444
+supervised_correctness,Ardhakati Chakrasana,1,B07,Right,193,193,0,193,65,50.0
+supervised_correctness,Ardhakati Chakrasana,1,B07,Wrong,172,193,21,172,51,50.0
+supervised_correctness,Ardhakati Chakrasana,1,B08,Right,193,183,-10,183,62,51.54929577464789
+supervised_correctness,Ardhakati Chakrasana,1,B08,Wrong,172,172,0,172,51,48.45070422535211
+supervised_correctness,Ardhakati Chakrasana,1,B09,Right,193,172,-21,172,56,50.0
+supervised_correctness,Ardhakati Chakrasana,1,B09,Wrong,172,172,0,172,51,50.0
+supervised_correctness,Ardhakati Chakrasana,2,B01,Right,193,193,0,193,60,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,2,B01,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,2,B02,Right,193,193,0,193,60,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,2,B02,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,2,B03,Right,193,193,0,193,60,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,2,B03,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,2,B04,Right,193,193,0,193,60,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,2,B04,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,2,B05,Right,193,193,0,193,60,52.87671232876713
+supervised_correctness,Ardhakati Chakrasana,2,B05,Wrong,172,172,0,172,51,47.12328767123287
+supervised_correctness,Ardhakati Chakrasana,2,B06,Right,193,193,0,193,60,51.329787234042556
+supervised_correctness,Ardhakati Chakrasana,2,B06,Wrong,172,183,11,172,51,48.670212765957444
+supervised_correctness,Ardhakati Chakrasana,2,B07,Right,193,193,0,193,60,50.0
+supervised_correctness,Ardhakati Chakrasana,2,B07,Wrong,172,193,21,172,51,50.0
+supervised_correctness,Ardhakati Chakrasana,2,B08,Right,193,183,-10,183,57,51.54929577464789
+supervised_correctness,Ardhakati Chakrasana,2,B08,Wrong,172,172,0,172,51,48.45070422535211
+supervised_correctness,Ardhakati Chakrasana,2,B09,Right,193,172,-21,172,53,50.0
+supervised_correctness,Ardhakati Chakrasana,2,B09,Wrong,172,172,0,172,51,50.0
+supervised_correctness,Ardhakati Chakrasana,3,B01,Right,178,178,0,178,123,52.662721893491124
+supervised_correctness,Ardhakati Chakrasana,3,B01,Wrong,160,160,0,160,100,47.337278106508876
+supervised_correctness,Ardhakati Chakrasana,3,B02,Right,178,178,0,178,123,52.662721893491124
+supervised_correctness,Ardhakati Chakrasana,3,B02,Wrong,160,160,0,160,100,47.337278106508876
+supervised_correctness,Ardhakati Chakrasana,3,B03,Right,178,178,0,178,123,52.662721893491124
+supervised_correctness,Ardhakati Chakrasana,3,B03,Wrong,160,160,0,160,100,47.337278106508876
+supervised_correctness,Ardhakati Chakrasana,3,B04,Right,178,178,0,178,123,52.662721893491124
+supervised_correctness,Ardhakati Chakrasana,3,B04,Wrong,160,160,0,160,100,47.337278106508876
+supervised_correctness,Ardhakati Chakrasana,3,B05,Right,178,178,0,178,123,52.662721893491124
+supervised_correctness,Ardhakati Chakrasana,3,B05,Wrong,160,160,0,160,100,47.337278106508876
+supervised_correctness,Ardhakati Chakrasana,3,B06,Right,178,178,0,178,123,51.29682997118156
+supervised_correctness,Ardhakati Chakrasana,3,B06,Wrong,160,169,9,160,100,48.70317002881844
+supervised_correctness,Ardhakati Chakrasana,3,B07,Right,178,178,0,178,123,50.0
+supervised_correctness,Ardhakati Chakrasana,3,B07,Wrong,160,178,18,160,100,50.0
+supervised_correctness,Ardhakati Chakrasana,3,B08,Right,178,169,-9,169,115,51.367781155015194
+supervised_correctness,Ardhakati Chakrasana,3,B08,Wrong,160,160,0,160,100,48.632218844984806
+supervised_correctness,Ardhakati Chakrasana,3,B09,Right,178,160,-18,160,111,50.0
+supervised_correctness,Ardhakati Chakrasana,3,B09,Wrong,160,160,0,160,100,50.0
+supervised_correctness,Bhujangasana,1,B01,Right,152,152,0,152,133,55.67765567765568
+supervised_correctness,Bhujangasana,1,B01,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,1,B02,Right,152,152,0,152,133,55.67765567765568
+supervised_correctness,Bhujangasana,1,B02,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,1,B03,Right,152,152,0,152,133,55.67765567765568
+supervised_correctness,Bhujangasana,1,B03,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,1,B04,Right,152,152,0,152,133,55.67765567765568
+supervised_correctness,Bhujangasana,1,B04,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,1,B05,Right,152,152,0,152,133,55.67765567765568
+supervised_correctness,Bhujangasana,1,B05,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,1,B06,Right,152,152,0,152,133,52.59515570934256
+supervised_correctness,Bhujangasana,1,B06,Wrong,121,137,16,121,110,47.40484429065744
+supervised_correctness,Bhujangasana,1,B07,Right,152,152,0,152,133,50.0
+supervised_correctness,Bhujangasana,1,B07,Wrong,121,152,31,121,110,50.0
+supervised_correctness,Bhujangasana,1,B08,Right,152,137,-15,137,120,53.10077519379845
+supervised_correctness,Bhujangasana,1,B08,Wrong,121,121,0,121,110,46.89922480620155
+supervised_correctness,Bhujangasana,1,B09,Right,152,121,-31,121,107,50.0
+supervised_correctness,Bhujangasana,1,B09,Wrong,121,121,0,121,110,50.0
+supervised_correctness,Bhujangasana,2,B01,Right,152,152,0,152,132,55.67765567765568
+supervised_correctness,Bhujangasana,2,B01,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,2,B02,Right,152,152,0,152,132,55.67765567765568
+supervised_correctness,Bhujangasana,2,B02,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,2,B03,Right,152,152,0,152,132,55.67765567765568
+supervised_correctness,Bhujangasana,2,B03,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,2,B04,Right,152,152,0,152,132,55.67765567765568
+supervised_correctness,Bhujangasana,2,B04,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,2,B05,Right,152,152,0,152,132,55.67765567765568
+supervised_correctness,Bhujangasana,2,B05,Wrong,121,121,0,121,110,44.32234432234432
+supervised_correctness,Bhujangasana,2,B06,Right,152,152,0,152,132,52.59515570934256
+supervised_correctness,Bhujangasana,2,B06,Wrong,121,137,16,121,110,47.40484429065744
+supervised_correctness,Bhujangasana,2,B07,Right,152,152,0,152,132,50.0
+supervised_correctness,Bhujangasana,2,B07,Wrong,121,152,31,121,110,50.0
+supervised_correctness,Bhujangasana,2,B08,Right,152,137,-15,137,123,53.10077519379845
+supervised_correctness,Bhujangasana,2,B08,Wrong,121,121,0,121,110,46.89922480620155
+supervised_correctness,Bhujangasana,2,B09,Right,152,121,-31,121,108,50.0
+supervised_correctness,Bhujangasana,2,B09,Wrong,121,121,0,121,110,50.0
+supervised_correctness,Bhujangasana,3,B01,Right,152,152,0,152,131,55.47445255474452
+supervised_correctness,Bhujangasana,3,B01,Wrong,122,122,0,122,110,44.52554744525548
+supervised_correctness,Bhujangasana,3,B02,Right,152,152,0,152,131,55.47445255474452
+supervised_correctness,Bhujangasana,3,B02,Wrong,122,122,0,122,110,44.52554744525548
+supervised_correctness,Bhujangasana,3,B03,Right,152,152,0,152,131,55.47445255474452
+supervised_correctness,Bhujangasana,3,B03,Wrong,122,122,0,122,110,44.52554744525548
+supervised_correctness,Bhujangasana,3,B04,Right,152,152,0,152,131,55.47445255474452
+supervised_correctness,Bhujangasana,3,B04,Wrong,122,122,0,122,110,44.52554744525548
+supervised_correctness,Bhujangasana,3,B05,Right,152,152,0,152,131,55.47445255474452
+supervised_correctness,Bhujangasana,3,B05,Wrong,122,122,0,122,110,44.52554744525548
+supervised_correctness,Bhujangasana,3,B06,Right,152,152,0,152,131,52.59515570934256
+supervised_correctness,Bhujangasana,3,B06,Wrong,122,137,15,122,110,47.40484429065744
+supervised_correctness,Bhujangasana,3,B07,Right,152,152,0,152,131,50.0
+supervised_correctness,Bhujangasana,3,B07,Wrong,122,152,30,122,110,50.0
+supervised_correctness,Bhujangasana,3,B08,Right,152,137,-15,137,119,52.8957528957529
+supervised_correctness,Bhujangasana,3,B08,Wrong,122,122,0,122,110,47.1042471042471
+supervised_correctness,Bhujangasana,3,B09,Right,152,122,-30,122,107,50.0
+supervised_correctness,Bhujangasana,3,B09,Wrong,122,122,0,122,110,50.0
+supervised_correctness,Kati Chakrasana,1,B01,Right,104,104,0,104,77,54.45026178010471
+supervised_correctness,Kati Chakrasana,1,B01,Wrong,87,87,0,87,43,45.54973821989529
+supervised_correctness,Kati Chakrasana,1,B02,Right,104,104,0,104,77,54.45026178010471
+supervised_correctness,Kati Chakrasana,1,B02,Wrong,87,87,0,87,43,45.54973821989529
+supervised_correctness,Kati Chakrasana,1,B03,Right,104,104,0,104,77,54.45026178010471
+supervised_correctness,Kati Chakrasana,1,B03,Wrong,87,87,0,87,43,45.54973821989529
+supervised_correctness,Kati Chakrasana,1,B04,Right,104,104,0,104,77,54.45026178010471
+supervised_correctness,Kati Chakrasana,1,B04,Wrong,87,87,0,87,43,45.54973821989529
+supervised_correctness,Kati Chakrasana,1,B05,Right,104,104,0,104,77,54.45026178010471
+supervised_correctness,Kati Chakrasana,1,B05,Wrong,87,87,0,87,43,45.54973821989529
+supervised_correctness,Kati Chakrasana,1,B06,Right,104,104,0,104,77,52.0
+supervised_correctness,Kati Chakrasana,1,B06,Wrong,87,96,9,87,43,48.0
+supervised_correctness,Kati Chakrasana,1,B07,Right,104,104,0,104,77,50.0
+supervised_correctness,Kati Chakrasana,1,B07,Wrong,87,104,17,87,43,50.0
+supervised_correctness,Kati Chakrasana,1,B08,Right,104,96,-8,96,71,52.459016393442624
+supervised_correctness,Kati Chakrasana,1,B08,Wrong,87,87,0,87,43,47.540983606557376
+supervised_correctness,Kati Chakrasana,1,B09,Right,104,87,-17,87,68,50.0
+supervised_correctness,Kati Chakrasana,1,B09,Wrong,87,87,0,87,43,50.0
+supervised_correctness,Kati Chakrasana,2,B01,Right,104,104,0,104,80,54.45026178010471
+supervised_correctness,Kati Chakrasana,2,B01,Wrong,87,87,0,87,49,45.54973821989529
+supervised_correctness,Kati Chakrasana,2,B02,Right,104,104,0,104,80,54.45026178010471
+supervised_correctness,Kati Chakrasana,2,B02,Wrong,87,87,0,87,49,45.54973821989529
+supervised_correctness,Kati Chakrasana,2,B03,Right,104,104,0,104,80,54.45026178010471
+supervised_correctness,Kati Chakrasana,2,B03,Wrong,87,87,0,87,49,45.54973821989529
+supervised_correctness,Kati Chakrasana,2,B04,Right,104,104,0,104,80,54.45026178010471
+supervised_correctness,Kati Chakrasana,2,B04,Wrong,87,87,0,87,49,45.54973821989529
+supervised_correctness,Kati Chakrasana,2,B05,Right,104,104,0,104,80,54.45026178010471
+supervised_correctness,Kati Chakrasana,2,B05,Wrong,87,87,0,87,49,45.54973821989529
+supervised_correctness,Kati Chakrasana,2,B06,Right,104,104,0,104,80,52.0
+supervised_correctness,Kati Chakrasana,2,B06,Wrong,87,96,9,87,49,48.0
+supervised_correctness,Kati Chakrasana,2,B07,Right,104,104,0,104,80,50.0
+supervised_correctness,Kati Chakrasana,2,B07,Wrong,87,104,17,87,49,50.0
+supervised_correctness,Kati Chakrasana,2,B08,Right,104,96,-8,96,76,52.459016393442624
+supervised_correctness,Kati Chakrasana,2,B08,Wrong,87,87,0,87,49,47.540983606557376
+supervised_correctness,Kati Chakrasana,2,B09,Right,104,87,-17,87,68,50.0
+supervised_correctness,Kati Chakrasana,2,B09,Wrong,87,87,0,87,49,50.0
+supervised_correctness,Kati Chakrasana,3,B01,Right,104,104,0,104,75,54.166666666666664
+supervised_correctness,Kati Chakrasana,3,B01,Wrong,88,88,0,88,44,45.833333333333336
+supervised_correctness,Kati Chakrasana,3,B02,Right,104,104,0,104,75,54.166666666666664
+supervised_correctness,Kati Chakrasana,3,B02,Wrong,88,88,0,88,44,45.833333333333336
+supervised_correctness,Kati Chakrasana,3,B03,Right,104,104,0,104,75,54.166666666666664
+supervised_correctness,Kati Chakrasana,3,B03,Wrong,88,88,0,88,44,45.833333333333336
+supervised_correctness,Kati Chakrasana,3,B04,Right,104,104,0,104,75,54.166666666666664
+supervised_correctness,Kati Chakrasana,3,B04,Wrong,88,88,0,88,44,45.833333333333336
+supervised_correctness,Kati Chakrasana,3,B05,Right,104,104,0,104,75,54.166666666666664
+supervised_correctness,Kati Chakrasana,3,B05,Wrong,88,88,0,88,44,45.833333333333336
+supervised_correctness,Kati Chakrasana,3,B06,Right,104,104,0,104,75,52.0
+supervised_correctness,Kati Chakrasana,3,B06,Wrong,88,96,8,88,44,48.0
+supervised_correctness,Kati Chakrasana,3,B07,Right,104,104,0,104,75,50.0
+supervised_correctness,Kati Chakrasana,3,B07,Wrong,88,104,16,88,44,50.0
+supervised_correctness,Kati Chakrasana,3,B08,Right,104,96,-8,96,69,52.17391304347826
+supervised_correctness,Kati Chakrasana,3,B08,Wrong,88,88,0,88,44,47.82608695652174
+supervised_correctness,Kati Chakrasana,3,B09,Right,104,88,-16,88,65,50.0
+supervised_correctness,Kati Chakrasana,3,B09,Wrong,88,88,0,88,44,50.0
+supervised_correctness,Marjariasana,1,B01,Right,273,273,0,273,249,51.70454545454545
+supervised_correctness,Marjariasana,1,B01,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,1,B02,Right,273,273,0,273,249,51.70454545454545
+supervised_correctness,Marjariasana,1,B02,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,1,B03,Right,273,273,0,273,249,51.70454545454545
+supervised_correctness,Marjariasana,1,B03,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,1,B04,Right,273,273,0,273,249,51.70454545454545
+supervised_correctness,Marjariasana,1,B04,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,1,B05,Right,273,273,0,273,249,51.70454545454545
+supervised_correctness,Marjariasana,1,B05,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,1,B06,Right,273,273,0,273,249,50.83798882681564
+supervised_correctness,Marjariasana,1,B06,Wrong,255,264,9,255,238,49.16201117318436
+supervised_correctness,Marjariasana,1,B07,Right,273,273,0,273,249,50.0
+supervised_correctness,Marjariasana,1,B07,Wrong,255,273,18,255,238,50.0
+supervised_correctness,Marjariasana,1,B08,Right,273,264,-9,264,242,50.86705202312139
+supervised_correctness,Marjariasana,1,B08,Wrong,255,255,0,255,238,49.13294797687861
+supervised_correctness,Marjariasana,1,B09,Right,273,255,-18,255,234,50.0
+supervised_correctness,Marjariasana,1,B09,Wrong,255,255,0,255,238,50.0
+supervised_correctness,Marjariasana,2,B01,Right,273,273,0,273,248,51.70454545454545
+supervised_correctness,Marjariasana,2,B01,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,2,B02,Right,273,273,0,273,248,51.70454545454545
+supervised_correctness,Marjariasana,2,B02,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,2,B03,Right,273,273,0,273,248,51.70454545454545
+supervised_correctness,Marjariasana,2,B03,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,2,B04,Right,273,273,0,273,248,51.70454545454545
+supervised_correctness,Marjariasana,2,B04,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,2,B05,Right,273,273,0,273,248,51.70454545454545
+supervised_correctness,Marjariasana,2,B05,Wrong,255,255,0,255,238,48.29545454545455
+supervised_correctness,Marjariasana,2,B06,Right,273,273,0,273,248,50.83798882681564
+supervised_correctness,Marjariasana,2,B06,Wrong,255,264,9,255,238,49.16201117318436
+supervised_correctness,Marjariasana,2,B07,Right,273,273,0,273,248,50.0
+supervised_correctness,Marjariasana,2,B07,Wrong,255,273,18,255,238,50.0
+supervised_correctness,Marjariasana,2,B08,Right,273,264,-9,264,242,50.86705202312139
+supervised_correctness,Marjariasana,2,B08,Wrong,255,255,0,255,238,49.13294797687861
+supervised_correctness,Marjariasana,2,B09,Right,273,255,-18,255,232,50.0
+supervised_correctness,Marjariasana,2,B09,Wrong,255,255,0,255,238,50.0
+supervised_correctness,Marjariasana,3,B01,Right,274,274,0,274,249,51.698113207547166
+supervised_correctness,Marjariasana,3,B01,Wrong,256,256,0,256,238,48.301886792452834
+supervised_correctness,Marjariasana,3,B02,Right,274,274,0,274,249,51.698113207547166
+supervised_correctness,Marjariasana,3,B02,Wrong,256,256,0,256,238,48.301886792452834
+supervised_correctness,Marjariasana,3,B03,Right,274,274,0,274,249,51.698113207547166
+supervised_correctness,Marjariasana,3,B03,Wrong,256,256,0,256,238,48.301886792452834
+supervised_correctness,Marjariasana,3,B04,Right,274,274,0,274,249,51.698113207547166
+supervised_correctness,Marjariasana,3,B04,Wrong,256,256,0,256,238,48.301886792452834
+supervised_correctness,Marjariasana,3,B05,Right,274,274,0,274,249,51.698113207547166
+supervised_correctness,Marjariasana,3,B05,Wrong,256,256,0,256,238,48.301886792452834
+supervised_correctness,Marjariasana,3,B06,Right,274,274,0,274,249,50.83487940630798
+supervised_correctness,Marjariasana,3,B06,Wrong,256,265,9,256,238,49.16512059369202
+supervised_correctness,Marjariasana,3,B07,Right,274,274,0,274,249,50.0
+supervised_correctness,Marjariasana,3,B07,Wrong,256,274,18,256,238,50.0
+supervised_correctness,Marjariasana,3,B08,Right,274,265,-9,265,240,50.8637236084453
+supervised_correctness,Marjariasana,3,B08,Wrong,256,256,0,256,238,49.1362763915547
+supervised_correctness,Marjariasana,3,B09,Right,274,256,-18,256,235,50.0
+supervised_correctness,Marjariasana,3,B09,Wrong,256,256,0,256,238,50.0
+supervised_correctness,Parvatasana,1,B01,Right,462,462,0,462,346,47.142857142857146
+supervised_correctness,Parvatasana,1,B01,Wrong,518,518,0,518,397,52.857142857142854
+supervised_correctness,Parvatasana,1,B02,Right,462,462,0,462,346,47.142857142857146
+supervised_correctness,Parvatasana,1,B02,Wrong,518,518,0,518,397,52.857142857142854
+supervised_correctness,Parvatasana,1,B03,Right,462,462,0,462,346,47.142857142857146
+supervised_correctness,Parvatasana,1,B03,Wrong,518,518,0,518,397,52.857142857142854
+supervised_correctness,Parvatasana,1,B04,Right,462,462,0,462,346,47.142857142857146
+supervised_correctness,Parvatasana,1,B04,Wrong,518,518,0,518,397,52.857142857142854
+supervised_correctness,Parvatasana,1,B05,Right,462,462,0,462,346,47.142857142857146
+supervised_correctness,Parvatasana,1,B05,Wrong,518,518,0,518,397,52.857142857142854
+supervised_correctness,Parvatasana,1,B06,Right,462,490,28,462,346,48.611111111111114
+supervised_correctness,Parvatasana,1,B06,Wrong,518,518,0,518,397,51.388888888888886
+supervised_correctness,Parvatasana,1,B07,Right,462,518,56,462,346,50.0
+supervised_correctness,Parvatasana,1,B07,Wrong,518,518,0,518,397,50.0
+supervised_correctness,Parvatasana,1,B08,Right,462,462,0,462,346,48.529411764705884
+supervised_correctness,Parvatasana,1,B08,Wrong,518,490,-28,490,378,51.470588235294116
+supervised_correctness,Parvatasana,1,B09,Right,462,462,0,462,346,50.0
+supervised_correctness,Parvatasana,1,B09,Wrong,518,462,-56,462,361,50.0
+supervised_correctness,Parvatasana,2,B01,Right,462,462,0,462,347,47.142857142857146
+supervised_correctness,Parvatasana,2,B01,Wrong,518,518,0,518,398,52.857142857142854
+supervised_correctness,Parvatasana,2,B02,Right,462,462,0,462,347,47.142857142857146
+supervised_correctness,Parvatasana,2,B02,Wrong,518,518,0,518,398,52.857142857142854
+supervised_correctness,Parvatasana,2,B03,Right,462,462,0,462,347,47.142857142857146
+supervised_correctness,Parvatasana,2,B03,Wrong,518,518,0,518,398,52.857142857142854
+supervised_correctness,Parvatasana,2,B04,Right,462,462,0,462,347,47.142857142857146
+supervised_correctness,Parvatasana,2,B04,Wrong,518,518,0,518,398,52.857142857142854
+supervised_correctness,Parvatasana,2,B05,Right,462,462,0,462,347,47.142857142857146
+supervised_correctness,Parvatasana,2,B05,Wrong,518,518,0,518,398,52.857142857142854
+supervised_correctness,Parvatasana,2,B06,Right,462,490,28,462,347,48.611111111111114
+supervised_correctness,Parvatasana,2,B06,Wrong,518,518,0,518,398,51.388888888888886
+supervised_correctness,Parvatasana,2,B07,Right,462,518,56,462,347,50.0
+supervised_correctness,Parvatasana,2,B07,Wrong,518,518,0,518,398,50.0
+supervised_correctness,Parvatasana,2,B08,Right,462,462,0,462,347,48.529411764705884
+supervised_correctness,Parvatasana,2,B08,Wrong,518,490,-28,490,378,51.470588235294116
+supervised_correctness,Parvatasana,2,B09,Right,462,462,0,462,347,50.0
+supervised_correctness,Parvatasana,2,B09,Wrong,518,462,-56,462,367,50.0
+supervised_correctness,Parvatasana,3,B01,Right,462,462,0,462,345,47.142857142857146
+supervised_correctness,Parvatasana,3,B01,Wrong,518,518,0,518,395,52.857142857142854
+supervised_correctness,Parvatasana,3,B02,Right,462,462,0,462,345,47.142857142857146
+supervised_correctness,Parvatasana,3,B02,Wrong,518,518,0,518,395,52.857142857142854
+supervised_correctness,Parvatasana,3,B03,Right,462,462,0,462,345,47.142857142857146
+supervised_correctness,Parvatasana,3,B03,Wrong,518,518,0,518,395,52.857142857142854
+supervised_correctness,Parvatasana,3,B04,Right,462,462,0,462,345,47.142857142857146
+supervised_correctness,Parvatasana,3,B04,Wrong,518,518,0,518,395,52.857142857142854
+supervised_correctness,Parvatasana,3,B05,Right,462,462,0,462,345,47.142857142857146
+supervised_correctness,Parvatasana,3,B05,Wrong,518,518,0,518,395,52.857142857142854
+supervised_correctness,Parvatasana,3,B06,Right,462,490,28,462,345,48.611111111111114
+supervised_correctness,Parvatasana,3,B06,Wrong,518,518,0,518,395,51.388888888888886
+supervised_correctness,Parvatasana,3,B07,Right,462,518,56,462,345,50.0
+supervised_correctness,Parvatasana,3,B07,Wrong,518,518,0,518,395,50.0
+supervised_correctness,Parvatasana,3,B08,Right,462,462,0,462,345,48.529411764705884
+supervised_correctness,Parvatasana,3,B08,Wrong,518,490,-28,490,378,51.470588235294116
+supervised_correctness,Parvatasana,3,B09,Right,462,462,0,462,345,50.0
+supervised_correctness,Parvatasana,3,B09,Wrong,518,462,-56,462,362,50.0
+supervised_correctness,Tadasana,1,B01,Right,179,179,0,179,170,55.07692307692308
+supervised_correctness,Tadasana,1,B01,Wrong,146,146,0,146,138,44.92307692307692
+supervised_correctness,Tadasana,1,B02,Right,179,179,0,179,170,55.07692307692308
+supervised_correctness,Tadasana,1,B02,Wrong,146,146,0,146,138,44.92307692307692
+supervised_correctness,Tadasana,1,B03,Right,179,179,0,179,170,55.07692307692308
+supervised_correctness,Tadasana,1,B03,Wrong,146,146,0,146,138,44.92307692307692
+supervised_correctness,Tadasana,1,B04,Right,179,179,0,179,170,55.07692307692308
+supervised_correctness,Tadasana,1,B04,Wrong,146,146,0,146,138,44.92307692307692
+supervised_correctness,Tadasana,1,B05,Right,179,179,0,179,170,55.07692307692308
+supervised_correctness,Tadasana,1,B05,Wrong,146,146,0,146,138,44.92307692307692
+supervised_correctness,Tadasana,1,B06,Right,179,179,0,179,170,52.33918128654971
+supervised_correctness,Tadasana,1,B06,Wrong,146,163,17,146,138,47.66081871345029
+supervised_correctness,Tadasana,1,B07,Right,179,179,0,179,170,50.0
+supervised_correctness,Tadasana,1,B07,Wrong,146,179,33,146,138,50.0
+supervised_correctness,Tadasana,1,B08,Right,179,163,-16,163,155,52.750809061488674
+supervised_correctness,Tadasana,1,B08,Wrong,146,146,0,146,138,47.249190938511326
+supervised_correctness,Tadasana,1,B09,Right,179,146,-33,146,141,50.0
+supervised_correctness,Tadasana,1,B09,Wrong,146,146,0,146,138,50.0
+supervised_correctness,Tadasana,2,B01,Right,179,179,0,179,171,54.9079754601227
+supervised_correctness,Tadasana,2,B01,Wrong,147,147,0,147,140,45.0920245398773
+supervised_correctness,Tadasana,2,B02,Right,179,179,0,179,171,54.9079754601227
+supervised_correctness,Tadasana,2,B02,Wrong,147,147,0,147,140,45.0920245398773
+supervised_correctness,Tadasana,2,B03,Right,179,179,0,179,171,54.9079754601227
+supervised_correctness,Tadasana,2,B03,Wrong,147,147,0,147,140,45.0920245398773
+supervised_correctness,Tadasana,2,B04,Right,179,179,0,179,171,54.9079754601227
+supervised_correctness,Tadasana,2,B04,Wrong,147,147,0,147,140,45.0920245398773
+supervised_correctness,Tadasana,2,B05,Right,179,179,0,179,171,54.9079754601227
+supervised_correctness,Tadasana,2,B05,Wrong,147,147,0,147,140,45.0920245398773
+supervised_correctness,Tadasana,2,B06,Right,179,179,0,179,171,52.33918128654971
+supervised_correctness,Tadasana,2,B06,Wrong,147,163,16,147,140,47.66081871345029
+supervised_correctness,Tadasana,2,B07,Right,179,179,0,179,171,50.0
+supervised_correctness,Tadasana,2,B07,Wrong,147,179,32,147,140,50.0
+supervised_correctness,Tadasana,2,B08,Right,179,163,-16,163,156,52.58064516129032
+supervised_correctness,Tadasana,2,B08,Wrong,147,147,0,147,140,47.41935483870968
+supervised_correctness,Tadasana,2,B09,Right,179,147,-32,147,141,50.0
+supervised_correctness,Tadasana,2,B09,Wrong,147,147,0,147,140,50.0
+supervised_correctness,Tadasana,3,B01,Right,180,180,0,180,171,55.04587155963303
+supervised_correctness,Tadasana,3,B01,Wrong,147,147,0,147,138,44.95412844036697
+supervised_correctness,Tadasana,3,B02,Right,180,180,0,180,171,55.04587155963303
+supervised_correctness,Tadasana,3,B02,Wrong,147,147,0,147,138,44.95412844036697
+supervised_correctness,Tadasana,3,B03,Right,180,180,0,180,171,55.04587155963303
+supervised_correctness,Tadasana,3,B03,Wrong,147,147,0,147,138,44.95412844036697
+supervised_correctness,Tadasana,3,B04,Right,180,180,0,180,171,55.04587155963303
+supervised_correctness,Tadasana,3,B04,Wrong,147,147,0,147,138,44.95412844036697
+supervised_correctness,Tadasana,3,B05,Right,180,180,0,180,171,55.04587155963303
+supervised_correctness,Tadasana,3,B05,Wrong,147,147,0,147,138,44.95412844036697
+supervised_correctness,Tadasana,3,B06,Right,180,180,0,180,171,52.325581395348834
+supervised_correctness,Tadasana,3,B06,Wrong,147,164,17,147,138,47.674418604651166
+supervised_correctness,Tadasana,3,B07,Right,180,180,0,180,171,50.0
+supervised_correctness,Tadasana,3,B07,Wrong,147,180,33,147,138,50.0
+supervised_correctness,Tadasana,3,B08,Right,180,164,-16,164,156,52.733118971061096
+supervised_correctness,Tadasana,3,B08,Wrong,147,147,0,147,138,47.266881028938904
+supervised_correctness,Tadasana,3,B09,Right,180,147,-33,147,140,50.0
+supervised_correctness,Tadasana,3,B09,Wrong,147,147,0,147,138,50.0
+supervised_correctness,Vajrasana,1,B01,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,1,B01,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,1,B02,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,1,B02,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,1,B03,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,1,B03,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,1,B04,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,1,B04,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,1,B05,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,1,B05,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,1,B06,Right,22,27,5,22,22,46.55172413793103
+supervised_correctness,Vajrasana,1,B06,Wrong,31,31,0,31,31,53.44827586206897
+supervised_correctness,Vajrasana,1,B07,Right,22,31,9,22,22,50.0
+supervised_correctness,Vajrasana,1,B07,Wrong,31,31,0,31,31,50.0
+supervised_correctness,Vajrasana,1,B08,Right,22,22,0,22,22,44.89795918367347
+supervised_correctness,Vajrasana,1,B08,Wrong,31,27,-4,27,27,55.10204081632653
+supervised_correctness,Vajrasana,1,B09,Right,22,22,0,22,22,50.0
+supervised_correctness,Vajrasana,1,B09,Wrong,31,22,-9,22,22,50.0
+supervised_correctness,Vajrasana,2,B01,Right,22,22,0,22,22,42.30769230769231
+supervised_correctness,Vajrasana,2,B01,Wrong,30,30,0,30,30,57.69230769230769
+supervised_correctness,Vajrasana,2,B02,Right,22,22,0,22,22,42.30769230769231
+supervised_correctness,Vajrasana,2,B02,Wrong,30,30,0,30,30,57.69230769230769
+supervised_correctness,Vajrasana,2,B03,Right,22,22,0,22,22,42.30769230769231
+supervised_correctness,Vajrasana,2,B03,Wrong,30,30,0,30,30,57.69230769230769
+supervised_correctness,Vajrasana,2,B04,Right,22,22,0,22,22,42.30769230769231
+supervised_correctness,Vajrasana,2,B04,Wrong,30,30,0,30,30,57.69230769230769
+supervised_correctness,Vajrasana,2,B05,Right,22,22,0,22,22,42.30769230769231
+supervised_correctness,Vajrasana,2,B05,Wrong,30,30,0,30,30,57.69230769230769
+supervised_correctness,Vajrasana,2,B06,Right,22,26,4,22,22,46.42857142857143
+supervised_correctness,Vajrasana,2,B06,Wrong,30,30,0,30,30,53.57142857142857
+supervised_correctness,Vajrasana,2,B07,Right,22,30,8,22,22,50.0
+supervised_correctness,Vajrasana,2,B07,Wrong,30,30,0,30,30,50.0
+supervised_correctness,Vajrasana,2,B08,Right,22,22,0,22,22,45.833333333333336
+supervised_correctness,Vajrasana,2,B08,Wrong,30,26,-4,26,26,54.166666666666664
+supervised_correctness,Vajrasana,2,B09,Right,22,22,0,22,22,50.0
+supervised_correctness,Vajrasana,2,B09,Wrong,30,22,-8,22,22,50.0
+supervised_correctness,Vajrasana,3,B01,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,3,B01,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,3,B02,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,3,B02,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,3,B03,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,3,B03,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,3,B04,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,3,B04,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,3,B05,Right,22,22,0,22,22,41.509433962264154
+supervised_correctness,Vajrasana,3,B05,Wrong,31,31,0,31,31,58.490566037735846
+supervised_correctness,Vajrasana,3,B06,Right,22,27,5,22,22,46.55172413793103
+supervised_correctness,Vajrasana,3,B06,Wrong,31,31,0,31,31,53.44827586206897
+supervised_correctness,Vajrasana,3,B07,Right,22,31,9,22,22,50.0
+supervised_correctness,Vajrasana,3,B07,Wrong,31,31,0,31,31,50.0
+supervised_correctness,Vajrasana,3,B08,Right,22,22,0,22,22,44.89795918367347
+supervised_correctness,Vajrasana,3,B08,Wrong,31,27,-4,27,27,55.10204081632653
+supervised_correctness,Vajrasana,3,B09,Right,22,22,0,22,22,50.0
+supervised_correctness,Vajrasana,3,B09,Wrong,31,22,-9,22,22,50.0

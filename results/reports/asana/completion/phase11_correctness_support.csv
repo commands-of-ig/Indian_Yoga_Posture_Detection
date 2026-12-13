@@ -1,0 +1,11 @@
+asana_id,asana_name,asana_recognition_supported,supervised_correctness_supported,reference_only,right_wrong_prediction_allowed,reference_assessment_validated,correctness_route
+0,Anantasana,True,True,False,True,False,supervised_correctness
+1,Ardhakati Chakrasana,True,True,False,True,False,supervised_correctness
+2,Bhujangasana,True,True,False,True,False,supervised_correctness
+3,Kati Chakrasana,True,True,False,True,False,supervised_correctness
+4,Marjariasana,True,True,False,True,False,supervised_correctness
+5,Parvatasana,True,True,False,True,False,supervised_correctness
+6,Sarvangasana,True,False,True,False,False,reference_only_pending_validation
+7,Tadasana,True,True,False,True,False,supervised_correctness
+8,Vajrasana,True,True,False,True,False,supervised_correctness
+9,Viparita Karani,True,False,True,False,False,reference_only_pending_validation

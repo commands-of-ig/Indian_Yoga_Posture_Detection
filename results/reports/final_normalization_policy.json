@@ -1,0 +1,196 @@
+{
+    "policy_version": "1.0",
+    "phase": "7.3B",
+    "policy_status": "frozen",
+    "normalization_configuration_frozen": true,
+    "primary_dataset": {
+        "source": "baseline_mediapipe_full",
+        "merge_recovered_landmarks": false,
+        "preserve_original_split_assignments": true,
+        "drop_images_during_normalization": false,
+        "total_images": 6920,
+        "split_distribution": {
+            "train": 4846,
+            "validation": 1058,
+            "test": 1016
+        }
+    },
+    "landmark_schema": {
+        "landmark_count": 33,
+        "landmark_names": [
+            "nose",
+            "left_eye_inner",
+            "left_eye",
+            "left_eye_outer",
+            "right_eye_inner",
+            "right_eye",
+            "right_eye_outer",
+            "left_ear",
+            "right_ear",
+            "mouth_left",
+            "mouth_right",
+            "left_shoulder",
+            "right_shoulder",
+            "left_elbow",
+            "right_elbow",
+            "left_wrist",
+            "right_wrist",
+            "left_pinky",
+            "right_pinky",
+            "left_index",
+            "right_index",
+            "left_thumb",
+            "right_thumb",
+            "left_hip",
+            "right_hip",
+            "left_knee",
+            "right_knee",
+            "left_ankle",
+            "right_ankle",
+            "left_heel",
+            "right_heel",
+            "left_foot_index",
+            "right_foot_index"
+        ],
+        "coordinate_attributes": [
+            "x",
+            "y",
+            "z"
+        ],
+        "confidence_attributes": [
+            "visibility",
+            "presence"
+        ],
+        "core_joint_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+        ]
+    },
+    "confidence_policy": {
+        "visibility_threshold": 0.5,
+        "presence_threshold": 0.5,
+        "require_finite_attributes": true,
+        "require_confidence_in_unit_interval": true,
+        "confidence_thresholds_are": "engineering_baseline",
+        "anatomical_accuracy_guaranteed": false
+    },
+    "translation": {
+        "method": "hip_center",
+        "hip_indices": [
+            23,
+            24
+        ],
+        "require_both_hips_reliable": true
+    },
+    "scale_normalization": {
+        "method": "shoulder_to_hip_center_distance",
+        "shoulder_indices": [
+            11,
+            12
+        ],
+        "require_all_four_anchors_reliable": true,
+        "numerical_epsilon": 1e-08,
+        "image_geometry": "2D",
+        "world_geometry": "3D",
+        "clamp_small_scale_to_threshold": false,
+        "image_minimum_scale": 0.02,
+        "world_minimum_scale": 0.1,
+        "threshold_selection_partition": "train",
+        "threshold_selection_method": "training_coverage_and_numerical_stability"
+    },
+    "image_coordinate_conversion": {
+        "x": "x",
+        "y": "y * height / width",
+        "z": "z",
+        "coordinate_units": "image_width_units",
+        "image_z_is_calibrated_metric_depth": false
+    },
+    "world_coordinate_conversion": {
+        "use_original_estimated_coordinates": true,
+        "coordinates_are_estimated": true
+    },
+    "orientation_policy": {
+        "preserve_body_orientation": true,
+        "rotation_alignment": false,
+        "left_right_mirroring": false
+    },
+    "missing_value_policy": {
+        "unreliable_coordinate_value": "NaN",
+        "preserve_visibility": true,
+        "preserve_presence": true,
+        "generate_landmark_reliability_masks": true,
+        "generate_normalized_coordinate_masks": true,
+        "generate_source_eligibility_flags": true,
+        "unreliable_anchor_action": "mark_source_geometry_unavailable",
+        "anchor_fallback_enabled": false,
+        "coordinate_clipping_enabled": false,
+        "imputation_during_normalization": false
+    },
+    "data_leakage_prevention": {
+        "configuration_analysis_partition": "train",
+        "validation_feature_values_used": false,
+        "test_feature_values_used": false,
+        "fit_future_imputers_on_training_only": true,
+        "fit_future_scalers_on_training_only": true
+    },
+    "created_at": "2026-12-12T12:49:58.922391+00:00",
+    "ready_for_normalization_implementation": true,
+    "training_coverage": {
+        "image": {
+            "minimum_torso_scale": 0.02,
+            "training_images": 4846,
+            "eligible_images": 4827,
+            "ineligible_images": 19,
+            "coverage_percentage": 99.6079,
+            "unavailable_anchors": 9,
+            "scales_below_threshold": 10,
+            "minimum_retained_scale": 0.029163960239322002,
+            "minimum_class_coverage": 98.5876,
+            "asana_classes_retained": 10
+        },
+        "world": {
+            "minimum_torso_scale": 0.1,
+            "training_images": 4846,
+            "eligible_images": 4832,
+            "ineligible_images": 14,
+            "coverage_percentage": 99.7111,
+            "unavailable_anchors": 9,
+            "scales_below_threshold": 5,
+            "minimum_retained_scale": 0.10721082574574253,
+            "minimum_class_coverage": 97.619,
+            "asana_classes_retained": 10
+        }
+    },
+    "source_availability": {
+        "both_sources_eligible": 4824,
+        "image_only_eligible": 3,
+        "world_only_eligible": 8,
+        "neither_source_eligible": 11,
+        "at_least_one_source_eligible": 4835
+    },
+    "source_report_hashes": {
+        "draft_policy_sha256": "d80d0ad203355d2ae5b1549481fdd5a6e4bf420b02de6968e35c2716591aa48d",
+        "configuration_summary_sha256": "df7f51974b238f7d17e7ca0b509bf57044c48068de69bb36a93a6fd5729782fd",
+        "scale_candidates_sha256": "135d2e53875733eacce02c96041f0c12c5be491c8bcb5b74d954f777d44fc128",
+        "class_analysis_sha256": "f5f325ee79d8280987cba338d80fb83fc3097c200a1b5ad63635cabd6b0a348b",
+        "primary_dataset_policy_sha256": "3704a0394b6da463b8bfc9973a57ab3962b83e315ab8bb6ff28166e239dbb0c1"
+    },
+    "limitations": [
+        "Normalization coverage is not anatomical accuracy.",
+        "Confidence thresholds are engineering choices.",
+        "Minimum torso scales are not clinically validated.",
+        "Unreliable landmarks remain unavailable.",
+        "Baseline landmarks are model predictions, not manually annotated ground truth.",
+        "Independent participant validation remains necessary."
+    ]
+}

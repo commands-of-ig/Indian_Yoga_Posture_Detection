@@ -1,0 +1,25 @@
+asana_name,fold,fit_wrong,fit_right,evaluation_wrong,evaluation_right,both_classes_in_fit,both_classes_in_evaluation
+Anantasana,1,124,111,63,56,True,True
+Ardhakati Chakrasana,1,172,193,80,89,True,True
+Bhujangasana,1,121,152,61,76,True,True
+Kati Chakrasana,1,87,104,44,52,True,True
+Marjariasana,1,255,273,128,137,True,True
+Parvatasana,1,518,462,259,231,True,True
+Tadasana,1,146,179,74,90,True,True
+Vajrasana,1,31,22,15,11,True,True
+Anantasana,2,125,111,62,56,True,True
+Ardhakati Chakrasana,2,172,193,80,89,True,True
+Bhujangasana,2,121,152,61,76,True,True
+Kati Chakrasana,2,87,104,44,52,True,True
+Marjariasana,2,255,273,128,137,True,True
+Parvatasana,2,518,462,259,231,True,True
+Tadasana,2,147,179,73,90,True,True
+Vajrasana,2,30,22,16,11,True,True
+Anantasana,3,125,112,62,55,True,True
+Ardhakati Chakrasana,3,160,178,92,104,True,True
+Bhujangasana,3,122,152,60,76,True,True
+Kati Chakrasana,3,88,104,43,52,True,True
+Marjariasana,3,256,274,127,136,True,True
+Parvatasana,3,518,462,259,231,True,True
+Tadasana,3,147,180,73,89,True,True
+Vajrasana,3,31,22,15,11,True,True

@@ -1,0 +1,7 @@
+experiment,total_recovered_images,reviewed_images,unreviewed_images,acceptable_images,partially_acceptable_images,anatomically_incorrect_images,uncertain_images,determinate_assessments,incorrect_percentage_reviewed,uncertain_percentage,incorrect_percentage_determinate,mean_reviewed_quality_score
+E08,56,12,44,1,0,3,8,4,25.0,66.667,75.0,0.7982964632797497
+E03,48,17,31,0,3,3,11,6,17.647,64.706,50.0,0.8210633782095503
+E05,46,13,33,1,2,3,7,6,23.077,53.846,50.0,0.822208411789701
+E01,45,13,32,1,0,1,11,2,7.692,84.615,50.0,0.8154689130214822
+E09,48,16,32,2,0,5,9,7,31.25,56.25,71.429,0.8198687836280882
+E07,24,5,19,0,1,0,4,1,0.0,80.0,0.0,0.8318837437485204

@@ -1,0 +1,11 @@
+test_name,status
+identity_temperature,PASS
+softening_reduces_confidence,PASS
+sharpening_increases_confidence,PASS
+argmax_preserved,PASS
+probability_normalization,PASS
+abstention_preserved,PASS
+equal_probabilities_preserved,PASS
+zero_probabilities_preserved,PASS
+invalid_temperature_rejected,PASS
+partial_missing_rejected,PASS

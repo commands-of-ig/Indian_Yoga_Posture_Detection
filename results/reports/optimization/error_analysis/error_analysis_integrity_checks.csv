@@ -1,0 +1,50 @@
+check_name,status
+Phase 12.5 summary exists,PASS
+Phase 12.5 handover exists,PASS
+Correct previous phase,PASS
+Held-out evaluation completed,PASS
+Ready for Phase 12.6,PASS
+Correct handover destination,PASS
+Final models frozen,PASS
+SC001 preserved,PASS
+CH001 preserved,PASS
+All previous integrity checks passed,PASS
+Test group isolation verified,PASS
+No test-based model selection,PASS
+No test-based threshold optimization,PASS
+No test-based calibration,PASS
+No test-based retraining,PASS
+No additional classifier fits,PASS
+All previous artifacts verified,PASS
+939 cached asana predictions,PASS
+915 cached correctness predictions,PASS
+asana: unique image identities,PASS
+asana: test split only,PASS
+asana: group identities available,PASS
+asana: feature counts valid,PASS
+correctness: unique image identities,PASS
+correctness: test split only,PASS
+correctness: group identities available,PASS
+correctness: feature counts valid,PASS
+Asana prediction IDs valid,PASS
+Correctness prediction IDs valid,PASS
+Correctness actual targets valid,PASS
+Asana test accuracy reproduced,PASS
+Correctness test accuracy reproduced,PASS
+Joint test accuracy reproduced,PASS
+False acceptance rate reproduced,PASS
+asana: accepted confidence available,PASS
+asana: confidence values valid,PASS
+correctness: accepted confidence available,PASS
+correctness: confidence values valid,PASS
+All asana misclassifications accounted for,PASS
+All feature interval records accounted for,PASS
+All accepted confidence records accounted for,PASS
+Error propagation records accounted for,PASS
+False acceptance records accounted for,PASS
+False rejection records accounted for,PASS
+Per-asana records accounted for,PASS
+Abstention records accounted for,PASS
+Eight bootstrap metric intervals generated,PASS
+Bootstrap confidence interval bounds valid,PASS
+All frozen and historical artifacts unchanged,PASS

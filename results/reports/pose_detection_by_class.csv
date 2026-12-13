@@ -1,0 +1,98 @@
+dataset,class_label,total_images,processed_images,successful_detections,failed_detections,unprocessed_images,detection_rate
+asana,Anantasana,577,577,501,76,0,86.828
+asana,Ardhakati Chakrasana,927,927,757,170,0,81.661
+asana,Bhujangasana,760,760,585,175,0,76.974
+asana,Kati Chakrasana,545,545,416,129,0,76.33
+asana,Marjariasana,1593,1593,1130,463,0,70.935
+asana,Parvatasana,2777,2777,2090,687,0,75.261
+asana,Sarvangasana,94,94,56,38,0,59.574
+asana,Tadasana,929,929,701,228,0,75.457
+asana,Vajrasana,151,151,106,45,0,70.199
+asana,Viparita Karani,123,123,87,36,0,70.732
+correctness,Right,4816,4816,3547,1269,0,73.65
+correctness,Wrong,4168,4168,3285,883,0,78.815
+conditioned_correctness,Anantasana_Right,283,283,240,43,0,84.806
+conditioned_correctness,Anantasana_Wrong,294,294,261,33,0,88.776
+conditioned_correctness,Ardhakati Chakrasana_Right,507,507,392,115,0,77.318
+conditioned_correctness,Ardhakati Chakrasana_Wrong,420,420,365,55,0,86.905
+conditioned_correctness,Bhujangasana_Right,435,435,323,112,0,74.253
+conditioned_correctness,Bhujangasana_Wrong,325,325,262,63,0,80.615
+conditioned_correctness,Kati Chakrasana_Right,320,320,230,90,0,71.875
+conditioned_correctness,Kati Chakrasana_Wrong,225,225,186,39,0,82.667
+conditioned_correctness,Marjariasana_Right,845,845,587,258,0,69.467
+conditioned_correctness,Marjariasana_Wrong,748,748,543,205,0,72.594
+conditioned_correctness,Parvatasana_Right,1375,1375,982,393,0,71.418
+conditioned_correctness,Parvatasana_Wrong,1402,1402,1108,294,0,79.03
+conditioned_correctness,Sarvangasana_Right,94,94,56,38,0,59.574
+conditioned_correctness,Tadasana_Right,516,516,394,122,0,76.357
+conditioned_correctness,Tadasana_Wrong,413,413,307,106,0,74.334
+conditioned_correctness,Vajrasana_Right,65,65,45,20,0,69.231
+conditioned_correctness,Vajrasana_Wrong,86,86,61,25,0,70.93
+conditioned_correctness,Viparita Karani_Right,123,123,87,36,0,70.732
+supervised_correctness,Anantasana_Right,283,283,240,43,0,84.806
+supervised_correctness,Anantasana_Wrong,294,294,261,33,0,88.776
+supervised_correctness,Ardhakati Chakrasana_Right,507,507,392,115,0,77.318
+supervised_correctness,Ardhakati Chakrasana_Wrong,420,420,365,55,0,86.905
+supervised_correctness,Bhujangasana_Right,435,435,323,112,0,74.253
+supervised_correctness,Bhujangasana_Wrong,325,325,262,63,0,80.615
+supervised_correctness,Kati Chakrasana_Right,320,320,230,90,0,71.875
+supervised_correctness,Kati Chakrasana_Wrong,225,225,186,39,0,82.667
+supervised_correctness,Marjariasana_Right,845,845,587,258,0,69.467
+supervised_correctness,Marjariasana_Wrong,748,748,543,205,0,72.594
+supervised_correctness,Parvatasana_Right,1375,1375,982,393,0,71.418
+supervised_correctness,Parvatasana_Wrong,1402,1402,1108,294,0,79.03
+supervised_correctness,Tadasana_Right,516,516,394,122,0,76.357
+supervised_correctness,Tadasana_Wrong,413,413,307,106,0,74.334
+supervised_correctness,Vajrasana_Right,65,65,45,20,0,69.231
+supervised_correctness,Vajrasana_Wrong,86,86,61,25,0,70.93
+reference,Sarvangasana,94,94,56,38,0,59.574
+reference,Viparita Karani,123,123,87,36,0,70.732
+step,Anantasana_Right_Step_2,145,145,125,20,0,86.207
+step,Anantasana_Right_Step_3,138,138,115,23,0,83.333
+step,Anantasana_Wrong_Step_2,140,140,118,22,0,84.286
+step,Anantasana_Wrong_Step_3,52,52,48,4,0,92.308
+step,Anantasana_Wrong_Step_4,102,102,95,7,0,93.137
+step,Ardhakati Chakrasana_Right_Step_1,173,173,143,30,0,82.659
+step,Ardhakati Chakrasana_Right_Step_2,97,97,68,29,0,70.103
+step,Ardhakati Chakrasana_Right_Step_3,82,82,70,12,0,85.366
+step,Ardhakati Chakrasana_Right_Step_4,72,72,40,32,0,55.556
+step,Ardhakati Chakrasana_Right_Step_5,83,83,71,12,0,85.542
+step,Ardhakati Chakrasana_Wrong_Step_1,128,128,118,10,0,92.188
+step,Ardhakati Chakrasana_Wrong_Step_2,107,107,90,17,0,84.112
+step,Ardhakati Chakrasana_Wrong_Step_3,61,61,56,5,0,91.803
+step,Ardhakati Chakrasana_Wrong_Step_4,59,59,45,14,0,76.271
+step,Ardhakati Chakrasana_Wrong_Step_5,65,65,56,9,0,86.154
+step,Bhujangasana_Right_Step_2,186,186,167,19,0,89.785
+step,Bhujangasana_Wrong_Step_2,171,171,154,17,0,90.058
+step,Kati Chakrasana_Right_Step_1,74,74,45,29,0,60.811
+step,Kati Chakrasana_Right_Step_2,66,66,54,12,0,81.818
+step,Kati Chakrasana_Right_Step_3,98,98,74,24,0,75.51
+step,Kati Chakrasana_Right_Step_4,82,82,57,25,0,69.512
+step,Kati Chakrasana_Wrong_Step_1,57,57,42,15,0,73.684
+step,Kati Chakrasana_Wrong_Step_2,57,57,52,5,0,91.228
+step,Kati Chakrasana_Wrong_Step_3,55,55,46,9,0,83.636
+step,Kati Chakrasana_Wrong_Step_4,56,56,46,10,0,82.143
+step,Marjariasana_Right_Step_1,203,203,121,82,0,59.606
+step,Marjariasana_Right_Step_2,307,307,239,68,0,77.85
+step,Marjariasana_Right_Step_3,170,170,107,63,0,62.941
+step,Marjariasana_Right_Step_4,165,165,120,45,0,72.727
+step,Marjariasana_Wrong_Step_1,242,242,162,80,0,66.942
+step,Marjariasana_Wrong_Step_2,175,175,130,45,0,74.286
+step,Marjariasana_Wrong_Step_3,152,152,108,44,0,71.053
+step,Marjariasana_Wrong_Step_4,179,179,143,36,0,79.888
+step,Parvatasana_Right_Step_1,212,212,155,57,0,73.113
+step,Parvatasana_Right_Step_2,461,461,338,123,0,73.319
+step,Parvatasana_Right_Step_3,415,415,309,106,0,74.458
+step,Parvatasana_Right_Step_4,287,287,180,107,0,62.718
+step,Parvatasana_Wrong_Step_1,365,365,309,56,0,84.658
+step,Parvatasana_Wrong_Step_2,359,359,266,93,0,74.095
+step,Parvatasana_Wrong_Step_3,383,383,286,97,0,74.674
+step,Parvatasana_Wrong_Step_4,295,295,247,48,0,83.729
+step,Sarvangasana_Right_Step_2,94,94,56,38,0,59.574
+step,Tadasana_Right_Step_3,178,178,139,39,0,78.09
+step,Tadasana_Wrong_Step_3,108,108,86,22,0,79.63
+step,Vajrasana_Right_Step_1,28,28,20,8,0,71.429
+step,Vajrasana_Right_Step_2,37,37,25,12,0,67.568
+step,Vajrasana_Wrong_Step_1,34,34,27,7,0,79.412
+step,Vajrasana_Wrong_Step_2,52,52,34,18,0,65.385
+step,Viparita Karani_Right_Step_2,123,123,87,36,0,70.732

@@ -1,0 +1,21 @@
+asana_name,correctness,expected_count,actual_count,difference
+Anantasana,Right,640,640,0
+Anantasana,Wrong,535,535,0
+Ardhakati Chakrasana,Right,507,507,0
+Ardhakati Chakrasana,Wrong,420,420,0
+Bhujangasana,Right,684,684,0
+Bhujangasana,Wrong,479,479,0
+Kati Chakrasana,Right,320,320,0
+Kati Chakrasana,Wrong,225,225,0
+Marjariasana,Right,845,845,0
+Marjariasana,Wrong,748,748,0
+Parvatasana,Right,1375,1375,0
+Parvatasana,Wrong,1402,1402,0
+Sarvangasana,Right,347,347,0
+Sarvangasana,Wrong,359,359,0
+Tadasana,Right,854,855,1
+Tadasana,Wrong,718,718,0
+Vajrasana,Right,65,65,0
+Vajrasana,Wrong,86,86,0
+Viparita Karani,Right,376,376,0
+Viparita Karani,Wrong,359,359,0

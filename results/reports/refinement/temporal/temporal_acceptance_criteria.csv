@@ -1,0 +1,10 @@
+criterion,passed
+candidate_available,True
+no_blocked_input_violations,True
+no_new_right_violations,True
+no_stale_asana_violations,True
+false_acceptance_not_increased,True
+asana_coverage_retention,True
+correctness_coverage_retention,True
+transition_delay_within_five_frames,True
+synthetic_benefit_observed,True

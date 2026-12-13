@@ -1,0 +1,71 @@
+check_name,status
+Unique completed summary for 11.1,PASS
+Unique completed summary for 11.2,PASS
+Unique completed summary for 11.3,PASS
+Unique completed summary for 11.4,PASS
+Unique completed summary for 11.5,PASS
+Unique completed summary for 11.6,PASS
+Unique completed summary for 11.7,PASS
+11.1: test dataset untouched,PASS
+11.1: historical integrity checks,PASS
+11.1: protected artifacts unchanged,PASS
+11.2: test dataset untouched,PASS
+11.2: historical integrity checks,PASS
+11.2: protected artifacts unchanged,PASS
+11.3: test dataset untouched,PASS
+11.3: historical integrity checks,PASS
+11.3: protected artifacts unchanged,PASS
+11.4: test dataset untouched,PASS
+11.4: historical integrity checks,PASS
+11.4: protected artifacts unchanged,PASS
+11.5: test dataset untouched,PASS
+11.5: historical integrity checks,PASS
+11.5: protected artifacts unchanged,PASS
+11.6: test dataset untouched,PASS
+11.6: historical integrity checks,PASS
+11.6: protected artifacts unchanged,PASS
+11.7: test dataset untouched,PASS
+11.7: historical integrity checks,PASS
+11.7: protected artifacts unchanged,PASS
+Serialization completed,PASS
+Integrated inference validated,PASS
+Correct asana candidate,PASS
+Correct correctness candidate,PASS
+Global correctness architecture,PASS
+Thirty-five cumulative correctness fits,PASS
+955 correctness predictions reproduced,PASS
+955 asana predictions reproduced,PASS
+All inference tests passed,PASS
+Correctness model not retrained,PASS
+Final model remains unfrozen,PASS
+Correct webcam phase,PASS
+Webcam smoke test passed,PASS
+Webcam test completed,PASS
+Webcam ready for phase completion,PASS
+Correct webcam asana candidate,PASS
+Correct webcam correctness candidate,PASS
+At least 30 processed frames,PASS
+At least 10 correctness predictions,PASS
+Webcam displayed frames,PASS
+Positive session duration,PASS
+No webcam runtime errors,PASS
+No additional webcam classifier fits,PASS
+No additional webcam preprocessing fits,PASS
+No webcam test dataset access,PASS
+No video recording,PASS
+No landmark coordinates saved,PASS
+No unsupported accuracy claim,PASS
+Webcam frame count reproduced,PASS
+Webcam frame identities unique,PASS
+Correctness prediction count reproduced,PASS
+Right/Wrong prediction accounting,PASS
+Correctness abstention accounting,PASS
+Feature availability within frozen bounds,PASS
+Historical and webcam artifact hashes verified,PASS
+Asana candidate reload successful,PASS
+Correctness candidate reload successful,PASS
+Frozen feature schema retained,PASS
+Eight supported correctness asanas,PASS
+Reference-only asana policy preserved,PASS
+All eight optimized subphases completed,PASS
+Protected artifacts remain unchanged,PASS

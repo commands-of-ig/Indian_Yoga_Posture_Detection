@@ -1,0 +1,3 @@
+correctness,total_records,feature_records,usable_records,unique_groups,mean_available_features,median_available_features,missing_feature_records,zero_feature_records,feature_record_coverage,usable_feature_coverage,missing_feature_rate,mean_feature_availability_pct
+Right,3694,2730,2728,2959,47.945046020573905,47.0,964,2,0.7390362750406064,0.7384948565240931,0.2609637249593936,38.356036816459124
+Wrong,3326,2641,2639,2688,56.208959711365004,59.0,685,2,0.7940469031870114,0.7934455802766085,0.20595309681298857,44.967167769092

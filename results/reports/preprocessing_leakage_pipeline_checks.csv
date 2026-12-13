@@ -1,0 +1,385 @@
+task,analysis_scope,fold,pipeline_id,fitting_records,heldout_records,output_predictors,output_nan_values,checks_passed,fit_record_count_preserved,heldout_record_count_preserved,heldout_state_unchanged,repeated_transform_consistent,independent_refit_consistent,serialization_consistent,output_names_consistent,output_predictors_from_schema,output_masks_preserved,no_infinite_outputs,single_record_consistency,zero_feature_input_shape_valid,zero_feature_input_no_infinity,heldout_input_unchanged,heldout_labels_unchanged,zero_group_overlap,verification_passed
+asana,overall,1,P01,3527,988,250,56129,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P02,3527,988,125,56129,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P03,3527,988,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P04,3527,988,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P05,3527,988,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P06,3527,988,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P07,3527,988,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P08,3527,988,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P09,3527,988,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P10,3527,988,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P11,3527,988,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,1,P12,3527,988,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P01,3633,882,250,51400,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P02,3633,882,125,51400,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P03,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P04,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P05,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P06,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P07,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P08,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P09,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P10,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P11,3633,882,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,2,P12,3633,882,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P01,3633,882,250,49704,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P02,3633,882,125,49704,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P03,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P04,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P05,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P06,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P07,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P08,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P09,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P10,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P11,3633,882,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,3,P12,3633,882,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P01,3634,881,250,50730,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P02,3634,881,125,50730,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P03,3634,881,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P04,3634,881,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P05,3634,881,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P06,3634,881,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P07,3634,881,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P08,3634,881,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P09,3634,881,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P10,3634,881,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P11,3634,881,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,4,P12,3634,881,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P01,3633,882,250,50753,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P02,3633,882,125,50753,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P03,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P04,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P05,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P06,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P07,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P08,3633,882,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P09,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P10,3633,882,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P11,3633,882,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+asana,overall,5,P12,3633,882,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P01,2950,1466,250,84672,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P02,2950,1466,125,84672,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P03,2950,1466,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P04,2950,1466,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P05,2950,1466,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P06,2950,1466,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P07,2950,1466,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P08,2950,1466,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P09,2950,1466,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P10,2950,1466,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P11,2950,1466,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,1,P12,2950,1466,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P01,2951,1465,250,84133,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P02,2951,1465,125,84133,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P03,2951,1465,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P04,2951,1465,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P05,2951,1465,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P06,2951,1465,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P07,2951,1465,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P08,2951,1465,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P09,2951,1465,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P10,2951,1465,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P11,2951,1465,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,2,P12,2951,1465,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P01,2931,1485,250,83559,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P02,2931,1485,125,83559,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P03,2931,1485,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P04,2931,1485,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P05,2931,1485,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P06,2931,1485,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P07,2931,1485,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P08,2931,1485,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P09,2931,1485,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P10,2931,1485,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P11,2931,1485,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,overall,3,P12,2931,1485,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P01,235,119,250,4168,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P02,235,119,125,4168,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P03,235,119,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P04,235,119,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P05,235,119,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P06,235,119,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P07,235,119,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P08,235,119,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P09,235,119,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P10,235,119,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P11,235,119,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,1,P12,235,119,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P01,236,118,250,4126,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P02,236,118,125,4126,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P03,236,118,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P04,236,118,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P05,236,118,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P06,236,118,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P07,236,118,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P08,236,118,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P09,236,118,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P10,236,118,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P11,236,118,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,2,P12,236,118,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P01,237,117,250,4668,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P02,237,117,125,4668,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P03,237,117,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P04,237,117,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P05,237,117,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P06,237,117,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P07,237,117,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P08,237,117,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P09,237,117,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P10,237,117,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P11,237,117,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Anantasana,3,P12,237,117,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P01,365,169,250,10084,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P02,365,169,125,10084,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P03,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P04,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P05,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P06,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P07,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P08,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P09,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P10,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P11,365,169,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,1,P12,365,169,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P01,365,169,250,9408,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P02,365,169,125,9408,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P03,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P04,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P05,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P06,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P07,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P08,365,169,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P09,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P10,365,169,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P11,365,169,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,2,P12,365,169,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P01,338,196,250,10000,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P02,338,196,125,10000,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P03,338,196,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P04,338,196,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P05,338,196,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P06,338,196,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P07,338,196,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P08,338,196,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P09,338,196,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P10,338,196,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P11,338,196,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Ardhakati Chakrasana,3,P12,338,196,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P01,273,137,250,8818,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P02,273,137,125,8818,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P03,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P04,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P05,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P06,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P07,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P08,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P09,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P10,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P11,273,137,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,1,P12,273,137,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P01,273,137,250,9148,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P02,273,137,125,9148,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P03,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P04,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P05,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P06,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P07,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P08,273,137,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P09,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P10,273,137,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P11,273,137,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,2,P12,273,137,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P01,274,136,250,8818,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P02,274,136,125,8818,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P03,274,136,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P04,274,136,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P05,274,136,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P06,274,136,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P07,274,136,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P08,274,136,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P09,274,136,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P10,274,136,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P11,274,136,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Bhujangasana,3,P12,274,136,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P01,191,96,250,3826,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P02,191,96,125,3826,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P03,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P04,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P05,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P06,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P07,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P08,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P09,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P10,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P11,191,96,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,1,P12,191,96,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P01,191,96,250,3890,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P02,191,96,125,3890,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P03,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P04,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P05,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P06,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P07,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P08,191,96,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P09,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P10,191,96,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P11,191,96,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,2,P12,191,96,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P01,192,95,250,3294,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P02,192,95,125,3294,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P03,192,95,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P04,192,95,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P05,192,95,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P06,192,95,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P07,192,95,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P08,192,95,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P09,192,95,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P10,192,95,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P11,192,95,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Kati Chakrasana,3,P12,192,95,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P01,528,265,250,14772,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P02,528,265,125,14772,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P03,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P04,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P05,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P06,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P07,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P08,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P09,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P10,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P11,528,265,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,1,P12,528,265,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P01,528,265,250,14792,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P02,528,265,125,14792,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P03,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P04,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P05,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P06,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P07,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P08,528,265,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P09,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P10,528,265,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P11,528,265,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,2,P12,528,265,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P01,530,263,250,14576,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P02,530,263,125,14576,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P03,530,263,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P04,530,263,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P05,530,263,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P06,530,263,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P07,530,263,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P08,530,263,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P09,530,263,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P10,530,263,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P11,530,263,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Marjariasana,3,P12,530,263,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P01,980,490,250,31877,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P02,980,490,125,31877,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P03,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P04,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P05,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P06,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P07,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P08,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P09,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P10,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P11,980,490,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,1,P12,980,490,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P01,980,490,250,31546,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P02,980,490,125,31546,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P03,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P04,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P05,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P06,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P07,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P08,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P09,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P10,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P11,980,490,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,2,P12,980,490,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P01,980,490,250,31767,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P02,980,490,125,31767,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P03,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P04,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P05,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P06,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P07,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P08,980,490,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P09,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P10,980,490,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P11,980,490,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Parvatasana,3,P12,980,490,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P01,325,164,250,9789,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P02,325,164,125,9789,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P03,325,164,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P04,325,164,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P05,325,164,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P06,325,164,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P07,325,164,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P08,325,164,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P09,325,164,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P10,325,164,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P11,325,164,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,1,P12,325,164,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P01,326,163,250,9620,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P02,326,163,125,9620,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P03,326,163,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P04,326,163,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P05,326,163,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P06,326,163,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P07,326,163,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P08,326,163,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P09,326,163,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P10,326,163,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P11,326,163,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,2,P12,326,163,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P01,327,162,250,9448,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P02,327,162,125,9448,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P03,327,162,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P04,327,162,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P05,327,162,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P06,327,162,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P07,327,162,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P08,327,162,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P09,327,162,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P10,327,162,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P11,327,162,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Tadasana,3,P12,327,162,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P01,53,26,250,1338,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P02,53,26,125,1338,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P03,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P04,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P05,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P06,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P07,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P08,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P09,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P10,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P11,53,26,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,1,P12,53,26,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P01,52,27,250,1603,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P02,52,27,125,1603,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P03,52,27,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P04,52,27,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P05,52,27,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P06,52,27,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P07,52,27,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P08,52,27,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P09,52,27,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P10,52,27,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P11,52,27,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,2,P12,52,27,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P01,53,26,250,988,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P02,53,26,125,988,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P03,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P04,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P05,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P06,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P07,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P08,53,26,250,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P09,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P10,53,26,125,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P11,53,26,100,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+supervised_correctness,Vajrasana,3,P12,53,26,50,0,16,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True

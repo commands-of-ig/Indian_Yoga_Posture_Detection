@@ -1,0 +1,8 @@
+phase,phase_name,status,summary_path,additional_classifier_fits,test_records_analyzed,new_test_records_analyzed
+12.1,Baseline Verification and Configuration,completed,results/reports/optimization/baseline/optimization_baseline_summary.json,0,0,
+12.2,Probability Calibration,completed,results/reports/optimization/calibration/probability_calibration_summary.json,0,0,
+12.3,Confidence and Abstention Optimization,completed,results/reports/optimization/thresholds/threshold_optimization_summary.json,0,0,
+12.4,Final Model Selection and Freezing,completed,results/reports/optimization/freezing/final_model_freezing_summary.json,0,0,
+12.5,Held-out Test Evaluation,completed,results/reports/optimization/test/heldout_test_summary.json,0,1854,
+12.6,Error and Generalization Analysis,completed,results/reports/optimization/error_analysis/error_analysis_summary.json,0,1854,0.0
+12.7,Final Performance Reporting,completed,results/reports/optimization/completion/model_optimization_completion_summary.json,0,1854,0.0

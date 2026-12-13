@@ -1,0 +1,109 @@
+{
+    "phase": "10.1",
+    "phase_name": "Model Training Handover and Experiment Configuration",
+    "created_at_utc": "2026-12-12T21:24:13.952000+00:00",
+    "previous_phase": "9.14",
+    "previous_phase_verified": true,
+    "checks_total": 98,
+    "checks_passed": 98,
+    "historical_protected_artifacts": 274,
+    "protected_artifacts_verified": 280,
+    "protected_artifacts_unchanged": true,
+    "frozen_implementations_unchanged": true,
+    "training_records": 4515,
+    "validation_records": 975,
+    "test_records": 939,
+    "training_groups": 3533,
+    "asana_classes": 10,
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "raw_predictors": 250,
+    "cv_folds": 5,
+    "cv_fold_details": [
+        {
+            "fold": 1,
+            "fitting_records": 3527,
+            "evaluation_records": 988,
+            "fitting_groups": 2865,
+            "evaluation_groups": 668,
+            "group_leakage": 0
+        },
+        {
+            "fold": 2,
+            "fitting_records": 3633,
+            "evaluation_records": 882,
+            "fitting_groups": 2831,
+            "evaluation_groups": 702,
+            "group_leakage": 0
+        },
+        {
+            "fold": 3,
+            "fitting_records": 3633,
+            "evaluation_records": 882,
+            "fitting_groups": 2818,
+            "evaluation_groups": 715,
+            "group_leakage": 0
+        },
+        {
+            "fold": 4,
+            "fitting_records": 3634,
+            "evaluation_records": 881,
+            "fitting_groups": 2813,
+            "evaluation_groups": 720,
+            "group_leakage": 0
+        },
+        {
+            "fold": 5,
+            "fitting_records": 3633,
+            "evaluation_records": 882,
+            "fitting_groups": 2805,
+            "evaluation_groups": 728,
+            "group_leakage": 0
+        }
+    ],
+    "cross_validation_group_leakage": 0,
+    "all_cv_folds_retain_classes": true,
+    "classifier_candidates": 7,
+    "classifier_constructors_verified": 7,
+    "candidate_pipelines": 12,
+    "candidate_imbalance_strategies": 3,
+    "initial_experiments_planned": 9,
+    "initial_classifier_fits_planned": 45,
+    "primary_metric": "macro_f1",
+    "secondary_metric": "balanced_accuracy",
+    "zero_feature_records": 3,
+    "minimum_gate_eligible_records": 4512,
+    "training_dataset_verified": true,
+    "target_encoding_verified": true,
+    "validation_records_analyzed": 0,
+    "test_records_analyzed": 0,
+    "test_used_for_model_selection": false,
+    "preprocessing_parameters_fitted": false,
+    "models_trained": 0,
+    "primary_records_removed": 0,
+    "final_model_selected": false,
+    "final_pipeline_selected": false,
+    "software_environment": {
+        "python": "3.11.9",
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.9.1",
+        "xgboost": "3.2.0",
+        "joblib": "1.6.0"
+    },
+    "csv_reports_generated": 3,
+    "source_code_sha256": {
+        "src/asana_training_config.py": "89b3e409787070be578f39e65e022a122762f159cb486dad99a19403d5af8a06",
+        "src/configure_asana_training.py": "12e677696804dd5ca71ac1b140d4ba172afd6b8aa5fbc29b49d5e8c812b3decb"
+    },
+    "output_report_sha256": {
+        "data/model_training/asana/experiment_configuration.json": "1f861b5a67eb36df8ce92d33b871e3f4df8489dd0b60f44467a30bef81ab2e78",
+        "results/reports/asana/asana_classifier_registry.csv": "06f0911629610567792af9ef383c141dc2bee4805c51a4af8bf379df7466ae44",
+        "results/reports/asana/asana_experiment_plan.csv": "52d2814fcd061d8e09c0c8919d7249cca8dea231c1b2c4c0a7e1c78039a5a30b",
+        "results/reports/asana/asana_training_integrity_checks.csv": "bbff477ffde01ef489fb680c35ba9e156a5cf942b380eb9e0dfa03251f5d40e0",
+        "results/reports/asana/asana_training_configuration_handover.json": "89181d7bab92f297183e4c317318ffcc4672c4c4e2ce13850979c6ee83f5a6fb"
+    },
+    "asana_training_configuration_completed": true,
+    "ready_for_phase_10_2": true,
+    "ready_for_baseline_training": false
+}

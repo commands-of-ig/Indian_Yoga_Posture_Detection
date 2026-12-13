@@ -1,0 +1,11 @@
+asana_name,Right,Wrong,Total,binary_coverage
+Anantasana,283,294,577,True
+Ardhakati Chakrasana,507,420,927,True
+Bhujangasana,435,325,760,True
+Kati Chakrasana,320,225,545,True
+Marjariasana,845,748,1593,True
+Parvatasana,1375,1402,2777,True
+Sarvangasana,94,0,94,False
+Tadasana,516,413,929,True
+Vajrasana,65,86,151,True
+Viparita Karani,123,0,123,False

@@ -1,0 +1,14 @@
+test,passed
+initial_asana_confirmation,True
+repeated_asana_confirmed,True
+right_confirmation,True
+wrong_not_overridden,True
+uncertain_preserved,True
+isolated_asana_abstention,True
+pose_loss_reset,True
+quality_rejection_reset,True
+reference_only_correctness_abstention,True
+current_asana_uncertainty,True
+bounded_temporal_memory,True
+timestamp_gap_reset,True
+configuration_grid_size,True

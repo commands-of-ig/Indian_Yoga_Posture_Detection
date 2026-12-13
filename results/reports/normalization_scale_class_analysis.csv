@@ -1,0 +1,81 @@
+asana_name,source,minimum_torso_scale,training_images,eligible_images,ineligible_images,coverage_percentage,is_proposed_threshold
+Anantasana,image,0.01,354,352,2,99.435,False
+Anantasana,image,0.02,354,349,5,98.5876,True
+Anantasana,image,0.03,354,348,6,98.3051,False
+Anantasana,image,0.05,354,346,8,97.7401,False
+Anantasana,world,0.05,354,354,0,100.0,False
+Anantasana,world,0.1,354,351,3,99.1525,True
+Anantasana,world,0.15,354,351,3,99.1525,False
+Anantasana,world,0.2,354,351,3,99.1525,False
+Ardhakati Chakrasana,image,0.01,534,534,0,100.0,False
+Ardhakati Chakrasana,image,0.02,534,534,0,100.0,True
+Ardhakati Chakrasana,image,0.03,534,534,0,100.0,False
+Ardhakati Chakrasana,image,0.05,534,534,0,100.0,False
+Ardhakati Chakrasana,world,0.05,534,534,0,100.0,False
+Ardhakati Chakrasana,world,0.1,534,534,0,100.0,True
+Ardhakati Chakrasana,world,0.15,534,534,0,100.0,False
+Ardhakati Chakrasana,world,0.2,534,533,1,99.8127,False
+Bhujangasana,image,0.01,410,410,0,100.0,False
+Bhujangasana,image,0.02,410,410,0,100.0,True
+Bhujangasana,image,0.03,410,410,0,100.0,False
+Bhujangasana,image,0.05,410,410,0,100.0,False
+Bhujangasana,world,0.05,410,410,0,100.0,False
+Bhujangasana,world,0.1,410,410,0,100.0,True
+Bhujangasana,world,0.15,410,410,0,100.0,False
+Bhujangasana,world,0.2,410,410,0,100.0,False
+Kati Chakrasana,image,0.01,287,287,0,100.0,False
+Kati Chakrasana,image,0.02,287,287,0,100.0,True
+Kati Chakrasana,image,0.03,287,287,0,100.0,False
+Kati Chakrasana,image,0.05,287,287,0,100.0,False
+Kati Chakrasana,world,0.05,287,287,0,100.0,False
+Kati Chakrasana,world,0.1,287,287,0,100.0,True
+Kati Chakrasana,world,0.15,287,287,0,100.0,False
+Kati Chakrasana,world,0.2,287,287,0,100.0,False
+Marjariasana,image,0.01,793,789,4,99.4956,False
+Marjariasana,image,0.02,793,789,4,99.4956,True
+Marjariasana,image,0.03,793,789,4,99.4956,False
+Marjariasana,image,0.05,793,786,7,99.1173,False
+Marjariasana,world,0.05,793,791,2,99.7478,False
+Marjariasana,world,0.1,793,791,2,99.7478,True
+Marjariasana,world,0.15,793,791,2,99.7478,False
+Marjariasana,world,0.2,793,789,4,99.4956,False
+Parvatasana,image,0.01,1470,1467,3,99.7959,False
+Parvatasana,image,0.02,1470,1466,4,99.7279,True
+Parvatasana,image,0.03,1470,1466,4,99.7279,False
+Parvatasana,image,0.05,1470,1463,7,99.5238,False
+Parvatasana,world,0.05,1470,1467,3,99.7959,False
+Parvatasana,world,0.1,1470,1466,4,99.7279,True
+Parvatasana,world,0.15,1470,1459,11,99.2517,False
+Parvatasana,world,0.2,1470,1444,26,98.2313,False
+Sarvangasana,image,0.01,42,42,0,100.0,False
+Sarvangasana,image,0.02,42,42,0,100.0,True
+Sarvangasana,image,0.03,42,42,0,100.0,False
+Sarvangasana,image,0.05,42,41,1,97.619,False
+Sarvangasana,world,0.05,42,42,0,100.0,False
+Sarvangasana,world,0.1,42,41,1,97.619,True
+Sarvangasana,world,0.15,42,41,1,97.619,False
+Sarvangasana,world,0.2,42,40,2,95.2381,False
+Tadasana,image,0.01,489,486,3,99.3865,False
+Tadasana,image,0.02,489,486,3,99.3865,True
+Tadasana,image,0.03,489,486,3,99.3865,False
+Tadasana,image,0.05,489,485,4,99.182,False
+Tadasana,world,0.05,489,486,3,99.3865,False
+Tadasana,world,0.1,489,486,3,99.3865,True
+Tadasana,world,0.15,489,486,3,99.3865,False
+Tadasana,world,0.2,489,484,5,98.9775,False
+Vajrasana,image,0.01,79,78,1,98.7342,False
+Vajrasana,image,0.02,79,78,1,98.7342,True
+Vajrasana,image,0.03,79,78,1,98.7342,False
+Vajrasana,image,0.05,79,78,1,98.7342,False
+Vajrasana,world,0.05,79,78,1,98.7342,False
+Vajrasana,world,0.1,79,78,1,98.7342,True
+Vajrasana,world,0.15,79,78,1,98.7342,False
+Vajrasana,world,0.2,79,78,1,98.7342,False
+Viparita Karani,image,0.01,57,57,0,100.0,False
+Viparita Karani,image,0.02,57,57,0,100.0,True
+Viparita Karani,image,0.03,57,57,0,100.0,False
+Viparita Karani,image,0.05,57,57,0,100.0,False
+Viparita Karani,world,0.05,57,57,0,100.0,False
+Viparita Karani,world,0.1,57,57,0,100.0,True
+Viparita Karani,world,0.15,57,57,0,100.0,False
+Viparita Karani,world,0.2,57,56,1,98.2456,False

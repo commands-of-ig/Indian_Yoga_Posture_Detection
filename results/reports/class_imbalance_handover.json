@@ -1,0 +1,42 @@
+{
+    "source_phase": "9.8",
+    "destination_phase": "9.9",
+    "imbalance_engine": "src/class_imbalance_engine.py",
+    "imbalance_engine_sha256": "22b031ba82fdcbb87e50a582df0beafc2565303c9b2013acf918d0a7d41f8d98",
+    "candidate_strategies": {
+        "B01": "original_distribution",
+        "B02": "balanced_class_weights",
+        "B03": "square_root_class_weights",
+        "B04": "similarity_group_weights",
+        "B05": "group_and_class_weights",
+        "B06": "partial_random_oversampling",
+        "B07": "full_random_oversampling",
+        "B08": "partial_random_undersampling",
+        "B09": "full_random_undersampling"
+    },
+    "partial_resampling_strength": 0.5,
+    "full_resampling_strength": 1.0,
+    "random_state": 42,
+    "experimental_fold_assignment_path": "results/reports/missing_value_fold_assignments.csv",
+    "experimental_fold_assignment_sha256": "52716fcd98b4610ef7531a5ed0ce51541c12e8433d757da4c17587b59626da2c",
+    "apply_weighting_inside_cv_folds": true,
+    "apply_resampling_inside_cv_folds": true,
+    "preserve_original_heldout_distribution": true,
+    "preserve_original_validation_distribution": true,
+    "preserve_original_test_distribution": true,
+    "all_features_baseline_required": true,
+    "unweighted_baseline_required": true,
+    "preserve_feature_mask_consistency": true,
+    "preserve_source_group_identity": true,
+    "standard_smote_enabled": false,
+    "synthetic_geometric_samples_enabled": false,
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "reference_only_asanas_for_binary_training": false,
+    "final_imbalance_strategy_selected": false,
+    "imbalance_policy_frozen": false,
+    "formal_group_aware_cv_required": true,
+    "ready_for_phase_9_9": true
+}

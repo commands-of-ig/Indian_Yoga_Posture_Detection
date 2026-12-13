@@ -1,0 +1,18 @@
+{
+    "master_images": 9088,
+    "successful_detections": 6920,
+    "failed_detections": 2168,
+    "detection_rate_percentage": 76.144,
+    "all_master_images_accounted_for": true,
+    "normalized_features": 165,
+    "world_features": 165,
+    "normalized_world_hashes_match": true,
+    "all_landmark_values_finite": true,
+    "split_assignments_preserved": true,
+    "similarity_group_leakage": 0,
+    "principal_tasks_complete_coverage": true,
+    "all_tasks_complete_coverage": true,
+    "missing_principal_classes": [],
+    "missing_auxiliary_classes": [],
+    "phase_6_core_validation_passed": true
+}

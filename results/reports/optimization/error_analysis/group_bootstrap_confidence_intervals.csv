@@ -1,0 +1,9 @@
+task,metric,point_estimate,ci_lower_95,ci_upper_95,bootstrap_iterations,valid_bootstrap_iterations,similarity_groups,random_state,method,independent_subject_ci
+asana,accuracy,0.8423855165069223,0.8180819703309243,0.8673063225515609,500,500,905,42,similarity_group_percentile_bootstrap,False
+asana,coverage,1.0,1.0,1.0,500,500,905,42,similarity_group_percentile_bootstrap,False
+asana,covered_accuracy,0.8423855165069223,0.8180819703309243,0.8673063225515609,500,500,905,42,similarity_group_percentile_bootstrap,False
+correctness,accuracy,0.5693989071038251,0.5361686074823102,0.6020551842957085,500,500,881,42,similarity_group_percentile_bootstrap,False
+correctness,coverage,0.7213114754098361,0.6929787298915762,0.7522175516224189,500,500,881,42,similarity_group_percentile_bootstrap,False
+correctness,covered_accuracy,0.7893939393939394,0.7560767610318575,0.8215170010240179,500,500,881,42,similarity_group_percentile_bootstrap,False
+correctness,false_acceptance_rate,0.09513274336283185,0.06846690307328605,0.1265032165050484,500,500,881,42,similarity_group_percentile_bootstrap,False
+correctness,joint_accuracy,0.5060109289617486,0.47543589645213946,0.5419208393583751,500,500,881,42,similarity_group_percentile_bootstrap,False

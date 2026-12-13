@@ -1,0 +1,78 @@
+{
+    "source_phase": "9.3",
+    "destination_phase": "9.4",
+    "analysis_partition": "train",
+    "primary_task_recommendations": {
+        "asana": {
+            "training_records": 4515,
+            "missing_percentage": 45.841151716500555,
+            "zero_feature_records": 3,
+            "records_after_candidate_nonzero_gate": 4512,
+            "classes_retained_after_candidate_nonzero_gate": 10,
+            "minimum_class_retention_percentage": 98.73417721518987,
+            "candidate_nonzero_gate_applied": false
+        },
+        "supervised_correctness": {
+            "training_records": 4416,
+            "missing_percentage": 45.71811594202899,
+            "zero_feature_records": 3,
+            "records_after_candidate_nonzero_gate": 4413,
+            "classes_retained_after_candidate_nonzero_gate": 16,
+            "minimum_class_retention_percentage": 97.82608695652173,
+            "candidate_nonzero_gate_applied": false
+        }
+    },
+    "candidate_missing_value_strategies": [
+        {
+            "strategy": "native_nan_handling",
+            "description": "Use models supporting missing numerical values.",
+            "preserve_availability_masks": true
+        },
+        {
+            "strategy": "training_median_imputation",
+            "description": "Fit feature medians on training folds only.",
+            "preserve_availability_masks": true
+        },
+        {
+            "strategy": "training_mean_imputation",
+            "description": "Evaluate training-fitted mean imputation as a comparison.",
+            "preserve_availability_masks": true
+        }
+    ],
+    "required_comparison_baselines": [
+        "geometry_only",
+        "availability_masks_only",
+        "geometry_plus_availability_masks"
+    ],
+    "zero_feature_record_recommendation": {
+        "preserve_original_records": true,
+        "candidate_training_exclusion": "Evaluate exclusion of zero-feature records from geometry-based fitting.",
+        "candidate_inference_behavior": "Abstain when no geometric measurements are available.",
+        "minimum_nonzero_feature_count": 1,
+        "nonzero_gate_sufficient_for_reliable_prediction": false,
+        "final_threshold_selected": false,
+        "records_removed": 0
+    },
+    "missing_value_policy": {
+        "replace_all_missing_values_with_zero": false,
+        "impute_availability_masks": false,
+        "preserve_original_nan_values": true,
+        "fit_preprocessing_inside_cv_training_folds": true,
+        "use_validation_for_strategy_selection": true,
+        "use_test_for_strategy_selection": false,
+        "evaluate_class_dependent_retention": true,
+        "report_prediction_coverage": true
+    },
+    "limitations": [
+        "Missingness may be associated with posture class and camera viewpoint.",
+        "Availability masks may encode dataset-specific artifacts.",
+        "Imputed values do not reconstruct anatomically verified landmarks.",
+        "Candidate thresholds are descriptive and are not validated inference thresholds.",
+        "Similarity groups do not establish participant independence.",
+        "Clinical validity has not been established."
+    ],
+    "missing_value_strategy_selected": false,
+    "imputation_parameters_fitted": false,
+    "zero_feature_policy_frozen": false,
+    "ready_for_phase_9_4": true
+}

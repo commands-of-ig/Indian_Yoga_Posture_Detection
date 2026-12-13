@@ -1,0 +1,101 @@
+task,analysis_scope,predictor_type,feature_family,candidate_predictors,stable_predictors,top_20_predictors,mean_availability_percentage,stable_predictor_percentage
+asana,overall,availability_mask,bilateral_symmetry,40,40,0,100.0,100.0
+asana,overall,availability_mask,body_orientation,13,13,0,100.0,100.0
+asana,overall,availability_mask,joint_angles_2d,10,10,2,100.0,100.0
+asana,overall,availability_mask,joint_angles_3d,10,10,2,100.0,100.0
+asana,overall,availability_mask,skeletal_distances,52,52,14,100.0,100.0
+asana,overall,geometric_feature,bilateral_symmetry,40,12,0,37.89083800470391,30.0
+asana,overall,geometric_feature,body_orientation,13,13,6,99.8211815042295,100.0
+asana,overall,geometric_feature,joint_angles_2d,10,6,2,54.27854604725245,60.0
+asana,overall,geometric_feature,joint_angles_3d,10,6,2,54.27854604725245,60.0
+asana,overall,geometric_feature,skeletal_distances,52,30,10,55.21020375869239,57.69230769230769
+supervised_correctness,Anantasana,availability_mask,bilateral_symmetry,40,40,4,100.0,100.0
+supervised_correctness,Anantasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Anantasana,availability_mask,joint_angles_2d,10,10,1,100.0,100.0
+supervised_correctness,Anantasana,availability_mask,joint_angles_3d,10,10,1,100.0,100.0
+supervised_correctness,Anantasana,availability_mask,skeletal_distances,52,52,10,100.0,100.0
+supervised_correctness,Anantasana,geometric_feature,bilateral_symmetry,40,40,5,59.40157450561802,100.0
+supervised_correctness,Anantasana,geometric_feature,body_orientation,13,13,3,100.0,100.0
+supervised_correctness,Anantasana,geometric_feature,joint_angles_2d,10,10,2,74.09334181374243,100.0
+supervised_correctness,Anantasana,geometric_feature,joint_angles_3d,10,10,2,74.09334181374243,100.0
+supervised_correctness,Anantasana,geometric_feature,skeletal_distances,52,52,8,70.77203227721105,100.0
+supervised_correctness,Ardhakati Chakrasana,availability_mask,bilateral_symmetry,40,40,8,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,availability_mask,joint_angles_2d,10,10,3,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,availability_mask,joint_angles_3d,10,10,3,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,availability_mask,skeletal_distances,52,52,4,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,geometric_feature,bilateral_symmetry,40,40,2,41.27564778038962,100.0
+supervised_correctness,Ardhakati Chakrasana,geometric_feature,body_orientation,13,13,4,100.0,100.0
+supervised_correctness,Ardhakati Chakrasana,geometric_feature,joint_angles_2d,10,10,0,54.8466942260409,100.0
+supervised_correctness,Ardhakati Chakrasana,geometric_feature,joint_angles_3d,10,10,1,54.8466942260409,100.0
+supervised_correctness,Ardhakati Chakrasana,geometric_feature,skeletal_distances,52,52,13,56.21494025684672,100.0
+supervised_correctness,Bhujangasana,availability_mask,bilateral_symmetry,40,40,16,100.0,100.0
+supervised_correctness,Bhujangasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Bhujangasana,availability_mask,joint_angles_2d,10,10,0,100.0,100.0
+supervised_correctness,Bhujangasana,availability_mask,joint_angles_3d,10,10,0,100.0,100.0
+supervised_correctness,Bhujangasana,availability_mask,skeletal_distances,52,52,8,100.0,100.0
+supervised_correctness,Bhujangasana,geometric_feature,bilateral_symmetry,40,32,3,27.34111387396059,80.0
+supervised_correctness,Bhujangasana,geometric_feature,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Bhujangasana,geometric_feature,joint_angles_2d,10,10,0,46.512615527214066,100.0
+supervised_correctness,Bhujangasana,geometric_feature,joint_angles_3d,10,10,2,46.512615527214066,100.0
+supervised_correctness,Bhujangasana,geometric_feature,skeletal_distances,52,52,15,50.83557343523655,100.0
+supervised_correctness,Kati Chakrasana,availability_mask,bilateral_symmetry,40,40,8,100.0,100.0
+supervised_correctness,Kati Chakrasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Kati Chakrasana,availability_mask,joint_angles_2d,10,10,1,100.0,100.0
+supervised_correctness,Kati Chakrasana,availability_mask,joint_angles_3d,10,10,1,100.0,100.0
+supervised_correctness,Kati Chakrasana,availability_mask,skeletal_distances,52,52,8,100.0,100.0
+supervised_correctness,Kati Chakrasana,geometric_feature,bilateral_symmetry,40,40,4,54.67377472367656,100.0
+supervised_correctness,Kati Chakrasana,geometric_feature,body_orientation,13,13,2,100.0,100.0
+supervised_correctness,Kati Chakrasana,geometric_feature,joint_angles_2d,10,10,0,71.7798320244328,100.0
+supervised_correctness,Kati Chakrasana,geometric_feature,joint_angles_3d,10,10,2,71.7798320244328,100.0
+supervised_correctness,Kati Chakrasana,geometric_feature,skeletal_distances,52,52,12,71.95257612878686,100.0
+supervised_correctness,Marjariasana,availability_mask,bilateral_symmetry,40,40,4,100.0,100.0
+supervised_correctness,Marjariasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Marjariasana,availability_mask,joint_angles_2d,10,10,5,100.0,100.0
+supervised_correctness,Marjariasana,availability_mask,joint_angles_3d,10,10,5,100.0,100.0
+supervised_correctness,Marjariasana,availability_mask,skeletal_distances,52,52,6,100.0,100.0
+supervised_correctness,Marjariasana,geometric_feature,bilateral_symmetry,40,40,1,33.20337812083095,100.0
+supervised_correctness,Marjariasana,geometric_feature,body_orientation,13,13,4,99.7863247863248,100.0
+supervised_correctness,Marjariasana,geometric_feature,joint_angles_2d,10,10,3,58.322803506765766,100.0
+supervised_correctness,Marjariasana,geometric_feature,joint_angles_3d,10,10,2,58.322803506765766,100.0
+supervised_correctness,Marjariasana,geometric_feature,skeletal_distances,52,52,10,60.42302561170486,100.0
+supervised_correctness,Parvatasana,availability_mask,bilateral_symmetry,40,40,12,100.0,100.0
+supervised_correctness,Parvatasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Parvatasana,availability_mask,joint_angles_2d,10,10,2,100.0,100.0
+supervised_correctness,Parvatasana,availability_mask,joint_angles_3d,10,10,2,100.0,100.0
+supervised_correctness,Parvatasana,availability_mask,skeletal_distances,52,52,2,100.0,100.0
+supervised_correctness,Parvatasana,geometric_feature,bilateral_symmetry,40,40,2,33.857142857142854,100.0
+supervised_correctness,Parvatasana,geometric_feature,body_orientation,13,13,1,99.82731554160127,100.0
+supervised_correctness,Parvatasana,geometric_feature,joint_angles_2d,10,10,3,47.04761904761905,100.0
+supervised_correctness,Parvatasana,geometric_feature,joint_angles_3d,10,10,2,47.04761904761905,100.0
+supervised_correctness,Parvatasana,geometric_feature,skeletal_distances,52,52,12,46.75954997383569,100.0
+supervised_correctness,Tadasana,availability_mask,bilateral_symmetry,40,40,12,100.0,100.0
+supervised_correctness,Tadasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Tadasana,availability_mask,joint_angles_2d,10,10,1,100.0,100.0
+supervised_correctness,Tadasana,availability_mask,joint_angles_3d,10,10,1,100.0,100.0
+supervised_correctness,Tadasana,availability_mask,skeletal_distances,52,52,4,100.0,100.0
+supervised_correctness,Tadasana,geometric_feature,bilateral_symmetry,40,40,4,36.931837715076306,100.0
+supervised_correctness,Tadasana,geometric_feature,body_orientation,13,13,0,99.41827358575782,100.0
+supervised_correctness,Tadasana,geometric_feature,joint_angles_2d,10,10,2,50.28714725610094,100.0
+supervised_correctness,Tadasana,geometric_feature,joint_angles_3d,10,10,1,50.28714725610094,100.0
+supervised_correctness,Tadasana,geometric_feature,skeletal_distances,52,52,13,54.29594098966878,100.0
+supervised_correctness,Vajrasana,availability_mask,bilateral_symmetry,40,40,0,100.0,100.0
+supervised_correctness,Vajrasana,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,Vajrasana,availability_mask,joint_angles_2d,10,10,3,100.0,100.0
+supervised_correctness,Vajrasana,availability_mask,joint_angles_3d,10,10,3,100.0,100.0
+supervised_correctness,Vajrasana,availability_mask,skeletal_distances,52,52,12,100.0,100.0
+supervised_correctness,Vajrasana,geometric_feature,bilateral_symmetry,40,8,2,48.39017900338655,20.0
+supervised_correctness,Vajrasana,geometric_feature,body_orientation,13,13,1,98.74213836477985,100.0
+supervised_correctness,Vajrasana,geometric_feature,joint_angles_2d,10,6,4,61.16352201257862,60.0
+supervised_correctness,Vajrasana,geometric_feature,joint_angles_3d,10,6,3,61.16352201257862,60.0
+supervised_correctness,Vajrasana,geometric_feature,skeletal_distances,52,22,10,59.3693014774292,42.30769230769231
+supervised_correctness,overall,availability_mask,bilateral_symmetry,40,40,16,100.0,100.0
+supervised_correctness,overall,availability_mask,body_orientation,13,13,0,100.0,100.0
+supervised_correctness,overall,availability_mask,joint_angles_2d,10,10,1,100.0,100.0
+supervised_correctness,overall,availability_mask,joint_angles_3d,10,10,1,100.0,100.0
+supervised_correctness,overall,availability_mask,skeletal_distances,52,52,2,100.0,100.0
+supervised_correctness,overall,geometric_feature,bilateral_symmetry,40,40,4,38.038449486588355,100.0
+supervised_correctness,overall,geometric_feature,body_orientation,13,13,1,99.81701655481294,100.0
+supervised_correctness,overall,geometric_feature,joint_angles_2d,10,10,5,54.36018908787893,100.0
+supervised_correctness,overall,geometric_feature,joint_angles_3d,10,10,1,54.36018908787893,100.0
+supervised_correctness,overall,geometric_feature,skeletal_distances,52,52,9,55.36106437559696,100.0

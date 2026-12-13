@@ -1,0 +1,7 @@
+session,mode,version,records,asana_coverage,correctness_coverage,asana_accuracy,correctness_accuracy,joint_accuracy,false_acceptance_rate,asana_labeled_records,correctness_labeled_records,actual_wrong_records
+20261213_200619_573200,image,Version 1,1,0.0,0.0,0.0,,,,1,0,0
+20261213_200619_573200,image,Version 2 identity control,1,0.0,0.0,0.0,,,,1,0,0
+20261213_200948_203833,webcam,Version 1,544,0.9705882352941176,0.9191176470588235,,,,,0,0,0
+20261213_200948_203833,webcam,Version 2 identity control,544,0.9705882352941176,0.9191176470588235,,,,,0,0,0
+20261213_201423_854923,webcam,Version 1,1453,0.8713007570543703,0.6682725395732966,,,,,0,0,0
+20261213_201423_854923,webcam,Version 2 identity control,1453,0.8713007570543703,0.6682725395732966,,,,,0,0,0

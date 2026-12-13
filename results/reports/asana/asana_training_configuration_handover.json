@@ -1,0 +1,79 @@
+{
+    "source_phase": "10.1",
+    "destination_phase": "10.2",
+    "task": "asana",
+    "experiment_configuration_path": "data/model_training/asana/experiment_configuration.json",
+    "experiment_configuration_sha256": "1f861b5a67eb36df8ce92d33b871e3f4df8489dd0b60f44467a30bef81ab2e78",
+    "classifier_registry_path": "results/reports/asana/asana_classifier_registry.csv",
+    "experiment_plan_path": "results/reports/asana/asana_experiment_plan.csv",
+    "classifier_factory_module": "src/asana_training_config.py",
+    "classifier_factory_function": "build_classifier",
+    "dataset_loader_module": "src/model_ready_dataset.py",
+    "preprocessing_module": "src/model_preprocessing_pipeline.py",
+    "classifier_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+    ],
+    "candidate_pipeline_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+    ],
+    "candidate_imbalance_strategies": [
+        "none",
+        "balanced_weights",
+        "random_oversampling"
+    ],
+    "cv_folds": 5,
+    "primary_metric": "macro_f1",
+    "secondary_metric": "balanced_accuracy",
+    "evaluation_metrics": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_precision",
+        "macro_recall",
+        "macro_f1",
+        "weighted_f1",
+        "matthews_correlation_coefficient",
+        "per_class_precision",
+        "per_class_recall",
+        "per_class_f1",
+        "confusion_matrix",
+        "prediction_coverage",
+        "abstention_rate",
+        "fit_time_seconds",
+        "prediction_time_seconds"
+    ],
+    "initial_experiments": 9,
+    "initial_classifier_fits_planned": 45,
+    "source_code_sha256": {
+        "src/asana_training_config.py": "89b3e409787070be578f39e65e022a122762f159cb486dad99a19403d5af8a06",
+        "src/configure_asana_training.py": "12e677696804dd5ca71ac1b140d4ba172afd6b8aa5fbc29b49d5e8c812b3decb"
+    },
+    "configuration_artifact_sha256": {
+        "data/model_training/asana/experiment_configuration.json": "1f861b5a67eb36df8ce92d33b871e3f4df8489dd0b60f44467a30bef81ab2e78",
+        "results/reports/asana/asana_classifier_registry.csv": "06f0911629610567792af9ef383c141dc2bee4805c51a4af8bf379df7466ae44",
+        "results/reports/asana/asana_experiment_plan.csv": "52d2814fcd061d8e09c0c8919d7249cca8dea231c1b2c4c0a7e1c78039a5a30b",
+        "results/reports/asana/asana_training_integrity_checks.csv": "bbff477ffde01ef489fb680c35ba9e156a5cf942b380eb9e0dfa03251f5d40e0"
+    },
+    "fit_preprocessing_inside_cv_folds": true,
+    "apply_imbalance_inside_cv_folds": true,
+    "preserve_heldout_distribution": true,
+    "test_for_model_selection_allowed": false,
+    "models_trained": 0,
+    "ready_for_phase_10_2": true
+}

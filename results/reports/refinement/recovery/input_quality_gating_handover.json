@@ -1,0 +1,46 @@
+{
+    "source_phase": "12.9.2",
+    "destination_phase": "12.9.3",
+    "destination_task": "landmark_reliability_and_input_quality_gating",
+    "training_selected_policy": "AP000",
+    "validation_constraints_satisfied": true,
+    "recovery_benefit_observed": false,
+    "recommend_further_recovery_validation": false,
+    "provisional_fallback_feature_threshold": 25,
+    "validation_improvement": {
+        "pose_detection_rate_change": 0.0,
+        "mean_feature_gain": 0.0,
+        "asana_accuracy_change": 0.0,
+        "joint_correct_change": 0,
+        "false_acceptance_count_change": 0,
+        "mean_latency_change_ms": 0.0
+    },
+    "maximum_threads": 2,
+    "allow_test_records": false,
+    "allow_frozen_model_modification": false,
+    "recovery_policy_deployed": false,
+    "require_reliability_gating": true,
+    "require_baseline_inference_parity_check": true,
+    "require_normal_quality_control_images": true,
+    "protected_artifact_sha256": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "recovery_artifact_sha256": {
+        "results/reports/refinement/recovery/asana_pose_recovery_summary.csv": "1e960bd2d852068a0d79011f678eacf9cb131c92007b73cee925a3efaa6703fc",
+        "results/reports/refinement/recovery/candidate_type_recovery_summary.csv": "b387c562c841f9cb8db1d76be72bb6c8d44e3e0c9e4df766943a95117b4284ee",
+        "results/reports/refinement/recovery/conditional_recovery_policy_records.csv": "9c58972786d0bdd8838299f1138a0c8096707cbe71b628c033ebb8a8d18c3767",
+        "results/reports/refinement/recovery/conditional_recovery_policy_summary.csv": "ce7245a15d87166f1b1acaf759225cbd856b33da8ed30fc989722d5c9a978af5",
+        "results/reports/refinement/recovery/paired_pose_recovery_comparison.csv": "56805c257f8a60cbb4efea44b0e5e7d982e59d4cea37a840f569bb9940898da8",
+        "results/reports/refinement/recovery/pose_recovery_experiment_records.csv": "aa439e8035dabfe7914dda33a5a08d8d4a7016d985270685812b999b14f84e02",
+        "results/reports/refinement/recovery/pose_recovery_integrity_checks.csv": "9b19fae1b20502d0b99665f712d6fc1c333c87fce4d457fe9042fba5ead4ad22",
+        "results/reports/refinement/recovery/pose_recovery_method_summary.csv": "1011a1a105ba84b7bbc585dd80880cf5fa48c25c5423da787295b1a69584aa5e",
+        "results/reports/refinement/recovery/training_recovery_policy_selection.csv": "d956ad9212314ca164589c5bb3d556fd16b1df952871eb3e4484a5a15846ca4a",
+        "results/reports/refinement/recovery/unreadable_recovery_images.csv": "3376fe3111090be639b4687e185b5070fc4bea99244a3d35a60519a03512e161",
+        "data/model_refinement/recovery/pose_recovery_experiment_sample.csv": "a1632d6e3961a34f7450571f726a7366f8ff1ccc5c91514a9bc4ebfa268e4101"
+    },
+    "clinical_safety_validated": false,
+    "ready_for_phase_12_9_3": true
+}
