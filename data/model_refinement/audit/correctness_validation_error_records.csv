@@ -1,0 +1,956 @@
+sha256,asana,actual_correctness,predicted_correctness,confidence,available_features,covered,correct,actual_wrong,actual_right,false_acceptance,false_rejection,high_confidence_error,feature_bin
+002113153ec0145b0c8760491800af0227eb5b5980ff185a73ca0ebbd000345c,Ardhakati Chakrasana,Right,Right,0.7834303936356625,61,True,True,False,True,False,False,False,51-75
+01d345b6bad7f25c1796bf106d9e8dd919af06b70fc93d382357a51213920220,Parvatasana,Right,Right,0.7608895531070932,25,True,True,False,True,False,False,False,1-25
+01f703a00d640c6aa208596f93619c0b968a1ebcbe572f9ade8ad7e6dbc6a33c,Bhujangasana,Wrong,Wrong,0.6129542892163385,43,True,True,True,False,False,False,False,26-50
+01fc6e25042826572b8471a3f4676eabdc24a5a473307f784d1156a305e912c5,Parvatasana,Right,Right,0.9328823234062417,77,True,True,False,True,False,False,False,76-100
+026d6783c5c3a3db7bb2c4e8ae4e40ce546a8abd945f6e74cb1697372e477d2e,Parvatasana,Wrong,Uncertain,0.6478224783496416,23,False,False,True,False,False,False,False,1-25
+02740d3955eee67d3782c82c4bc8eeef25798f33b7632dfe55c0aeda1c79ddd9,Bhujangasana,Wrong,Wrong,0.9136263691027855,81,True,True,True,False,False,False,False,76-100
+027e611bcccafd4ceb1ba23a8cbfecf27a6499cb7bd7bf380ff8c445852d684e,Parvatasana,Wrong,Wrong,0.9107262203227552,77,True,True,True,False,False,False,False,76-100
+029dd92aed56777b34bca59217107237275b57ce2396f75c3a0e902487942d33,Kati Chakrasana,Right,Wrong,0.529667416856984,45,True,False,False,True,False,True,False,26-50
+02b6e98b54581e9f9342d0c4d2ad46183d74ab5028a438c0b9bc42d48f85fb27,Ardhakati Chakrasana,Right,Right,0.814465053160089,81,True,True,False,True,False,False,False,76-100
+02e3c98bde2c218972d54ff9bbe7382ebbbdea018adf3feabe19f79e9be64506,Marjariasana,Right,Right,0.8535795862107045,45,True,True,False,True,False,False,False,26-50
+03115caf04c1a2a37b57b4232ee16c73c128a1f37b9f736d5f9f4fe9eefa2e43,Bhujangasana,Right,Right,0.78023145200022,43,True,True,False,True,False,False,False,26-50
+03574d75fbe8de1008772a2ca94cef54d4bcea1bf58f75a2f077144411658513,Vajrasana,Right,Uncertain,,0,False,False,False,True,False,False,False,0
+036b32d2ca3d450dc857add7afc95274f5790f6779e710b25f65cffda2b35c22,Parvatasana,Right,Right,0.7545641665497779,25,True,True,False,True,False,False,False,1-25
+039882f95a8f421ed024317731b7d6c2d00e6624c6eea41cf8c19e0b06a9df74,Marjariasana,Wrong,Uncertain,0.5426320028234174,93,False,False,True,False,False,False,False,76-100
+0415ab6c8df4482c0c2ad646e6ac106af3ab7ec50550abfc392176f6cd954821,Marjariasana,Wrong,Wrong,0.5797856738901137,81,True,True,True,False,False,False,False,76-100
+04529aaecb0237b9e4983f56cbe78b055f6adbcd758b6fd6fbcd27afaf273657,Kati Chakrasana,Wrong,Uncertain,0.5228250854218407,77,False,False,True,False,False,False,False,76-100
+04901c2a7c426494f5b4b5e102f0a4887d60b9d5e0ef6a6ee686841935da7921,Vajrasana,Right,Right,0.7022745864930218,77,True,True,False,True,False,False,False,76-100
+04cd1f1f65ca0de031e760f970ef9e185473bf8f876a229637041822a9530309,Parvatasana,Right,Right,0.7167866232325135,25,True,True,False,True,False,False,False,1-25
+04e0dc33a96e131e2352937d719df4922a82312751d376a8575b7f6a04195b50,Bhujangasana,Wrong,Uncertain,0.6462872355465957,33,False,False,True,False,False,False,False,26-50
+0516d4c5d746ec620677eaa34bff7dacf0371408f33e52d0a71e136460bd9131,Parvatasana,Right,Right,0.7477760700705544,79,True,True,False,True,False,False,False,76-100
+05606259c36a1f6f21a002243ba42184d873cd69350dc3b11b475ec18f3736cf,Ardhakati Chakrasana,Right,Uncertain,0.6757555175754084,45,False,False,False,True,False,False,False,26-50
+0562f594c163542bc63a1fb8dbfb47478347d1e7bad26f25e3db952180ba6578,Parvatasana,Right,Right,0.7652578709666873,25,True,True,False,True,False,False,False,1-25
+05a2b46286b0dd82a2a08e25f05e38632dc61d804d98588ac964f35547406e69,Marjariasana,Wrong,Wrong,0.7068819216055306,53,True,True,True,False,False,False,False,51-75
+06096b8f46086db026db4556f29fec71aa9dc1bfa33bd691ed7c312eb9b662dd,Parvatasana,Wrong,Wrong,0.9891102943453925,77,True,True,True,False,False,False,False,76-100
+06473c73a627511a11ca72485fdb702cf28cc6ab0597bed89350fda6b9854faa,Bhujangasana,Wrong,Uncertain,0.5534216407365096,79,False,False,True,False,False,False,False,76-100
+065b0645e63f3fd16091dab0f8510b8db85ee8000439c1b792794e06ac0357d5,Parvatasana,Right,Wrong,0.592549494239485,27,True,False,False,True,False,True,False,26-50
+0660a0c8d331a1ab567238791638cd05b1b2c98532911323c4dc37217ae65caa,Parvatasana,Wrong,Wrong,0.9222449831852678,77,True,True,True,False,False,False,False,76-100
+0665a2ae51923e537792c5c92845f2c6812859cce907ed82b68e0444106152f6,Parvatasana,Wrong,Wrong,0.8208907653724286,85,True,True,True,False,False,False,False,76-100
+06f587b53caa6f931df0d37115e33ce2fb4b97da0e8e703a5af76cb56466cb2c,Parvatasana,Right,Wrong,0.8140855481935404,81,True,False,False,True,False,True,False,76-100
+072ae1894fcef91c991c6201b8c5a4c44430071e9d56a0574ff2f7fd3989db69,Vajrasana,Wrong,Wrong,0.6229378692505982,45,True,True,True,False,False,False,False,26-50
+073b7c0edfb218068e71b59f59464f8b067827ff63e5a0e76fa8c192fbbaa870,Parvatasana,Wrong,Uncertain,0.5148879378171027,35,False,False,True,False,False,False,False,26-50
+07820cb9e8ff8a18d29a7956995f55b70963701b76be46a69e2a8fe96c02e4c1,Bhujangasana,Wrong,Wrong,0.7658251368196457,101,True,True,True,False,False,False,False,101-125
+07d8209e9f11f294a8ad503b51169fea1141bd68d6b1076f0ab86dfb0386ce97,Anantasana,Wrong,Wrong,0.7053245598509191,91,True,True,True,False,False,False,False,76-100
+080bb08ed69609ccda3e0f18986c2addf2314e69f72e81f310e8c4dc0588a46c,Parvatasana,Right,Wrong,0.6710495659739303,125,True,False,False,True,False,True,False,101-125
+08141c92451ad52c1910b92d945bae7e32986e97e5b6c7f0815c478647a83e92,Marjariasana,Right,Uncertain,0.5117968575862427,61,False,False,False,True,False,False,False,51-75
+0890ff3fc7d5365315a698b84d1006c0ac98bc8cb7038cfb24ec581090f3d056,Marjariasana,Right,Right,0.9244702058151748,91,True,True,False,True,False,False,False,76-100
+08c1165c9aa0c87bc4742eb8821eb9113f9546cb7680897dc090194213dc633d,Parvatasana,Right,Right,0.9060214046086488,77,True,True,False,True,False,False,False,76-100
+08e154173a5f635ac9694bd42bd05b5ad72cf1a910c6cac2d5c030d7cfaea30f,Anantasana,Wrong,Wrong,0.8825279420568863,103,True,True,True,False,False,False,False,101-125
+09120984f7ca0ab535f0138c817b895d0ecf338de8afa4f5a22a65380e55f22c,Tadasana,Right,Wrong,0.5854396932897769,35,True,False,False,True,False,True,False,26-50
+092c00ce5162e1b914454048299c83b26ec2e07685bbf1520fcae131bc3101d8,Parvatasana,Wrong,Wrong,0.9337032744131781,91,True,True,True,False,False,False,False,76-100
+09503d846444b12b869137c144edba1872519ddcb12746131fa0f3a83dac0087,Parvatasana,Wrong,Uncertain,0.6080160654203632,63,False,False,True,False,False,False,False,51-75
+09812a25efe7659a42d47d0680b500ff33c680d23276eb2c105343feeb438850,Parvatasana,Wrong,Right,0.7283954679249238,35,True,False,True,False,True,False,False,26-50
+099f94702f154391a36450e11f845d1c3e3bd8fff3bf1f6e02049cd38034aacb,Marjariasana,Right,Right,0.7130453695852912,79,True,True,False,True,False,False,False,76-100
+09b1497c3b0d09fe4dc45a6cee627d379432e801a58a2fac2019cda6c1f9e79f,Ardhakati Chakrasana,Right,Uncertain,0.5887786073064905,49,False,False,False,True,False,False,False,26-50
+09e19f8407aaee1cb5ab9dd09a33ade32422c43896c0fe6c612fb050b5f9ceb2,Marjariasana,Right,Wrong,0.8342511721750517,93,True,False,False,True,False,True,False,76-100
+0a53380a0f5eb14a0de0176f48713191c439825c4414845d43493a33f7c6b4ae,Marjariasana,Right,Right,0.9366537241908479,59,True,True,False,True,False,False,False,51-75
+0a7d99bfd8560aeb6cb7c830c1d3a7adc66388ab23d79e1c98631110e0344efd,Parvatasana,Right,Uncertain,0.5314412233765485,31,False,False,False,True,False,False,False,26-50
+0ae853ef53cd355be332f8b9347649d42304a9c023eb96b34c171aa2fec29cdc,Parvatasana,Wrong,Wrong,0.9668996282763617,61,True,True,True,False,False,False,False,51-75
+0b425ff75b12ed049deb37382596cf2b37dda226d9a66d1003edcdb7fc2f76cc,Parvatasana,Wrong,Wrong,0.7315617266748244,101,True,True,True,False,False,False,False,101-125
+0c0403cc6a886572066ecd259bc5fc584e403794a234e24504634a084f9c9976,Ardhakati Chakrasana,Right,Uncertain,0.5610170192523559,77,False,False,False,True,False,False,False,76-100
+0c4881a16661011a9539be99d013400deae7d5cf420d604cf8ed36f9ec1184d8,Parvatasana,Right,Uncertain,0.6926060964607138,25,False,False,False,True,False,False,False,1-25
+0c640a1e9559407b444e58de208b897c6dcfdd567e5703da203883a6d8304b11,Kati Chakrasana,Right,Right,0.759763459147506,25,True,True,False,True,False,False,False,1-25
+0c8e28a4691084cb5f1c80ab8ac6f07c27c27a5bf16d2d3363c5a5af0ec93361,Parvatasana,Right,Right,0.8127782642784681,47,True,True,False,True,False,False,False,26-50
+0cb6f63e60b941f3b227812d3555c116602b8930c69daa6d1d18634cda2874ba,Tadasana,Right,Right,0.7210456828037566,27,True,True,False,True,False,False,False,26-50
+0cf5aaae32ab1f3d6e771e03a0793393628a27f41a47d11a815579e28cf84ed9,Marjariasana,Right,Right,0.8827465789670116,91,True,True,False,True,False,False,False,76-100
+0d1623ec84bba724612d0b30d52af8abd83dfac42dcecff9863f0bb687670a34,Bhujangasana,Right,Right,0.844394132989701,49,True,True,False,True,False,False,False,26-50
+0d3dc9a33c7903dc611ad384efc1f80763b8583f1465386a28b137f7a2eb85d6,Marjariasana,Right,Wrong,0.5432617347190979,59,True,False,False,True,False,True,False,51-75
+0d524f579dcc2a161768851f42118e239489fc84008c162a782bc7eb04b20655,Marjariasana,Wrong,Wrong,0.6227049134929705,79,True,True,True,False,False,False,False,76-100
+0d59896c33490209e18baff3998354ca6882977a17380b8db1a18015ee183d73,Anantasana,Right,Right,0.7620320775227803,125,True,True,False,True,False,False,False,101-125
+0e589a6e2660057dae72a61cb656c98f309d9935480d37805c435517dd50586d,Tadasana,Wrong,Right,0.7123077701160132,27,True,False,True,False,True,False,False,26-50
+0f259f50ba312c2f0a53de9038649426e27f94426fb6c090267ab26bcfe0afe2,Parvatasana,Right,Uncertain,0.6856912725127426,77,False,False,False,True,False,False,False,76-100
+0f3de6ce51eea5c9791bd2b9e5099c43d59c9c84cd300be027da06e963836d95,Ardhakati Chakrasana,Right,Right,0.8857003975256539,61,True,True,False,True,False,False,False,51-75
+0f408b41e6c7fd4d42c3b293d5f485920b2162ab5e33800bf1e75f2ee7468477,Kati Chakrasana,Right,Right,0.9634092488296182,125,True,True,False,True,False,False,False,101-125
+0f76d83f2670aa5b23c8f3eea29ef19760bb1565ae213d7ddd6397946e48d192,Anantasana,Right,Wrong,0.6886043820455728,101,True,False,False,True,False,True,False,101-125
+0fc9fd7aaab7cde9b45a360a5b72b739d484dfcf37aaf43900027c958628c523,Parvatasana,Right,Uncertain,0.5254960294473896,39,False,False,False,True,False,False,False,26-50
+0fcd3f28e905c3ab1c481b8ea134759c223dc6bca574d37f62774381b28308a6,Ardhakati Chakrasana,Right,Right,0.8964094584414362,61,True,True,False,True,False,False,False,51-75
+0ff789078a8c31190e113b92fa6bd96f02092cee9b5e7013652e9eaa2198f940,Tadasana,Wrong,Wrong,0.9692277510064349,125,True,True,True,False,False,False,False,101-125
+109c4eef426af0354287f2f59c130a79f80d972dc4f20f207dc9ae2a7e3c2431,Parvatasana,Wrong,Wrong,0.9292273339095103,77,True,True,True,False,False,False,False,76-100
+11315f3fd5e5b4934ccc0e8e4b536a5c9d46d0804842b21bb9415a323539f8f9,Marjariasana,Wrong,Wrong,0.7472798742660969,37,True,True,True,False,False,False,False,26-50
+11b2defeb2214f36ff5c41ea48c9e7a0f8ee633c242e2a81b0c3d6eceaf906c6,Anantasana,Right,Right,0.9633892433131087,125,True,True,False,True,False,False,False,101-125
+125153eb7b8fa2822b60d8c451709dd8c8f4315cb88a5dc8b6ed72b88cb85b33,Marjariasana,Right,Uncertain,0.6508174249402188,77,False,False,False,True,False,False,False,76-100
+1277417764f59ee56c6af3decca42eab58115fc09d9faabf80ed224e66a61ca7,Parvatasana,Wrong,Wrong,0.8852731294181452,91,True,True,True,False,False,False,False,76-100
+12781825496285fee42782acd5241ccb3f24e591f5e8ea5ae2f15e329c6ce53c,Marjariasana,Wrong,Wrong,0.8189420755684337,79,True,True,True,False,False,False,False,76-100
+1360503b514ae21da47929295e0328dfb85f8f6ab13e9f4dd9df2f8089a58cab,Ardhakati Chakrasana,Wrong,Uncertain,0.5879353680718483,47,False,False,True,False,False,False,False,26-50
+141b104ace3858e61bc175c3282189800a8b4330f12b12119ef5b35d800a041f,Marjariasana,Wrong,Wrong,0.5417194484265715,91,True,True,True,False,False,False,False,76-100
+146bf306147c71c116c693f9bea0a7417ff58651654e24563ddf9a21c7db04c8,Parvatasana,Right,Uncertain,0.6533871069876553,51,False,False,False,True,False,False,False,51-75
+14921f9dff10ba056d935ee2d7896bab19f41681a7cf8acee587d4b7659e7fb4,Kati Chakrasana,Right,Right,0.840490088921295,31,True,True,False,True,False,False,False,26-50
+14b5a7ce92f5e3bf868b92546c57023ac781aa4cf679a27df298c3ebbfec13c7,Anantasana,Wrong,Uncertain,0.5576160677989979,81,False,False,True,False,False,False,False,76-100
+14ccf0aaef3e86c421fc66592c92919a4445e239e8d324a8520de05b8a390bf9,Anantasana,Right,Uncertain,0.5930756397785373,55,False,False,False,True,False,False,False,51-75
+1530b03cb8e06663d403fce5c466e46cd078dbb99d0eeb4b646fcb5e31c7b550,Parvatasana,Right,Wrong,0.7441662487663815,79,True,False,False,True,False,True,False,76-100
+1567652039b77f4a20ad3ab34930de6485a52a3f16f2790507c5f3300d8df258,Anantasana,Wrong,Uncertain,0.5170430329899387,35,False,False,True,False,False,False,False,26-50
+15a1e583a93a68e397403dc208728dcb1a652987ae647947cb5904ac531daf52,Parvatasana,Wrong,Wrong,0.5828619924912143,25,True,True,True,False,False,False,False,1-25
+15dff6cc93c6d82afb31ec9f3b2984eb728aef943d796d417ed8877a1fd849b0,Parvatasana,Right,Uncertain,0.670444175911745,33,False,False,False,True,False,False,False,26-50
+168598260d4810aaedfe9368c74dc7a5eb105ababfa911c087f5c0fe62f5b26d,Tadasana,Right,Right,0.7148222753158904,79,True,True,False,True,False,False,False,76-100
+16b30b0c5e5c4a4b0d8306326aa44eaf986a310a8f127544fc2be6286cb5dddd,Anantasana,Wrong,Wrong,0.6850918029883923,79,True,True,True,False,False,False,False,76-100
+16bdfc4552b84104ea5d19dc31e3bb820923732fd94caa58e2ad7dbebef0a729,Anantasana,Right,Wrong,0.6207692148388845,103,True,False,False,True,False,True,False,101-125
+176dd929da0958c25eb1d3b548ea0e7b8e75135b2594b8daaa8d6e2851e718f6,Parvatasana,Right,Uncertain,0.6935525164948723,25,False,False,False,True,False,False,False,1-25
+17b5f44f918e0ea9be7f4796a86b5c0238e4522089cbabd34db18485c7172767,Parvatasana,Wrong,Right,0.701373433204139,33,True,False,True,False,True,False,False,26-50
+17bf7b9404d64c33afa4cad304301799f3723eb34f970c44d9b8ddb704e959dc,Marjariasana,Right,Right,0.7906137796403151,47,True,True,False,True,False,False,False,26-50
+17d39b37e8d9812a2254f46a9ccf2feb0180983a2e9d69cee2d18b6b69df7682,Parvatasana,Right,Uncertain,0.6749785251619234,23,False,False,False,True,False,False,False,1-25
+17e3613d5a104d6839067f8ce1ccc32ed2e10f3e34693a7f2561d4e334f892da,Parvatasana,Right,Wrong,0.8439522202723017,33,True,False,False,True,False,True,False,26-50
+180f9104b59dd0f51d2420305af0bf4967b6576e7aba0f68fd5d03e95a770f53,Kati Chakrasana,Wrong,Uncertain,0.6396382886284473,61,False,False,True,False,False,False,False,51-75
+1849df8661f17827da726450e360238b4286d4f5d214796c5e01f9576486334a,Tadasana,Wrong,Uncertain,0.5728778783926284,31,False,False,True,False,False,False,False,26-50
+184bc86e75aaf1ff1291bd67a07228bae03617184a93795e18c473b34c3b604b,Anantasana,Right,Wrong,0.906345640260845,125,True,False,False,True,False,True,True,101-125
+1868344de48c4ac688d3d24508caa6dbb0ed7788766e8ca88b9ac62e7fc3cd30,Parvatasana,Right,Wrong,0.9096672731096676,81,True,False,False,True,False,True,True,76-100
+190e3d9203e1f092af88af7153c76044ea45e7209508fbea03217e7d9646ac49,Marjariasana,Wrong,Wrong,0.8992317591322763,79,True,True,True,False,False,False,False,76-100
+19d649ff77a7e97742ab496f5b3847bc7a1ec27faaaff10f9acc62fbdc70b9bb,Bhujangasana,Wrong,Wrong,0.9059112209732475,81,True,True,True,False,False,False,False,76-100
+1a67eaf90a2a2cb4ea35943f5ea9ef2b3899c3cf9ec2b1bda34f120a9f54a139,Parvatasana,Right,Right,0.9700260416056322,77,True,True,False,True,False,False,False,76-100
+1b6136080231c4a43f3dc98cca3f5a3b93682c9d742a42468ea3673b8a644dec,Parvatasana,Right,Right,0.8986890067368788,77,True,True,False,True,False,False,False,76-100
+1b8b03279046c6f1effcd12b8309653bad4bcac6b3906ed369beacc69b4ab83f,Marjariasana,Right,Uncertain,0.5644390131314365,125,False,False,False,True,False,False,False,101-125
+1bcc237e55f73278578e40b1146b16637bb7a2216df1f7c5366fdbee72294c9a,Parvatasana,Wrong,Uncertain,0.5837925455030284,35,False,False,True,False,False,False,False,26-50
+1c299f89799ff37d5ca7256259445d7c23830b31b2c1c56955111a166fed28c5,Tadasana,Right,Right,0.777785541813037,25,True,True,False,True,False,False,False,1-25
+1c67755bd085985571fa73aa2b78474574b5e100ab87641425cc873b0183a299,Ardhakati Chakrasana,Right,Right,0.7250348288253335,49,True,True,False,True,False,False,False,26-50
+1c71ceb909b5860a1c75ae8be407a9435bf6c7d9726b91284cc51bcbd7a8d170,Parvatasana,Wrong,Uncertain,0.5297785306457139,49,False,False,True,False,False,False,False,26-50
+1c8caea2d12836381493b603c8afe5db5c8ddefeba365b34dad2c815e9e104d5,Marjariasana,Wrong,Wrong,0.5218400013337313,59,True,True,True,False,False,False,False,51-75
+1c9519a8b930027032eea2b8533bae7890ec5dccc26f17144eccaeed7d017a7f,Ardhakati Chakrasana,Wrong,Wrong,0.9070672431382898,93,True,True,True,False,False,False,False,76-100
+1c96845a6f49f0766e8046b1f8da28b07a462510f43c1e5af05c73c0e4091e06,Anantasana,Wrong,Wrong,0.7250484090024834,81,True,True,True,False,False,False,False,76-100
+1cfea0ac47939c1022bd15700e8498dfe833b58ea4d517b5ed63fbe6bac72209,Parvatasana,Wrong,Uncertain,0.6582383970798704,79,False,False,True,False,False,False,False,76-100
+1d546522843e5dcfee027efda15c45c7f2e7e87ed5e662b81b9d76355b064fe6,Tadasana,Right,Uncertain,0.6576374278420231,77,False,False,False,True,False,False,False,76-100
+1d5e20c297095736e455521df71c1331ad5572e987a17003e07c1272f7310f0a,Marjariasana,Right,Right,0.9145698872816026,101,True,True,False,True,False,False,False,101-125
+1d92a9316395a3a0145afba2905e80d3d600fdbd47c3a41c9b6a94145fab8c23,Kati Chakrasana,Wrong,Wrong,0.9371343121190343,125,True,True,True,False,False,False,False,101-125
+1d96ecf24ecd645bdae7f7898966011c9ebb0dc182a9f6dfe8a388e5eb1f8eca,Parvatasana,Right,Wrong,0.798196247669925,63,True,False,False,True,False,True,False,51-75
+1dc13a0d6d02043902de6ead826d1af42d9ef95d91742fc2517f4c80ba17cf33,Parvatasana,Wrong,Wrong,0.6105359451613556,35,True,True,True,False,False,False,False,26-50
+1df1fe9c3c5806b900c3684de27bc62439a06f96b59a6085df9607c05e45d9be,Ardhakati Chakrasana,Wrong,Wrong,0.7154544473148494,33,True,True,True,False,False,False,False,26-50
+1dff7a01f2ecdbcbee4e0e2653b156d5abc863d4c9189061f754be389045cd5a,Parvatasana,Wrong,Wrong,0.8592050061509047,91,True,True,True,False,False,False,False,76-100
+1e3d934eae45850ce729612810043b8920c8ae6665ccf1796ca4e847b07cda31,Ardhakati Chakrasana,Wrong,Uncertain,0.5865085872120736,77,False,False,True,False,False,False,False,76-100
+1e42184b6d93510bc69604b01d7ffec6c66bf5cd5f8a5484ce7512e14e36c127,Marjariasana,Wrong,Wrong,0.6972068985308861,53,True,True,True,False,False,False,False,51-75
+1e5563a2d01cace616f8b5020c4425a58f678ba6bf3800c9cff396b6139c3276,Ardhakati Chakrasana,Right,Right,0.7358155346725949,43,True,True,False,True,False,False,False,26-50
+1f0f68bc113e8bb6758d756726a7f9e49c359873fd82db736e5fe9ee74716447,Ardhakati Chakrasana,Right,Right,0.8318091558461889,61,True,True,False,True,False,False,False,51-75
+1f4174312a0e270d0d1fe022a4d985d5790bd8fb05c6e604d3340fb7f67089a0,Marjariasana,Wrong,Wrong,0.664768044670699,79,True,True,True,False,False,False,False,76-100
+1fae442e7fc31d2307aaef52d70b66b2654a37b2f56181f75562fda022c5eb87,Parvatasana,Wrong,Wrong,0.6220355777728118,25,True,True,True,False,False,False,False,1-25
+1fae77d8ca9772d31e8f82202eee1783cd6dec6de101419c20ed72a8a2d1c83b,Marjariasana,Wrong,Uncertain,0.5581406461613857,79,False,False,True,False,False,False,False,76-100
+202481adb3464550f19c2052341e1b1a3fcece51f89e9b82178f453756427ace,Marjariasana,Right,Right,0.8335324415833679,81,True,True,False,True,False,False,False,76-100
+208329f3c5c4a0772488fb005dcca0bbde2f0d35bb613651ccfdb3d3844e4330,Vajrasana,Wrong,Uncertain,0.5694168111419682,45,False,False,True,False,False,False,False,26-50
+208f3c7ff43d11273265a2d09e80c283f2d99b68ba6809630485cf5945d87159,Tadasana,Right,Right,0.9400865651522193,93,True,True,False,True,False,False,False,76-100
+208ff96dfc90617d2dea7a7a89f9cab6d797301429e87831567de48e94ab4481,Kati Chakrasana,Wrong,Wrong,0.9412973591831634,125,True,True,True,False,False,False,False,101-125
+21077cee19de6bb3e895606d9baf78cdd514e3e37e360aea5ad901909a13b095,Anantasana,Right,Right,0.750811142768776,59,True,True,False,True,False,False,False,51-75
+21896097c31717f9c9041d4c1774a0dbdd61c109e309dd1f03b4759254441306,Parvatasana,Right,Right,0.7665600532045382,35,True,True,False,True,False,False,False,26-50
+218e77756ffe6de517eaa34e583a72debd4e5dec59cbc7e2a60b94ae26f6b2ff,Ardhakati Chakrasana,Wrong,Wrong,0.9047305755739014,125,True,True,True,False,False,False,False,101-125
+219a2e1d8d2238fd0a165e2482911bf82181426aee4965969ca467490fa9a57b,Bhujangasana,Right,Uncertain,0.6879901381884648,37,False,False,False,True,False,False,False,26-50
+21aac6273cbad573efa9bfa75b80cfc7bcecf7e3289a76cb8e1adee60e516810,Tadasana,Right,Right,0.7771519482198109,93,True,True,False,True,False,False,False,76-100
+2286929a3f412d6c929bd63740f2ab244bfa20d8f71bd2c93e522d63b6a63324,Parvatasana,Wrong,Wrong,0.930089102487057,91,True,True,True,False,False,False,False,76-100
+22a04c181c6f712c4dbdbe40b719f67042abfdacfcc8f3336d960dde4808535e,Marjariasana,Wrong,Uncertain,0.6857704195447906,33,False,False,True,False,False,False,False,26-50
+22bdf55e70a35ab05601f2ab0ea841cbbcb394c5ce2c1c4d280b34c114e57287,Ardhakati Chakrasana,Right,Right,0.7949772431110523,47,True,True,False,True,False,False,False,26-50
+22d3e9dee4b68742f9911369beeb4d922e29b0b5a07ee9832d8fe5b175bb012c,Parvatasana,Wrong,Right,0.7112767418208311,41,True,False,True,False,True,False,False,26-50
+2341fcda75bcc87476b920116ce21cfe00e78e9de654a9322665fb3ad73da9d5,Kati Chakrasana,Wrong,Wrong,0.5953086986694344,37,True,True,True,False,False,False,False,26-50
+234dcb6c6b8bd37dbc0850337c1bcec298489ea16afa7823df40332d1e6ab094,Bhujangasana,Right,Uncertain,0.6240172507814108,55,False,False,False,True,False,False,False,51-75
+238dfeec68cb5e2bece1a766b4d193bfc4eb81a1726628ba79423ce1b33898c0,Bhujangasana,Wrong,Uncertain,0.6051499475737561,91,False,False,True,False,False,False,False,76-100
+23d9273f812d80fca18bca4f9813377fb87d51ef5874717202aa933feeb1c736,Parvatasana,Wrong,Wrong,0.9785212163087671,77,True,True,True,False,False,False,False,76-100
+243a268829dc8eb1b2dc76067b457ed73a70a5341ddf9f02db2953fa56748e0b,Marjariasana,Right,Wrong,0.5939901526916119,67,True,False,False,True,False,True,False,51-75
+24c7c5b1e8ed583de0c4d175504d48c42086102c11eeab0911b2abbb2ae92a36,Marjariasana,Right,Wrong,0.5732187996225944,63,True,False,False,True,False,True,False,51-75
+2519c2fe5e0ab391bb868586fc66cb8a82765d9d307855be2e850977ad679749,Parvatasana,Wrong,Uncertain,0.5599440995686452,39,False,False,True,False,False,False,False,26-50
+25353d22082748009c8dd73354d8c7ce5fe82bef7e450b705b9663f53808ea2a,Kati Chakrasana,Right,Wrong,0.7249071630662851,93,True,False,False,True,False,True,False,76-100
+25a57a220c35eb3f84dc5241c951f53c4f9a433ada4cd8866091200cf4aa4c62,Marjariasana,Wrong,Wrong,0.7845187518275195,53,True,True,True,False,False,False,False,51-75
+25bc53616345902ebad2762e77a04d6fe15596e21572f0413430b1a4cd1e419f,Tadasana,Right,Uncertain,0.5358295962282392,47,False,False,False,True,False,False,False,26-50
+25d438c19378a8eafdea64f8ada826fad36637654170fc618fc0a77afd9e1ff7,Bhujangasana,Right,Right,0.859641448385161,49,True,True,False,True,False,False,False,26-50
+261aacdfe59aa1d5cfa59ac863e7eb79104f4c2617c4180d24c95474b4defb75,Tadasana,Right,Uncertain,0.677684820769503,25,False,False,False,True,False,False,False,1-25
+2689dfd756a9fd3f73f4d4307f8748a46f0434725c8e7e26b6dc4e083fc5dc8d,Kati Chakrasana,Right,Wrong,0.7621014664922325,45,True,False,False,True,False,True,False,26-50
+26ca2136f21c9069b2c594e3402e35903517f82c55c7a370bae0635cf2222ed3,Parvatasana,Wrong,Wrong,0.5825248760558769,77,True,True,True,False,False,False,False,76-100
+278777ff1233c8a521a84daa8673988852d51ea55758d4859c309a608f9cf90e,Tadasana,Right,Wrong,0.600368010188962,37,True,False,False,True,False,True,False,26-50
+2799afcaec1f4fa88e5d8fdb4b8e33155297a4e80a66166139cb608997d54f0f,Parvatasana,Wrong,Right,0.7123655003184197,61,True,False,True,False,True,False,False,51-75
+27d29361118807f22966725eb8100e27d3b4df481c9cf6c4ceefa60af889fe79,Marjariasana,Right,Uncertain,0.5304459757843518,59,False,False,False,True,False,False,False,51-75
+2810cbe0f1d388003b4162bc38ade92239e07dce9e6b8c57bdf0033b7897e85e,Marjariasana,Right,Wrong,0.724575873990006,101,True,False,False,True,False,True,False,101-125
+2838735c9342aa9248557c0595576fcbb685c31a34da3481dbdec19d15f29fb5,Kati Chakrasana,Wrong,Wrong,0.8332379906337005,91,True,True,True,False,False,False,False,76-100
+283c1cc470830cc699662bf9b7daf12b638bb17f2f187fe576763b13967e3965,Bhujangasana,Wrong,Wrong,0.7701862790660421,43,True,True,True,False,False,False,False,26-50
+283fbb11d91398eb235dffcee8e80a966db555582bb283b3ab4b4214bd864d94,Bhujangasana,Wrong,Right,0.7848875896498002,25,True,False,True,False,True,False,False,1-25
+285d7d3d1b31c4899c57a6311161b4a39c3291e7c01d6fe7ac36e4bc6cb074cb,Bhujangasana,Right,Right,0.9250538497713849,69,True,True,False,True,False,False,False,51-75
+2888af2bfe31ae398b2732c685382cc76f5ffbd0e0cc80d3bca8edc526824186,Parvatasana,Wrong,Uncertain,0.696142431269344,23,False,False,True,False,False,False,False,1-25
+28e5ce294b7c0b9c53ee96853a4e816fde7b988d6ef5a63d1ca025cc8d2ee899,Tadasana,Right,Wrong,0.7451233059404516,33,True,False,False,True,False,True,False,26-50
+29174a3bf79ceec86d54f37add0880110d143d11f311a3c459ff6357d08fc20d,Kati Chakrasana,Right,Right,0.7796812540447764,77,True,True,False,True,False,False,False,76-100
+295aae1a30152ebc5ca4b3ea556fa11354bc1c842c75cba1266b0bd6c8834c92,Parvatasana,Right,Right,0.8405565304545543,59,True,True,False,True,False,False,False,51-75
+2979c7fa9d5f37b9b6f7a3cac1c125ffcb4169e8496922237a3e9ce05105c77c,Bhujangasana,Wrong,Wrong,0.5393345653964415,81,True,True,True,False,False,False,False,76-100
+29fee5ba7f449e36c341e08b9a19839ea1c8e49fbd46db89582dc383292fad13,Anantasana,Wrong,Wrong,0.9099899033326919,91,True,True,True,False,False,False,False,76-100
+2a328a054c1b7d4b8f56b8c0fe7b824bedf718a7a439aa771e18573cbccbba7c,Parvatasana,Wrong,Wrong,0.7085683373197809,75,True,True,True,False,False,False,False,51-75
+2a4689dad117bff8629798ea0bcd5420ce9b554e9144a252efb397867d658e69,Parvatasana,Wrong,Uncertain,0.5038690925587055,79,False,False,True,False,False,False,False,76-100
+2bb617bb5e7a528845449d0fe0a7cba135e1a0d4d41f618a55ec041d27ecc324,Marjariasana,Right,Right,0.7809207430820813,59,True,True,False,True,False,False,False,51-75
+2bf28e959621391953eb072c96ea8a85de666d49e360044d985892abd4276db4,Marjariasana,Right,Wrong,0.6465898847874495,79,True,False,False,True,False,True,False,76-100
+2c7f1d0ff1186cb1be7765ad8e43aa5a39c032ca9c31cb2b93de33f3a64e4b6f,Marjariasana,Wrong,Wrong,0.7036810533247431,101,True,True,True,False,False,False,False,101-125
+2d179dc0f70c370721d40238d7468090f667f3df6cc80b151c509ddadf2dc44f,Tadasana,Wrong,Right,0.7079007617351438,27,True,False,True,False,True,False,False,26-50
+2d1ab05b0ef9a4b32f58cd313382ee542a250c786e22e6ff89be096662b668ec,Parvatasana,Wrong,Right,0.721304877341099,77,True,False,True,False,True,False,False,76-100
+2d27fec85f3bd5997b6bcbbbf7ac4a85acd097028ef2eb6467788f3544c0eafd,Ardhakati Chakrasana,Right,Right,0.8563126052383541,59,True,True,False,True,False,False,False,51-75
+2d360326991a4598a5cfc61cd087cd1aad6c7396a3628a6b44241646f43f3390,Anantasana,Right,Right,0.8679944216746848,101,True,True,False,True,False,False,False,101-125
+2dba69ed50a55813643953b96f22a7b538258768f9caf3c94591ae66fa3fd191,Tadasana,Right,Wrong,0.5614207688641768,25,True,False,False,True,False,True,False,1-25
+2dbd1b021c2578cb2fb2daa889ba925707fd01c4523a8f4f2b3c6316b2b499e2,Ardhakati Chakrasana,Wrong,Wrong,0.9439895549433444,125,True,True,True,False,False,False,False,101-125
+2dc5339ebf41edea5902f39d25f7f68f502d2bce4a5bdf9f1c0cdd13c8220feb,Parvatasana,Wrong,Wrong,0.81049247847624,77,True,True,True,False,False,False,False,76-100
+2ddd6e71288623af7a6ac3ab5fe65ae7711398d0a154be2e884da53c3e92c0b8,Ardhakati Chakrasana,Wrong,Wrong,0.5856514790299631,59,True,True,True,False,False,False,False,51-75
+2e1a8e19eb428198609d0bb71f605d68a8be5551d4abec329fa176c50efc19a2,Bhujangasana,Right,Right,0.827326041753444,81,True,True,False,True,False,False,False,76-100
+2e4566734890af5f067060f57030c94a1ba2394ed92ecd5c248db9b9389b9a63,Parvatasana,Wrong,Wrong,0.9859972845551055,77,True,True,True,False,False,False,False,76-100
+2e5504ba6f344f90cc142cffbbb1cea0badedab1b3b2fed041f98517a56e8a0a,Ardhakati Chakrasana,Right,Right,0.7835407331533188,59,True,True,False,True,False,False,False,51-75
+2e67f46b2dd6aaf5f426b88f48ed5e5c8f14a6283ed800acf677b1563c354bb3,Bhujangasana,Right,Right,0.840228801413203,45,True,True,False,True,False,False,False,26-50
+2f442b5f2a7a60607e50013d35484ad485218343d196edcc0eac993ffe79fc10,Parvatasana,Right,Right,0.9054346263128086,77,True,True,False,True,False,False,False,76-100
+2f9207453639dc762a9a1eda291c3f5631ff724f1a74af210cd8f0237efe4d6f,Parvatasana,Right,Right,0.8012235563974194,69,True,True,False,True,False,False,False,51-75
+2fb36a93f17322b8e8a1989f8210d59e8f71f545cc53780d47e89f8ffd2a1480,Parvatasana,Wrong,Wrong,0.6298340513611349,51,True,True,True,False,False,False,False,51-75
+2fdee9b9dbc3d9e3e8bc08b6778d7995cd63d45093a886f5bdc8458295645c41,Marjariasana,Right,Wrong,0.7203636208597516,79,True,False,False,True,False,True,False,76-100
+30415e04b28ed0ccb6873b96e85368b831ec07e6418fb563c6cdcac529dcbed5,Marjariasana,Right,Right,0.7620156511667879,61,True,True,False,True,False,False,False,51-75
+3096510140f46f5fa08e09b0c00c7a48ebbee4f3ddf3cb751edccaa8df02a9ce,Bhujangasana,Right,Right,0.896753605953323,81,True,True,False,True,False,False,False,76-100
+311dc78e0f2bb7b531c37f57027a669eeafbe5e88e550cd66e07c8dd6abd3595,Marjariasana,Right,Uncertain,0.6809694060735804,61,False,False,False,True,False,False,False,51-75
+312d1ef8176067aa47ef560295d697ada1cba80a7af533dea9398034c3ca6c8f,Vajrasana,Right,Uncertain,0.6255448498556716,125,False,False,False,True,False,False,False,101-125
+3165883adfee055b73986f3c1f3fb08481ea4fd567920612e5cbe7e0a63888be,Tadasana,Wrong,Uncertain,0.6374267602543543,31,False,False,True,False,False,False,False,26-50
+31756980bb5787d51b299f17d3fb108f2b9af35efde6326046c3939e29100bc4,Kati Chakrasana,Right,Wrong,0.5986651816215495,71,True,False,False,True,False,True,False,51-75
+31859686f9344cd9ac0524e02660569b3ba82d8f5a4babda0cb40ac8c32053e3,Parvatasana,Right,Uncertain,0.5575774048966562,27,False,False,False,True,False,False,False,26-50
+31abc7cc7f0a7868b16d0d481a9efb189d7861a8433f77250185373bbd0b47d8,Parvatasana,Right,Wrong,0.6963689585367142,59,True,False,False,True,False,True,False,51-75
+31caacb58e3d2de04a616d92ef1dd205112e530336fa8cf5aeb9969463fa5110,Anantasana,Wrong,Uncertain,0.5136300451965423,125,False,False,True,False,False,False,False,101-125
+3232ec531ca187a4c028aee7becfb9c3c181db079bf87454193e60baf3e7385a,Kati Chakrasana,Wrong,Wrong,0.9325129364333963,125,True,True,True,False,False,False,False,101-125
+3255ab94bcfb3e9422824c976efb02abc340f3e511f7d38c9902b7109a69ab40,Tadasana,Right,Uncertain,0.5932808399281171,25,False,False,False,True,False,False,False,1-25
+32aaa091afe26d8c3d9f3875011749b5d70d8f5a9d14bb7c54785b826c2da7e6,Bhujangasana,Right,Right,0.9008502222671215,81,True,True,False,True,False,False,False,76-100
+35cabf3d09fbb6a5da08178021f287b904f56d3754a3e897fe8f104ccda788d8,Parvatasana,Wrong,Uncertain,0.5798394144636038,43,False,False,True,False,False,False,False,26-50
+365805a664e73528d0beb61255783b34f75f2622012c991bcfcd6afba6f5e848,Parvatasana,Wrong,Right,0.7738954723154117,89,True,False,True,False,True,False,False,76-100
+3685ab40a3efe611e46105ec9b3ecab8843ba94cd4042793b6809ed47dd10668,Bhujangasana,Right,Right,0.7291461663632149,81,True,True,False,True,False,False,False,76-100
+36e29dcf869f589aaac3811b4dcd4fae4372cebc9a8ef7001e802006416e6e4e,Ardhakati Chakrasana,Right,Uncertain,0.5790406098696967,43,False,False,False,True,False,False,False,26-50
+36e871732d6a7665602827d5e488d83b8fa18719f823e3de07226cde6e77196e,Kati Chakrasana,Right,Right,0.8555885370381427,33,True,True,False,True,False,False,False,26-50
+37017b5314b97e229f1dbe4769ad84ca73e73a91e9c7ff64a244135db32f4e54,Ardhakati Chakrasana,Right,Uncertain,0.6906330145528932,69,False,False,False,True,False,False,False,51-75
+37049f63afacc3a8fed73ccb48b5108705f690c15f3c63ba5dab123a147c8d59,Tadasana,Right,Right,0.9528937754796993,125,True,True,False,True,False,False,False,101-125
+376a435718c237490212c86b717d629dab99c1444e733c261eb608f4ce64522c,Parvatasana,Right,Right,0.8919336776163598,41,True,True,False,True,False,False,False,26-50
+37d6c3d005df8701cacda4ba5f6a5038a36b8158f1c7b18a536fe59703b640bf,Bhujangasana,Right,Uncertain,0.6217526247163048,49,False,False,False,True,False,False,False,26-50
+3892a0271297617aa6880d5cd364c0f8098fe441485a01687dd1da28d85c731e,Bhujangasana,Wrong,Wrong,0.8463644773033013,79,True,True,True,False,False,False,False,76-100
+38f94d2dbdb767257b6539f9f0642bebf0416d816f301c92a7dedc7120ec47d7,Bhujangasana,Wrong,Wrong,0.8722427503502436,81,True,True,True,False,False,False,False,76-100
+394d266b3a430ece9f6e185414dff07826b6d78abf295319303ec06e688fe328,Vajrasana,Right,Uncertain,0.6758259699179798,77,False,False,False,True,False,False,False,76-100
+397ddf5688c70daf2550168a3eb64e2f50c7fa18ae496a5f852b8f8543d6a1ae,Parvatasana,Wrong,Uncertain,0.5434962617569803,59,False,False,True,False,False,False,False,51-75
+39b4559522a5057c3784cf70f013d4cedb3d91fd657cbbe5657be2d99cc26710,Ardhakati Chakrasana,Right,Uncertain,0.6327201846614137,33,False,False,False,True,False,False,False,26-50
+39ed56da987a583ccd15ad2dffe98b755f6b5fe98119c11adfac8ff113be802b,Anantasana,Wrong,Wrong,0.5751511022486218,101,True,True,True,False,False,False,False,101-125
+3a58e53f0cea95bfbbc09b97fb5ab3e4b596ff6f73bf7d0a36d9f022fcf6faa4,Anantasana,Wrong,Wrong,0.6318185621553171,91,True,True,True,False,False,False,False,76-100
+3a795f8ddeb6694e75c4929b356a9a20cce70f63b11caa7a4b7beb849807fc7b,Anantasana,Right,Right,0.8746405020869787,103,True,True,False,True,False,False,False,101-125
+3a816de0336be32ec3ffc68d5a44f7f867d3363a811254d60aa087a4852b3429,Marjariasana,Wrong,Wrong,0.8175267702107399,81,True,True,True,False,False,False,False,76-100
+3b285f5abba998c76d103423a574717c21b044f3af3540544e548210ad90cad0,Parvatasana,Right,Uncertain,0.5546343817171577,59,False,False,False,True,False,False,False,51-75
+3b4be6b4c2e175d4b6bb2ba7e2910f92e522b3876913ee4be37fa7298640fcb4,Ardhakati Chakrasana,Wrong,Uncertain,0.5405133194065491,45,False,False,True,False,False,False,False,26-50
+3b57b0af97096a887dd4ff054d51749c9347dc40fc987cb9929cce8543146bf2,Kati Chakrasana,Right,Wrong,0.7659753573997122,125,True,False,False,True,False,True,False,101-125
+3bbec344afdbf37716bc3a288ce196765e6af25a207a27c4cf32bad0cd706085,Parvatasana,Wrong,Wrong,0.8151648556319823,27,True,True,True,False,False,False,False,26-50
+3bd7567999a74e60bf0ee13f4af1d44b3523a76bbe03a3ced1b04533c7fb8611,Bhujangasana,Wrong,Wrong,0.9132341062750958,93,True,True,True,False,False,False,False,76-100
+3c3702e2620c28ed822957ad103658fe71cf3f888d0318a350564ab0f699e74b,Anantasana,Right,Uncertain,0.6813461066880004,103,False,False,False,True,False,False,False,101-125
+3cbbecc231d5150303e8137431482677e825531c243652e42177aadd34fb5db1,Kati Chakrasana,Wrong,Wrong,0.5581789758858506,125,True,True,True,False,False,False,False,101-125
+3d2195c6fd63a77122fb897086f24a34db0a92c6db43e505ecf5ce80f7cebb17,Parvatasana,Wrong,Wrong,0.5137977350479194,25,True,True,True,False,False,False,False,1-25
+3d3c932f26f75bd750f586049bc110a6c9fd2e87afd9f6b04f30b20c96e6bdd8,Marjariasana,Right,Wrong,0.5072285846016614,91,True,False,False,True,False,True,False,76-100
+3e9b20259b0777431f729922106ecc18d09236f0bd31f7a60282012dba89bfc9,Anantasana,Wrong,Wrong,0.9451699615452394,125,True,True,True,False,False,False,False,101-125
+3eb8f05cd0dd219e0749978a2fc016bcdc73c9323cd86ed467728914c23c2f5e,Kati Chakrasana,Right,Uncertain,0.6164669090554415,91,False,False,False,True,False,False,False,76-100
+3ecc44e8383af93a2e65d4f4e2b533242d4e0a6f92597938f54e9bd0869ca09b,Marjariasana,Right,Right,0.8536680565188196,45,True,True,False,True,False,False,False,26-50
+3ed1b196a99d3b84543801ae62ae933920a87e55ee08ae70946b6dbae467119b,Parvatasana,Right,Wrong,0.8175437206127757,67,True,False,False,True,False,True,False,51-75
+3edf7da744f471c66f7e731b4599e1e113ef1dc8993f8e33e4b63ea2e5f1f5d5,Tadasana,Right,Wrong,0.5020500888709186,61,True,False,False,True,False,True,False,51-75
+3efa9b5be9ee4bad917d60aa0dfb582c2586fff2b1879644e561bbe7e1178a98,Ardhakati Chakrasana,Right,Uncertain,0.5467741412018563,33,False,False,False,True,False,False,False,26-50
+3f130667deb56a2f89cbd13f3040f107cf2c5d75cab9a3416a12672b99b31351,Tadasana,Right,Right,0.7324517234850925,37,True,True,False,True,False,False,False,26-50
+3f136d899208b5e29ab28c2fbf9fdbb981700dc3afb113b9c8ac9eb569037790,Parvatasana,Wrong,Wrong,0.8079419418640941,91,True,True,True,False,False,False,False,76-100
+3f1389d6649bff23c4ec284797174510dbcdefb9fd466800aecaee7a4df9c781,Tadasana,Wrong,Right,0.7634568469772426,37,True,False,True,False,True,False,False,26-50
+3f1b1e8fbaf20376a02a7462f48feba4172731fe9eb3c1496708325184fb9df0,Parvatasana,Right,Right,0.7366147351395963,27,True,True,False,True,False,False,False,26-50
+4002db996249d9fe964d073e5586a7796d5481014457106f3841f03e2a5dd6d3,Ardhakati Chakrasana,Wrong,Uncertain,0.5224590738785173,77,False,False,True,False,False,False,False,76-100
+401d2887df28b34b08f841ccf6bdc455005f4af09ae3337ca4de1806b406e255,Vajrasana,Right,Uncertain,0.6211209490204779,63,False,False,False,True,False,False,False,51-75
+40839bb1099900eca00d4aff58b5251c06ac9a87003b3d08e1e75b81ecb50089,Kati Chakrasana,Wrong,Wrong,0.70589336229592,91,True,True,True,False,False,False,False,76-100
+40a01eb5a565bb069e59521315d16f7a1eda3f9b849225dfc271b68a7081db71,Parvatasana,Right,Wrong,0.7271915053032324,33,True,False,False,True,False,True,False,26-50
+40c73c83a43697e39b751625dab82800d0f4a778591ac457df5317d351dd67b9,Marjariasana,Right,Right,0.8021653233986135,77,True,True,False,True,False,False,False,76-100
+40fa1f2fbcce2b38644a85d1bf82d013b90c709f055f822347263242c9b0b293,Tadasana,Wrong,Uncertain,0.5298797970086979,71,False,False,True,False,False,False,False,51-75
+40fabb9f9743599c9b408443ed0efc80e2477259e59fb1c1a6053532a4f7b1ce,Parvatasana,Wrong,Right,0.7304363562572849,45,True,False,True,False,True,False,False,26-50
+411743545d97805aad485de6f68736f0130ec278e98155b1bcd3e9a7b8cda6e9,Ardhakati Chakrasana,Wrong,Wrong,0.8171394053988705,125,True,True,True,False,False,False,False,101-125
+411c54138953468a3fcb7a6af1ad8b17f003622bf4edd1c55bb2c13150c91714,Anantasana,Right,Right,0.8920987207493156,103,True,True,False,True,False,False,False,101-125
+418c6249303fca15b55d3f5ab4cd716154b28ea5d679f70c5b55b8cb9a118122,Tadasana,Wrong,Wrong,0.9447100843013604,77,True,True,True,False,False,False,False,76-100
+426e0a1ad57a36868a14f95e35d5c61c1e0c2f61c2d285d773f9ba1638461792,Bhujangasana,Right,Right,0.7387458092873639,35,True,True,False,True,False,False,False,26-50
+435bb52e3b6f853ab6342f012691af1478ddbc9ee1ccc88852e991fe6570b3e1,Bhujangasana,Right,Right,0.9053549979872787,75,True,True,False,True,False,False,False,51-75
+43ba480ebf6fb857d1ff73b8be97b45c32608469d8325a7c45d4b3dd536e14a3,Parvatasana,Wrong,Wrong,0.640039056008761,59,True,True,True,False,False,False,False,51-75
+43c7bcf19fabff201531c5e1852f734128bc0508cb49a814f9581a7eb48e91a2,Marjariasana,Right,Right,0.8543217163114857,81,True,True,False,True,False,False,False,76-100
+43e0c41f0da36884609a017ab60f985f78df665a9c2a712de3568359684a3998,Marjariasana,Right,Right,0.7557980456557772,59,True,True,False,True,False,False,False,51-75
+440f14a188a7901f29ccf4cd2c01a0e55c1244459399b4b4db2a6786b51c9648,Ardhakati Chakrasana,Wrong,Wrong,0.9620553946048156,125,True,True,True,False,False,False,False,101-125
+45366adf17dafbf7ed48ed135cd0cd2d212797106f70fe0f78f31b2a6e7aa99a,Bhujangasana,Wrong,Uncertain,0.6041468065200782,43,False,False,True,False,False,False,False,26-50
+4550c41102832ead68fa5cf5250e0f1fd3ddf0303ff521344da2f96d21c08aeb,Parvatasana,Right,Wrong,0.7912755174262214,79,True,False,False,True,False,True,False,76-100
+45675853c93328913e3e5f537b496fc63483531a9b8afabc2c518369635906a3,Tadasana,Right,Uncertain,0.6331284886941241,25,False,False,False,True,False,False,False,1-25
+45947dd6b50ae2f7461abd9891311fceb7d32c3e3e1c420e6faf7e64dde22ccc,Anantasana,Wrong,Uncertain,0.6807570542596831,23,False,False,True,False,False,False,False,1-25
+460480a939bab306fcccf4dcfbc0811fbd6a0265914467a9e896b6b49a6f4183,Bhujangasana,Wrong,Wrong,0.9002217731972388,55,True,True,True,False,False,False,False,51-75
+46118aa4fdc219c32f3914e181ab47281104eaae8f9aa9bb9d08214ca14d606a,Marjariasana,Wrong,Wrong,0.6239130623989377,53,True,True,True,False,False,False,False,51-75
+4652bbaedaf3f36e64069669aafe7c9d86be0b2114ee2a1f478eeec43f6a9aa9,Parvatasana,Wrong,Right,0.7630258648171862,53,True,False,True,False,True,False,False,51-75
+469d64def1e935baae44dfc87130a953764a66273cf4605583cb2ef015304405,Parvatasana,Wrong,Wrong,0.6358626961698257,47,True,True,True,False,False,False,False,26-50
+46ad90584452544d0dcb851f496e7272b21532e6fa3bdca41bb1e8396cdefdc7,Marjariasana,Wrong,Wrong,0.6717308773122708,53,True,True,True,False,False,False,False,51-75
+46afa5922be997604defa01bc10b0e8682b38d1d370ee4551a6eb85ef3b7cd5b,Ardhakati Chakrasana,Right,Right,0.7240030520482214,61,True,True,False,True,False,False,False,51-75
+47af0bf9860eb8aa173c6b5d172becbe19bc88acd0f54fba804ea6aa5dfa2c3f,Marjariasana,Right,Right,0.7725393086197312,45,True,True,False,True,False,False,False,26-50
+48067b0979b4bf542dc23c4dbb61a86ed67fd456d3148504fd5342e4d6048ab1,Parvatasana,Wrong,Uncertain,0.6371621127795398,25,False,False,True,False,False,False,False,1-25
+48a2098af6a9d9d6b41771d80d938c7e5fc2c4e720a5ff18c9742bdaf9b62e08,Tadasana,Right,Uncertain,0.574387273513214,53,False,False,False,True,False,False,False,51-75
+491a06210db77a7a4c29ece3aa78e1c73785394b67ad4932dc09ea701c8e50e3,Bhujangasana,Wrong,Right,0.7487279654874963,27,True,False,True,False,True,False,False,26-50
+49634ffd9db3352d48b67044614849d6a54128a675d1b661fdf15962e7675616,Ardhakati Chakrasana,Right,Right,0.9353307375068185,77,True,True,False,True,False,False,False,76-100
+497d0486d17925c9304dbd69be83a44d0cdf177e8826435a2ed6b3f1ce95e9f4,Anantasana,Right,Uncertain,0.6600352515040319,125,False,False,False,True,False,False,False,101-125
+497f9d1413a7f762df6add397d5bad32f0673f15a4c1f361e33777ff1b4d0976,Parvatasana,Right,Uncertain,0.6467990862950997,27,False,False,False,True,False,False,False,26-50
+4987ee2879e8cb7e28df9886c4567301debbe88e7bf5f3bdfe5b7f3ae72e82b2,Tadasana,Wrong,Wrong,0.7677187702050711,49,True,True,True,False,False,False,False,26-50
+498d4734ae452b2e70b4fb9cf4bc69dc97859630556805fc6c49637212b4f830,Parvatasana,Right,Wrong,0.5230376139004947,45,True,False,False,True,False,True,False,26-50
+49fda4ab78ae1a8550f3f456e91968c6dd8a752ba931a0298da29e346fdf3c8a,Parvatasana,Wrong,Wrong,0.9143007833799771,53,True,True,True,False,False,False,False,51-75
+4a0f8d63597ee93770ecb2fe8d144fe10c487be94e75b7c0ea632d6b30cca044,Parvatasana,Wrong,Uncertain,0.6326200340744694,53,False,False,True,False,False,False,False,51-75
+4aa1efae6fbf53477d5fa5f801c00505bd7fc697690a509a119473d35327ea4f,Parvatasana,Right,Uncertain,0.5054508830013501,45,False,False,False,True,False,False,False,26-50
+4ab0c017ad535170f7517cc9cd86d62cbbde7ecc6b69a9caae308b09d7c25cd7,Marjariasana,Wrong,Wrong,0.7748274055973906,85,True,True,True,False,False,False,False,76-100
+4ae2f60a260dc46dbf5d4559e1655add0bbb17f4eebacc50907ca06535d58dd4,Parvatasana,Wrong,Wrong,0.7362191217613747,91,True,True,True,False,False,False,False,76-100
+4b104083cf46f643e1cd29b87c5640a18f2516ef25f9621e14fae68b68d817dc,Parvatasana,Wrong,Wrong,0.52309239223881,49,True,True,True,False,False,False,False,26-50
+4b2784111127326276261aa70bde7bdfa16b834bd7eaea0d80c86998f1c5417f,Parvatasana,Right,Uncertain,0.6602644682641982,41,False,False,False,True,False,False,False,26-50
+4b3533bf222fabf8d3225eb39ca22bc854e8a5daf9b6afc21293283489d1166f,Ardhakati Chakrasana,Wrong,Wrong,0.9567357554544638,125,True,True,True,False,False,False,False,101-125
+4b5d20598532a680ad0e8d95b34eb19eb77892b7338354898db777ab445ebb60,Parvatasana,Wrong,Uncertain,0.5828788759036961,81,False,False,True,False,False,False,False,76-100
+4bbeaac9806744a2c0fd86394fbe32a8a0d1dc471a7bca7ffb70654508b82233,Bhujangasana,Right,Right,0.7631948572061431,45,True,True,False,True,False,False,False,26-50
+4be6271855be0673030c4be5a75a98c46ed17de516e5484ac7fd5f246444e02d,Marjariasana,Right,Right,0.8339888101811005,53,True,True,False,True,False,False,False,51-75
+4c087d15128739022221c182664e35c2777497f5a046a754d5ab345b79182a8b,Tadasana,Right,Uncertain,0.5427323872021959,43,False,False,False,True,False,False,False,26-50
+4c3f350c5942b7fbdfc9f9d26fe25e30295beef9f82470ec07b60d09e201695b,Bhujangasana,Wrong,Wrong,0.8582223912006309,79,True,True,True,False,False,False,False,76-100
+4c4332f021b362b4521b12659a2fd710e4e1f22b6961a0d7a031514141d07bdc,Parvatasana,Right,Wrong,0.5494707197433303,77,True,False,False,True,False,True,False,76-100
+4d1533467fcd2e063d3796470077bc2b78367d442681ff3ad121a88ce18281e0,Kati Chakrasana,Right,Wrong,0.7554090969079695,125,True,False,False,True,False,True,False,101-125
+4d548f1470b113ec08ab8c75bf167dccc0364f1070d667831f7d5f3c5dd379d6,Marjariasana,Wrong,Wrong,0.8549929562414544,69,True,True,True,False,False,False,False,51-75
+4d5559b11ec3fa6d46679dc82b32ca81fe71c06fbe9c9e340fa2f3fc8448b6e7,Parvatasana,Right,Uncertain,0.5892763706156655,25,False,False,False,True,False,False,False,1-25
+4df2ef226a0eb24a7bd63549f546768e731695468f0582ac8cf1403bc48d5efa,Marjariasana,Right,Right,0.8179898644108026,101,True,True,False,True,False,False,False,101-125
+4e1589af809fbe5c83c22c3c30517d6ba9456361cc86ac6211c6d4252ecff5c1,Parvatasana,Wrong,Wrong,0.9044390478844996,77,True,True,True,False,False,False,False,76-100
+4eb789a372aa9ef86119506e858c3ec707199027ecc85156ca4c59f24c148968,Kati Chakrasana,Wrong,Wrong,0.9201429264054298,125,True,True,True,False,False,False,False,101-125
+4ec0a8a734bb66211ef3921c996050c8b42b528eb597487cbec8d0ce6c311c3e,Bhujangasana,Wrong,Wrong,0.8884849593155144,79,True,True,True,False,False,False,False,76-100
+4ec87ede0ccfada0fec03600da2d04862c44c3cabfb0e8840219e78da1ddd107,Marjariasana,Wrong,Wrong,0.5149267762295155,47,True,True,True,False,False,False,False,26-50
+4f7b6aadb9b3f95c1c57565b7fe153695e597ffa4ecf88a2ced91f14f8423a21,Kati Chakrasana,Wrong,Wrong,0.9531605617520285,125,True,True,True,False,False,False,False,101-125
+4f86664a5fe972a2ad9e8adee0afe8990ab17e73360a30907f070d7d1c0c6c8a,Tadasana,Wrong,Wrong,0.8529046512425039,49,True,True,True,False,False,False,False,26-50
+4fa4f68764bb3eee142a9ae21af3ff70edd8bf8d03cd0016a90fd404b2ab68ca,Marjariasana,Wrong,Wrong,0.9568007194351927,125,True,True,True,False,False,False,False,101-125
+4fc5b23870f9d8da05e92e0072280a15b57d45487aa91d5b3f309a53357868ed,Marjariasana,Right,Right,0.8839830828751278,77,True,True,False,True,False,False,False,76-100
+5029922dfb23dd456189b84bceab31beb449ee7043ce7c2d1640c25491d1a4b0,Marjariasana,Wrong,Wrong,0.8559287084943842,59,True,True,True,False,False,False,False,51-75
+506a1b71cb3c6631c65306455b8659c008ce644b2f20c13d9450ac06847beb66,Parvatasana,Wrong,Uncertain,0.6213723352866396,23,False,False,True,False,False,False,False,1-25
+506ae176d84662cf453013852051ccfb7cd405a43142a0a24c02821e4a4b0551,Anantasana,Wrong,Right,0.7160368571378001,91,True,False,True,False,True,False,False,76-100
+5092fed15c6441fb07ece2bdeb09b946d5f4c916d2f68dca1f0f279829d8de56,Marjariasana,Wrong,Wrong,0.9510916936681085,91,True,True,True,False,False,False,False,76-100
+50abbdb70396792753e3379977d9e3b27f2bb812e061be1fe4e2013e9bcdd3e0,Anantasana,Right,Right,0.7333583296524546,41,True,True,False,True,False,False,False,26-50
+50ba5829a1291456b56ec381bb9b222f5dae8415d9486e824623dd65d1376361,Parvatasana,Wrong,Uncertain,0.6438239490454307,37,False,False,True,False,False,False,False,26-50
+515b0b0aa83812140f5a3d591a27ed99044547a1649943bce2cac17e92ab8896,Kati Chakrasana,Wrong,Wrong,0.7464326546665884,125,True,True,True,False,False,False,False,101-125
+51db5011597dc3ffcbbfff7dda3da641c7ce5dd6e1fe62fc2095c7af7ca4d92f,Marjariasana,Wrong,Uncertain,0.5197573502586169,91,False,False,True,False,False,False,False,76-100
+51f47cb89bff56c1ff1bb1e5a514dde09049501ef0370385f23e916b04d5135a,Parvatasana,Wrong,Wrong,0.6265292929784833,47,True,True,True,False,False,False,False,26-50
+520ad5b2b9762e32f3bf623e849f0c8c67db5b4253538bb48f27e545a0f46c91,Parvatasana,Wrong,Wrong,0.9736165982073098,125,True,True,True,False,False,False,False,101-125
+522b640e1a5bc9465fbb7cc70bec441d49e3f9f3121d9e6c8333664b00411bc1,Parvatasana,Wrong,Uncertain,0.5164823450171339,35,False,False,True,False,False,False,False,26-50
+523e1b5727dd3801e436694dd91e1eeec986f15906e06b4c58436fe2e845386e,Kati Chakrasana,Wrong,Right,0.7354698686772511,125,True,False,True,False,True,False,False,101-125
+52de30def7de907b06af10182f5b50e47ad616e5abd075d1ebbfb4f958e9918b,Bhujangasana,Right,Right,0.8739481683689592,91,True,True,False,True,False,False,False,76-100
+5301a14d3aa5c12f9f58de0434e6a81e9699558bcfaa5091207e84d724c52620,Tadasana,Right,Uncertain,0.6048910501225986,27,False,False,False,True,False,False,False,26-50
+5325288cfac06c862cdd7fe840f411d1e05fa5b11774cf12aa4ca71ba80e9e3d,Parvatasana,Right,Uncertain,0.5663633357357428,79,False,False,False,True,False,False,False,76-100
+535f21c964909284629ff9a376dca60cff24b81911652760e5b4a5fe2b7c9ded,Marjariasana,Right,Wrong,0.6416032579025195,115,True,False,False,True,False,True,False,101-125
+5373ab02087965d36a672139bda609cb69db4b6301a367da966cbdeb809a4df3,Parvatasana,Right,Right,0.718291042078718,45,True,True,False,True,False,False,False,26-50
+54344bcd6b7f9200efb9e8fde2e769acd17c6ec973b1edabc629a696b48e0857,Bhujangasana,Wrong,Wrong,0.8139913873514084,75,True,True,True,False,False,False,False,51-75
+5435658ed559033a8355fc5d97c769824987f3c9f021ff244d62adb36c5238c4,Marjariasana,Right,Wrong,0.5720698919197474,125,True,False,False,True,False,True,False,101-125
+54730e9d3c6a1976ed7fc7a79d9bd8d6c445265da60b5d39ac6c8024775d0966,Parvatasana,Right,Right,0.7419011843535281,77,True,True,False,True,False,False,False,76-100
+547bb20849e6c8f842e107df42dab3194c31b748315f601b8f6e6e4154b12a9a,Bhujangasana,Right,Right,0.8011620773293048,81,True,True,False,True,False,False,False,76-100
+55a9075ad39b159c1d5018362c7e95ebccfb352dd905b7115f06e26e0272e77a,Parvatasana,Wrong,Uncertain,0.5861671808126676,41,False,False,True,False,False,False,False,26-50
+5605a207bcf6df969d6ad01c6db7df7117003393599fe5158a26a1a9bbe004a2,Kati Chakrasana,Right,Wrong,0.5410460173274257,125,True,False,False,True,False,True,False,101-125
+562a1a69080efebe6964cb62c30986a83d84e1331c77deca343b94fc6704e7e0,Parvatasana,Right,Uncertain,0.6036345024307904,47,False,False,False,True,False,False,False,26-50
+562e8e881d44d571fa579a82ec28e7d9baf7a1f33a43712ca1d9d7edaec4915a,Anantasana,Wrong,Wrong,0.501003540509885,101,True,True,True,False,False,False,False,101-125
+565df59b52b489e57e8ba4004728253d52164529d7f25e3edb2529bcb8298219,Parvatasana,Wrong,Wrong,0.5641097373843414,43,True,True,True,False,False,False,False,26-50
+56a7adf330a858df8d15ad18fb6c16ec957d40d2b02fc198e323266dcadf89db,Parvatasana,Wrong,Uncertain,0.5194525284756227,23,False,False,True,False,False,False,False,1-25
+56d52ee183adfddcf886ea9633d1e6054b9af2564537111846aa587e337e05f6,Ardhakati Chakrasana,Right,Wrong,0.5824060109272775,91,True,False,False,True,False,True,False,76-100
+56e56e26e77c0fc7fb5efeea09859b6a6c7897ceec007d8befe512dabd2437bd,Parvatasana,Wrong,Wrong,0.6641838009694461,51,True,True,True,False,False,False,False,51-75
+5723326162a02721cf2f2a5fc446b88d42f7d31ee2e1a5b28e9ce76435bf7af2,Tadasana,Wrong,Right,0.7342760843540068,37,True,False,True,False,True,False,False,26-50
+57304d1edd118ede5e0cbfd124ce174fb3391732b7bb41f035c764dd0ee64289,Ardhakati Chakrasana,Wrong,Wrong,0.961891618335111,125,True,True,True,False,False,False,False,101-125
+575077d7a60442c9f6a059111d569ea3162c50dc22758ca4f0ebb8939f002eca,Tadasana,Right,Uncertain,0.581679389302656,51,False,False,False,True,False,False,False,51-75
+579af93b772821c13736bbfbfbce4245e0a390728c92c346de0b73ec313563a9,Parvatasana,Wrong,Wrong,0.6702037370633096,71,True,True,True,False,False,False,False,51-75
+57b8e2940179aeadd0a0fb508d77e44aa14445605fdf641cc58a8ec666112eb1,Marjariasana,Right,Wrong,0.8763812204821245,61,True,False,False,True,False,True,False,51-75
+57dc996b6b2ceb081c2ca2e5e1633a53c1cbb9859339e74d16fe14cea4c4291a,Parvatasana,Right,Right,0.7182825465238885,25,True,True,False,True,False,False,False,1-25
+580299c4dfa6aad7e14a65add0003dee884e2167259e842ee4a66df7b690ab7b,Tadasana,Wrong,Uncertain,0.6355054950672266,29,False,False,True,False,False,False,False,26-50
+58b1452666a10fb263ed6b3e07b8e026f7d26932ea7e97499476be2ede0d0167,Tadasana,Wrong,Wrong,0.9838756924299547,125,True,True,True,False,False,False,False,101-125
+58d562f27e0b595127cffb7f446c895c6d778e9a91e9995b7bcb3e8542662aa0,Parvatasana,Right,Uncertain,0.6224538084890345,27,False,False,False,True,False,False,False,26-50
+58eacfb2e204838332bae31602f498cbec88d155d5c09dcc0dea055607ae2a54,Parvatasana,Wrong,Wrong,0.6097720113510453,49,True,True,True,False,False,False,False,26-50
+5925c21e20c4c40870ca6387d3d956eb9a46743c966c4b88de4fd1683289081a,Parvatasana,Right,Uncertain,0.5933622756643981,25,False,False,False,True,False,False,False,1-25
+5989bacd579459a2d3917495d5ee339fa94822c99df3e3973d741bca8f4e1cf9,Ardhakati Chakrasana,Right,Wrong,0.5976374023393917,27,True,False,False,True,False,True,False,26-50
+598d24cdc7d9815c478bc6882409a529bcb046bb62f08ff5addde045b9c09548,Ardhakati Chakrasana,Wrong,Wrong,0.7560921640893055,59,True,True,True,False,False,False,False,51-75
+59e07948b48b7a865730b19456ebd04fa89f816560df5d3721d11dc178750598,Anantasana,Right,Wrong,0.6009839575075812,59,True,False,False,True,False,True,False,51-75
+59f49c3cc890776b025dfe01a18972b588553d4875b49b216fa46c72ee8e80a2,Kati Chakrasana,Right,Right,0.977562638059365,125,True,True,False,True,False,False,False,101-125
+5a13b8cac9c354962882583106caa6c2924155106e144d4516643239d98556bb,Anantasana,Right,Wrong,0.8912336561849097,125,True,False,False,True,False,True,False,101-125
+5a6339848a34dc72b7fdddaa433b0dc36861a056810827e9f983caa1a5ad5dbb,Parvatasana,Right,Wrong,0.8465643422991787,125,True,False,False,True,False,True,False,101-125
+5a8a330e7f5f0f44d56b2d18d0505a878dc1702e87b3bd5be3cae57de4577d11,Marjariasana,Right,Right,0.9635896043681595,91,True,True,False,True,False,False,False,76-100
+5a9945596b4893f0253b69442208b391bb4e2870b3e146ef6f4302243a6ee869,Parvatasana,Wrong,Right,0.8110359446015174,81,True,False,True,False,True,False,False,76-100
+5ac32c3146a60e5b52792bee1a192de0f2c28d905d55af2ad96451abcddbdf07,Bhujangasana,Wrong,Wrong,0.8758499128195693,79,True,True,True,False,False,False,False,76-100
+5ac85b32b33761a616a44f3e9a999019b28b35a41d75ded3ecfa7c24922bcd8b,Marjariasana,Right,Right,0.8900850767793759,101,True,True,False,True,False,False,False,101-125
+5ace6088bce3945158149728ead1d7f21c9369cf5dd313a33494f7404434cef3,Parvatasana,Right,Uncertain,0.5456839367781351,39,False,False,False,True,False,False,False,26-50
+5b18c222b08daef581d0cfa6b712444f52ccfd2d072ae1e14bc318645bb3dd3a,Marjariasana,Right,Wrong,0.8494210884762019,125,True,False,False,True,False,True,False,101-125
+5b751aa49fc73f1e07c8f4bafe8dd262457352a10792a3899a2f2f23492a6e89,Ardhakati Chakrasana,Right,Uncertain,0.6745778531966155,77,False,False,False,True,False,False,False,76-100
+5b8da2d94aab66c0e85ca75dff459f11fc2edda1cc61340e92be123064797388,Marjariasana,Right,Right,0.8677125540483006,59,True,True,False,True,False,False,False,51-75
+5bacf6aa1c61076529fccfae258b9bf33b44b176375152ba0c2382bf14661c6e,Parvatasana,Wrong,Wrong,0.9237926686599812,79,True,True,True,False,False,False,False,76-100
+5be1892773d6bdfa5720c3078c078ca1624b96d0e0b1e384a44c6a4741b82f90,Parvatasana,Wrong,Wrong,0.89685303268483,91,True,True,True,False,False,False,False,76-100
+5c402cc6df981a6e869e933f7a2d452aa46324876f7c4b77317af4d56d04698c,Parvatasana,Wrong,Uncertain,0.5316912630461894,39,False,False,True,False,False,False,False,26-50
+5c454cdd5496f0413006e1f3f8e2d389b9ca1ca0a3604d9f379c6f078ea8e614,Parvatasana,Wrong,Wrong,0.9262794214720093,77,True,True,True,False,False,False,False,76-100
+5cb922c3260c8b20cc1a815b43fea1f7c65c38ed58ad67b9695db00d63579397,Marjariasana,Right,Uncertain,0.649687572369167,77,False,False,False,True,False,False,False,76-100
+5cfb0e68afbf826bd46f1d6423613589f97e128c7f11777715d35b8ce9f5721f,Tadasana,Wrong,Wrong,0.530426714159312,25,True,True,True,False,False,False,False,1-25
+5d1e4c9bb8dc23b04bd7235a169a1b8500350d2f20dd03dc1603feffa67d7055,Anantasana,Wrong,Uncertain,0.5300095578007629,45,False,False,True,False,False,False,False,26-50
+5d1f45f431c8ee1cee4f4b8e5714db51d5c3f32362e8b6dae9c40c8ed21ca523,Marjariasana,Wrong,Wrong,0.8291255119966636,59,True,True,True,False,False,False,False,51-75
+5d9da1a0e54452d8745e1775cde950684fde0c8338815177a72047d35afef3f6,Tadasana,Right,Right,0.811371996356723,59,True,True,False,True,False,False,False,51-75
+5ddbe6405847ebbf39668a612b4fbf57a5736dfa05754e4756fa966be32cd578,Kati Chakrasana,Right,Right,0.7761284501231008,77,True,True,False,True,False,False,False,76-100
+5e49e9ac47624b645d99c4c935d435c0c87c845fa993000e7d1b3be39e46b61c,Ardhakati Chakrasana,Wrong,Uncertain,0.6304841065259887,49,False,False,True,False,False,False,False,26-50
+5ede65131243cbeb4d543114da70b20583181b2f3441901681c2a60783be71ff,Parvatasana,Right,Right,0.8270645605066431,47,True,True,False,True,False,False,False,26-50
+601d655a394649c8f4f8393e78132348bbba2c87d9760ceb16c278546e27bef5,Kati Chakrasana,Wrong,Wrong,0.9564661679222743,125,True,True,True,False,False,False,False,101-125
+6025cd80da56f406c6a3d09addfeac0703e0b96d08f3d07efd10e1dd9f4d61ae,Marjariasana,Wrong,Wrong,0.8919710797175279,45,True,True,True,False,False,False,False,26-50
+603136db792e55f2b94e5b43949871890673bc80b3f1ea51c8c1c531c57150b8,Marjariasana,Wrong,Wrong,0.6842230200902025,91,True,True,True,False,False,False,False,76-100
+60b238355e9557da21cd9ee1854cbe197065e43f89bb2b73ceb441b5de3dd8a7,Tadasana,Right,Uncertain,0.6391520396547182,35,False,False,False,True,False,False,False,26-50
+60eba157dae97c947405329d373e65bc451f1a60bccc0c4d3ff4d44528665ae3,Marjariasana,Right,Wrong,0.7081347876221811,59,True,False,False,True,False,True,False,51-75
+611e24a945855e5f14c245598df7681b5ab24652b7755e5f071d48ca30f5058c,Parvatasana,Right,Right,0.8020546406530742,77,True,True,False,True,False,False,False,76-100
+61558a493164b6964bc67d365fcc55e4bd61cb010dd26fe4be26289cf0cc7fd6,Marjariasana,Wrong,Wrong,0.8795315728098148,45,True,True,True,False,False,False,False,26-50
+61755c1f9940e877d129c1aae03ac55c0ce8a91f6db7117ee6ef3cd52a1f3cc7,Bhujangasana,Wrong,Wrong,0.8728785597638724,81,True,True,True,False,False,False,False,76-100
+620e71a4fbfbc637868b3bc1e550689db373630924ab93cf71d1a4f2a9105646,Parvatasana,Right,Uncertain,0.6371147454533796,39,False,False,False,True,False,False,False,26-50
+624893d5bdf0ed4a3fbde01b5260f0e5832a267b0a0ef482871a6acf03beeec3,Parvatasana,Right,Wrong,0.618569959499288,77,True,False,False,True,False,True,False,76-100
+62acb25348ae18dabd904714738b5319d4da3d05f585c5c1aca9434121886a42,Ardhakati Chakrasana,Wrong,Wrong,0.8983885790998244,89,True,True,True,False,False,False,False,76-100
+63026af8ee0d5935521393bfdf55103085df6043261ff9acc29b65fb81c3aad8,Anantasana,Wrong,Wrong,0.9026141298331678,125,True,True,True,False,False,False,False,101-125
+63dcf189891a2b278bb6d72abb73c00d35e9637db0ef5bf4697de3a268cc9b3e,Parvatasana,Right,Wrong,0.5257054559287493,45,True,False,False,True,False,True,False,26-50
+6402055261bcd26723f0baee4a3fc9f556c3b8c18f5df2cf0f0746f48287e8a5,Tadasana,Right,Uncertain,0.5008830252126983,25,False,False,False,True,False,False,False,1-25
+6450998b292646ae2c5cd8c9f29d726a41abf8ddd011d2a459e1aeb0fb9dfe00,Ardhakati Chakrasana,Right,Right,0.8781969507762035,125,True,True,False,True,False,False,False,101-125
+647b3cf543abe363f88be5832e0d48172936708cd3535b79f4620d957d9365a0,Vajrasana,Wrong,Wrong,0.7867716371785558,125,True,True,True,False,False,False,False,101-125
+64cb9f6cb0764de9a4ee4e6042d10fdd3d5e9bf87c620b1001d2181c374c01ca,Parvatasana,Right,Uncertain,0.5640225567545418,81,False,False,False,True,False,False,False,76-100
+64ddd9a8c4fefc41cc62657c196d0674f5ecb50ada48c27f1a3ee45b7c3865f7,Parvatasana,Wrong,Uncertain,0.6182909813147056,23,False,False,True,False,False,False,False,1-25
+64e55624997b78587561e366bf6d71401e8aad1bbddcbd229359a6f02b34401b,Kati Chakrasana,Right,Right,0.7820912665846913,75,True,True,False,True,False,False,False,51-75
+65604edc13e44ef584f7134e53637eaf1d0ae94b3b2393a1f7f98237e6180cc6,Kati Chakrasana,Wrong,Wrong,0.9698328070635099,125,True,True,True,False,False,False,False,101-125
+656c5a3737d2963d910b4de1eccc9eeb453411bc99a9a51e41c3c032d1e98207,Marjariasana,Wrong,Uncertain,0.6780984405363879,45,False,False,True,False,False,False,False,26-50
+65ab4269e47c7891e7a47b1f33779f4e8f33af4b966df36685e81a42a3330b38,Marjariasana,Right,Right,0.7989182821665538,59,True,True,False,True,False,False,False,51-75
+65ab7d26468f686de0107a128c2a3a2d9930fe116fb65cae1ba39a712e0c6a14,Ardhakati Chakrasana,Right,Uncertain,0.5258374006454515,59,False,False,False,True,False,False,False,51-75
+65bf2ba6c10d89ef54a0c9f5e182fa18dc11a9705ac7b14a28d5479437d49a4f,Parvatasana,Right,Right,0.7141672497211076,59,True,True,False,True,False,False,False,51-75
+66342708dd27ca8a054ec33b20a54f8b1553f7b063549f5981d680c4e03bd68f,Ardhakati Chakrasana,Wrong,Right,0.7831775485694951,33,True,False,True,False,True,False,False,26-50
+66496ff7823b45df5f1534311c7e2880f312133d19aabfbdcfcdf3d6ed083805,Parvatasana,Wrong,Wrong,0.615088283245864,91,True,True,True,False,False,False,False,76-100
+669fdaaa3817f9a93fcee97c2abcc0e7045394f6a72a9e75def9c680ed659f0d,Tadasana,Wrong,Wrong,0.9425773239199443,125,True,True,True,False,False,False,False,101-125
+66a0b3364298ec7a63e5f4580e5a0e0e449f0099c727e36517d0bdd5ec275cbc,Parvatasana,Right,Right,0.7080951395800769,23,True,True,False,True,False,False,False,1-25
+66b7b740fba25e07f4935041aab16eebe2ed0d3653d90a92e1152dcb6b54c3d6,Anantasana,Wrong,Uncertain,0.5643999614422047,103,False,False,True,False,False,False,False,101-125
+6704e8fcde92b56217b0d53258a4fdadfa85ce1c27675ac4381b7331854cdcc0,Parvatasana,Right,Wrong,0.5965598178674527,45,True,False,False,True,False,True,False,26-50
+67052992d8a3eb8ac64aa78cea9951f228035690e52a4ede9a486b4df215e3c7,Ardhakati Chakrasana,Wrong,Uncertain,0.6868544524329366,23,False,False,True,False,False,False,False,1-25
+6705d44f09aa6aa46c48befe86a23787955fffc63489c2330c4d44c968afe22e,Anantasana,Wrong,Right,0.8998838589463151,103,True,False,True,False,True,False,False,101-125
+670ac12b12ce10b314979ddf187d137f8073479fc6e876b65057fced90570d37,Kati Chakrasana,Wrong,Wrong,0.9620306750435305,115,True,True,True,False,False,False,False,101-125
+671bc0a69caa7898b6d5f77dac6a2e263a1736fda5637390d0cf148b0ddc1719,Parvatasana,Right,Uncertain,0.6038885759779821,35,False,False,False,True,False,False,False,26-50
+67380b4e106fe97457ffb12faec0774d863f711f44539c8aa38c4617f5441ea0,Parvatasana,Right,Uncertain,0.5130390708011651,39,False,False,False,True,False,False,False,26-50
+674f2dde554aa554d6361e2759eb9abf4258f0c1e2b6c08615ca14cc927a81bb,Bhujangasana,Right,Right,0.849382827283233,79,True,True,False,True,False,False,False,76-100
+676749fb1725d770b583708cb505d4534a13e3141d2217b84dad21d43f8c770e,Parvatasana,Right,Wrong,0.512726423223941,27,True,False,False,True,False,True,False,26-50
+679672ff9b796b077da41fb87ea242d616f9c487d1991942ec6372569c23385f,Anantasana,Wrong,Wrong,0.6752794446270493,91,True,True,True,False,False,False,False,76-100
+67af6a50c1fbba5c4d5e11f5a3dc90a8c5ae063248cf21365c720cf7ef43e5c2,Parvatasana,Wrong,Wrong,0.9222969740242639,63,True,True,True,False,False,False,False,51-75
+67b8d93ce972cd121a4b9076c83bb27d79893582c48f7ec97097dfabcdba9e9b,Parvatasana,Right,Uncertain,0.6475100364964934,27,False,False,False,True,False,False,False,26-50
+67c458fe0e54bfdf241844c18615cc17366fffa446644fb8edb8d65e5f3e727c,Parvatasana,Right,Uncertain,0.5311077760436763,25,False,False,False,True,False,False,False,1-25
+6819b74fb03592a2ade761b17c7c46fd1155bb028d56f2da3a38589afd05569a,Tadasana,Wrong,Wrong,0.9382391769046795,125,True,True,True,False,False,False,False,101-125
+690ac64129a1e4fc52bbb32817c269c549bd42fe0c9099c1bb3700d13b953598,Parvatasana,Right,Uncertain,0.6246367312063617,25,False,False,False,True,False,False,False,1-25
+6a07c8464a2f2f88ad5305d8b60cf83e46d414ec461523d9b895f904072b4dc9,Kati Chakrasana,Right,Right,0.8327118681797057,79,True,True,False,True,False,False,False,76-100
+6a1f12f09e331d534b36262fcbc90b125fc324a0c96061f5773fd2a669af1e73,Parvatasana,Wrong,Wrong,0.6251945463920909,47,True,True,True,False,False,False,False,26-50
+6a34e8abe68cbff933d189286d4d5c7a2dee7a488b0465417a32d3df42574b5e,Ardhakati Chakrasana,Right,Wrong,0.6687453520143175,125,True,False,False,True,False,True,False,101-125
+6a4ae1439fe38f388ccbc743b70296f83b659089c50f790da4db9480e083ea7e,Vajrasana,Wrong,Wrong,0.7130831153424578,37,True,True,True,False,False,False,False,26-50
+6a691620e35a92ca9badecc851b5d4c0a7a88234c331005a2f2725c9d127eba8,Marjariasana,Wrong,Wrong,0.8622201898866888,59,True,True,True,False,False,False,False,51-75
+6ac9a80f2e538efd62db7ad991ea165439c2e9191347c56e17ca17186eac6743,Marjariasana,Wrong,Wrong,0.8235972738394655,79,True,True,True,False,False,False,False,76-100
+6b9f228ed8fa5c4e572728f740ebb33735df8bd05fd7f3e6bc22e6315e2ff494,Parvatasana,Wrong,Wrong,0.8548593004298273,77,True,True,True,False,False,False,False,76-100
+6baa16cbd0dde02eaad911e6b8ae8276fd36b781a68cfa17d215050209ea72ef,Tadasana,Right,Uncertain,0.526872659977409,29,False,False,False,True,False,False,False,26-50
+6bad1e61fa0bf5d270a2be70476cf0f90d7bf3f7d9a0513ccafc1164724b7e94,Marjariasana,Wrong,Right,0.7097687946719328,33,True,False,True,False,True,False,False,26-50
+6c0c3f1b33ff3a88ec95d3e64e1cf47e2545e30a1bbbf5457a1bb28c6c436543,Bhujangasana,Wrong,Uncertain,0.6368306699911717,35,False,False,True,False,False,False,False,26-50
+6c2fc7305da19bc147358d3f96c35f1b649c600270297f7f84075eb99a0b7196,Marjariasana,Right,Right,0.8391217812263527,91,True,True,False,True,False,False,False,76-100
+6c76916df8b90018e44a7f2d84d870f43e57ade3fc8aeaba9346a436ba234e36,Parvatasana,Right,Wrong,0.6696882769840342,93,True,False,False,True,False,True,False,76-100
+6c8695d953498620cf32ace43c1df58f7eceb417eadee52c52c3f40d5f4f1f8b,Kati Chakrasana,Right,Right,0.7021701444370091,81,True,True,False,True,False,False,False,76-100
+6cc574708d2d1a3213e90531d4c2434313e009935a91c0de3fcd931f8bbfe43e,Bhujangasana,Right,Right,0.8318850320195516,81,True,True,False,True,False,False,False,76-100
+6cfd2219f48da13f2c36dacccf306a0ac19f578c85fba15b34834f61610ce3d0,Kati Chakrasana,Right,Right,0.9537306871140112,125,True,True,False,True,False,False,False,101-125
+6d25118bcb2c8a95f84eb64bcd85a84c2fb6a49700a94ba01b7abfa75bc52469,Anantasana,Right,Uncertain,0.6930269118043404,125,False,False,False,True,False,False,False,101-125
+6d356f53f0a79fc4a4f8e8082c3fcec818fd801e2548b5221aa91f022384b820,Bhujangasana,Right,Right,0.8237470859329982,43,True,True,False,True,False,False,False,26-50
+6d4148edef20e5924e4e0b0144d3d12b2771ea8909d4155907b8a08ad3609d1d,Parvatasana,Wrong,Wrong,0.7061980628671746,125,True,True,True,False,False,False,False,101-125
+6e6347c3b53dc9c8c2b883caac375be651d3a8f3df137ecdbff6091397a8d2db,Parvatasana,Right,Wrong,0.521544020724179,45,True,False,False,True,False,True,False,26-50
+6e6b5bc1b3b203eed54a96bc49c7160cca64ab05e741dcb982fd728dc1fa1fa0,Ardhakati Chakrasana,Wrong,Wrong,0.9090947815276921,59,True,True,True,False,False,False,False,51-75
+6ed6d1778a5b64220467f7ad012356a2584e079f628159ba0f4d43c8b996fb8a,Marjariasana,Right,Wrong,0.6777805659521178,81,True,False,False,True,False,True,False,76-100
+6f72bc33f62a8a1fd49a3299d9fd9d1ab2f6e8a9548c3367c1acaa20759b4106,Tadasana,Right,Right,0.8566373852157156,61,True,True,False,True,False,False,False,51-75
+6ff47bdae85ac275a2067c0a61dff94c4599bdb79f7c0f677d2054bbade0d2eb,Ardhakati Chakrasana,Wrong,Uncertain,0.5995350633600791,77,False,False,True,False,False,False,False,76-100
+7018589439b486d1902e27418d258553c07f4a3fd5076f08fe56e854574a1c77,Anantasana,Wrong,Wrong,0.6481190917000194,79,True,True,True,False,False,False,False,76-100
+70252e66a201164c3150c7a934e85eb124ff89ba8872a75750396585a724af17,Ardhakati Chakrasana,Right,Uncertain,0.6826638587283076,45,False,False,False,True,False,False,False,26-50
+704fcc4e1687a390795f89058e19fa1e5f55b71ff09bc6fbaec2928ea38e09a8,Marjariasana,Right,Right,0.8541027004495595,59,True,True,False,True,False,False,False,51-75
+707759a943e066ccaf75b2b476ec7bd9684c564436e3c4bdcf082f4045acfc18,Marjariasana,Wrong,Wrong,0.5756832759859044,53,True,True,True,False,False,False,False,51-75
+70839b8b52237139f655f5501ca1a05e19e14eb4ce220a3c22bcc77e96481f73,Parvatasana,Right,Uncertain,0.5478040843784685,23,False,False,False,True,False,False,False,1-25
+71de17469fe8e4c201b56a32076277c82d0408c80bd56bef172754e19ced9f0f,Parvatasana,Right,Wrong,0.9599215506260567,81,True,False,False,True,False,True,True,76-100
+71ff2c7a352a015dde88ec4b26455f5351f7d218ea341468ed215d8465b5a194,Parvatasana,Right,Wrong,0.5742953961516328,79,True,False,False,True,False,True,False,76-100
+7205283b210d62aa1ef7b3e54e56c3933a55192c8ba4f18f0bd830f554688152,Parvatasana,Right,Uncertain,0.5692052148934353,59,False,False,False,True,False,False,False,51-75
+723e33642bbd6bbcc1887101275e2b9b562a81880f409c9a93d2a334072431fb,Ardhakati Chakrasana,Wrong,Uncertain,0.6512550213045714,77,False,False,True,False,False,False,False,76-100
+728954c814bbb8c204e58f6bd3aea6c6522245a92431393274c07cbe8d87ca7c,Parvatasana,Wrong,Wrong,0.8267729552972797,63,True,True,True,False,False,False,False,51-75
+72a04435f24af85b1ec5b93b112aeba680c187a9ea16728cb61a39701cff279a,Ardhakati Chakrasana,Wrong,Wrong,0.904353465026382,125,True,True,True,False,False,False,False,101-125
+72ca89a0ca83ccf405daa386bc2a45980c7bf5bb262c75da96889d719a936462,Marjariasana,Right,Wrong,0.5831416607476243,77,True,False,False,True,False,True,False,76-100
+72de0157bf602e589f1d4214ae8deeb6fceccffb050bb4b714f4504464f22128,Parvatasana,Right,Wrong,0.5839427145555832,41,True,False,False,True,False,True,False,26-50
+730f4df1a1f2b3d6741c8d8066ab3813a8e3b64799386bf218bf97af95abeef5,Kati Chakrasana,Right,Uncertain,0.6961060997600454,57,False,False,False,True,False,False,False,51-75
+731cfff89391879773a496f4295257f3b3a2a006ff048eff45ce4eb2cb18c236,Ardhakati Chakrasana,Right,Uncertain,0.6892036896223966,59,False,False,False,True,False,False,False,51-75
+731ec222095a18ace0b70dc44e750c6d47176f005bb608d63a2d90d4a9238f57,Ardhakati Chakrasana,Wrong,Wrong,0.8612295123747854,125,True,True,True,False,False,False,False,101-125
+738c4bf66720e9c917b275af50882f629c295e2fdde2c11de33bb6d4acbe4b48,Ardhakati Chakrasana,Wrong,Wrong,0.5133346560199009,79,True,True,True,False,False,False,False,76-100
+73fa62f0037d3b1199ed96f54ee158c10c82ad4f2af0b6757588bba0642e2fb4,Parvatasana,Right,Right,0.8649861206593792,77,True,True,False,True,False,False,False,76-100
+745b3c569f39c9eef477ab2c177cd8e572b986998a1fe1b1b33557768075acf1,Parvatasana,Wrong,Wrong,0.7747986445744124,125,True,True,True,False,False,False,False,101-125
+74788644275227ae3c6b0ca715ee2e85384fcff108fee97aa368b8538995f100,Parvatasana,Wrong,Uncertain,0.5735064388763782,25,False,False,True,False,False,False,False,1-25
+74e3c85c6360b14f5c37f8d2223cd84c65ce42e918b5463ed760779f309468ee,Anantasana,Right,Wrong,0.5849370997361503,35,True,False,False,True,False,True,False,26-50
+74f43840540bf9cf4c60237daffbf4ecf2f40d7849f8e7dbc63aa8d5f0300bb8,Tadasana,Right,Uncertain,0.5041004992153633,39,False,False,False,True,False,False,False,26-50
+752e600075bd9412261db32a3ea2176f39994e7accd629d22ffe6d19afef5d05,Parvatasana,Wrong,Wrong,0.9416469384208027,91,True,True,True,False,False,False,False,76-100
+762d83e19ab232ed7257e8fc8d1ba6dc13bb93bd1deb4d4598a72cf692986d8c,Marjariasana,Wrong,Wrong,0.8695404993000231,45,True,True,True,False,False,False,False,26-50
+76b22b892a463c2e512f7a1270024d306f8df8fb84542e15ec60c351b63616d5,Anantasana,Right,Wrong,0.5690011338982336,125,True,False,False,True,False,True,False,101-125
+77836b93ef222dc503b1426bdd1f81d1b001ffdd04d07c2665653b7ddc4df156,Kati Chakrasana,Wrong,Wrong,0.9058343738546197,125,True,True,True,False,False,False,False,101-125
+778c7d5dddc127cfeb7fa59ef97843b08ae4fa9fb37daac66a06358f597c72f4,Tadasana,Wrong,Uncertain,0.6333903459013118,27,False,False,True,False,False,False,False,26-50
+77d3fc8b6106c5be79f2cc83abee8fabaf2495b7bf623182d782ece77552ec0a,Bhujangasana,Wrong,Wrong,0.9262822255544295,59,True,True,True,False,False,False,False,51-75
+7809aa7148d5a338ec012933b07e2948e753bef1411f7ad0c048d5d863441087,Anantasana,Right,Wrong,0.9467399017539961,91,True,False,False,True,False,True,True,76-100
+783b03518b5060a062c81a8f23743ac4bd2aa9b59aec293c59bedc90715231af,Parvatasana,Right,Wrong,0.7160039090814465,53,True,False,False,True,False,True,False,51-75
+787569f8a86068fedf6e0299ac159b56bab08083e1e555b26b93666d071ec1b4,Parvatasana,Right,Right,0.7075738635705856,91,True,True,False,True,False,False,False,76-100
+789c8bd4c0b39ba25933a281c48601b96205ea42a994b1c07e9273ca97bf77b7,Tadasana,Right,Uncertain,0.5037609460396475,25,False,False,False,True,False,False,False,1-25
+78ed8c09f78eed5250e4a65f6fceb39b51d42470bdc2581e4b1119f394c27d71,Marjariasana,Wrong,Wrong,0.8928608373842176,79,True,True,True,False,False,False,False,76-100
+7997276d58dab317831705a7c056a2a6d35de3397e2b66bcea037f5d1609c141,Tadasana,Wrong,Uncertain,0.5110469669030434,37,False,False,True,False,False,False,False,26-50
+79cb0a038eecae504c3de2dec2babc1b11632e6b56b45d5c9f098362ff2467f9,Parvatasana,Right,Uncertain,0.6329604337367241,63,False,False,False,True,False,False,False,51-75
+7a2e6113fbb4ebea7a673e09b2d3370aeeb48a431a09c550ad0ea1a6b8da4bdd,Parvatasana,Right,Right,0.9636305056721907,77,True,True,False,True,False,False,False,76-100
+7a4eae9e299355e795d469c3fdc93a71cd0ec7775f5846532e8324cf4a9a9d22,Parvatasana,Wrong,Wrong,0.8981135453491957,77,True,True,True,False,False,False,False,76-100
+7ac0dd2440dfde47e54038565aa0fb2754f00c03bdd3fe51d46ca29852d9eac0,Marjariasana,Wrong,Wrong,0.8669109722131608,53,True,True,True,False,False,False,False,51-75
+7bce2e8f437b188d732f217792bdb1e7840e023f37f94246f4277cb66093633f,Parvatasana,Wrong,Right,0.8204882028072706,101,True,False,True,False,True,False,False,101-125
+7c09b7c34424dcb3c5f356c52b2f56f8b8b0c65c404734659a3322137ef2e2d3,Parvatasana,Right,Uncertain,0.647155819639887,23,False,False,False,True,False,False,False,1-25
+7c285e653e11ca195ed137ab461b444e408335ea9a6f9fcd151d8a5b596b5121,Tadasana,Wrong,Wrong,0.5131173380025293,39,True,True,True,False,False,False,False,26-50
+7d2290bfd05dfbbe8d3034735e2cf00029f1f428d4ba2b407bae07bb001af098,Ardhakati Chakrasana,Right,Uncertain,0.6693111425006453,61,False,False,False,True,False,False,False,51-75
+7dbcefc939b988831ea4e1f86153c5f4ae30919e3a78071975c84444647c549e,Parvatasana,Wrong,Wrong,0.6139533328903806,49,True,True,True,False,False,False,False,26-50
+7dbdb2d7b995a2ab01f95a291344b990e2b25bf26c2ba015855bca749ef809c3,Marjariasana,Wrong,Uncertain,0.5580275191924071,67,False,False,True,False,False,False,False,51-75
+7de9c0ca2bec969149300236277b7c10dc3b5b3b118ebf23ad6797d87e9a05f0,Tadasana,Right,Uncertain,0.5803709124027047,39,False,False,False,True,False,False,False,26-50
+7e3473dfab15777a73d376c64eb800625e74a7e8a5d522dab5a06ad1ce0bfc44,Marjariasana,Right,Right,0.7463602583055647,59,True,True,False,True,False,False,False,51-75
+7e43a41fff87a905b6b24496c0da1f9c08e2269ddcd72f39b26c5f64adebc3a8,Kati Chakrasana,Wrong,Wrong,0.8722581194698503,125,True,True,True,False,False,False,False,101-125
+7e6a6d5543361570f0ff7268fe73248a5e18060f95192a93a50435ef1b3fb684,Parvatasana,Right,Uncertain,0.5723055612949922,63,False,False,False,True,False,False,False,51-75
+7ea793b0032cc0416902adf1eb21b7c92e00062c5d0b9cf4470b7470829745c3,Tadasana,Wrong,Right,0.7284900769943852,37,True,False,True,False,True,False,False,26-50
+80048cfbb90bf8abfa9d16e7504e0e611f3df55db688953b4df6b5fd9cb62cfb,Marjariasana,Wrong,Wrong,0.7152561228713139,45,True,True,True,False,False,False,False,26-50
+80a94c6abac638e8e302c1b223fdc7254095eb36bbf9d608eeb186cea182ae42,Parvatasana,Right,Uncertain,0.6436863708736023,31,False,False,False,True,False,False,False,26-50
+80b3996e0a3f2d0fc6c71d366c92aff539c707cf5dc90ca894ebe87631c8d8c7,Bhujangasana,Right,Right,0.7863347031086633,55,True,True,False,True,False,False,False,51-75
+8100dd7690c528c37f90f9d96bae39ec2a2ae6638929ff417e1b7401fa8f6c04,Parvatasana,Right,Uncertain,0.6711230624848398,23,False,False,False,True,False,False,False,1-25
+815111d408da736ff95153154eb4973861017bb7dee60ccaba9170ba11a35d59,Anantasana,Right,Uncertain,0.5860486302584197,77,False,False,False,True,False,False,False,76-100
+816f5ce99f1887cce4ce1a13eea889d37e4729c33a75bc1793d026c1c99f5362,Bhujangasana,Right,Right,0.8181850962424981,49,True,True,False,True,False,False,False,26-50
+81738b9a101883589ebbc168599c93a86b21c20d9d2cb9ff92b725f7ffe962a9,Anantasana,Right,Wrong,0.7565896877790834,91,True,False,False,True,False,True,False,76-100
+8176d74d66baf24dbb1746e322013e5704f429f4c1273b5e319d56a83bf92067,Marjariasana,Right,Right,0.8947000121685664,91,True,True,False,True,False,False,False,76-100
+819d3817a86013b862c2c53e9f53787f14463392cba21c64b53dde4e899d8e49,Parvatasana,Wrong,Wrong,0.8716949777602127,91,True,True,True,False,False,False,False,76-100
+81e4176386ec1d6c8d681dd20c69f6a8a7287b31c60b6320e094c7fb59866bb6,Marjariasana,Wrong,Wrong,0.8794395138632334,79,True,True,True,False,False,False,False,76-100
+823214331b4e69bdecd35fadc9e91ac725e928d4f30f754d1329342a70ecb13d,Parvatasana,Right,Uncertain,0.5445982942211344,23,False,False,False,True,False,False,False,1-25
+825e27d2f582bf2478983b8191eb476ed9eb28c18cd2d51ca2fb97dcae8ebbeb,Marjariasana,Right,Uncertain,0.6656768375109149,81,False,False,False,True,False,False,False,76-100
+8270a7732e3978b08abde26889c918738977d982ee24b2377241cb914a6a82db,Parvatasana,Wrong,Right,0.7383051660100055,81,True,False,True,False,True,False,False,76-100
+827f1135a8a4ff0ba438b52d564399e9c5dbed11e9f9c46524571fd370010586,Tadasana,Right,Right,0.8037106663697249,59,True,True,False,True,False,False,False,51-75
+82d7ba550ab7d7383af7aeb237934d9834cdc9c531118dfcf4f166604f611815,Kati Chakrasana,Right,Right,0.9190121071800158,81,True,True,False,True,False,False,False,76-100
+82e35164544aa6b0fbb53f76b54b51d01af2cf9c857787a594c8f2d0bf10c376,Tadasana,Right,Right,0.7352950562551189,27,True,True,False,True,False,False,False,26-50
+832de12095932cb0f0f16313b50d0185d348785bb94205248e1e1a16ddaaf569,Bhujangasana,Right,Right,0.8859479432784387,47,True,True,False,True,False,False,False,26-50
+839312733347a2dc473f0d9dfb712a2b8faa0532bccc1382e42801f39c2753fd,Bhujangasana,Right,Right,0.9019948286043404,71,True,True,False,True,False,False,False,51-75
+83aa9e8e305a1c5f0af1626dfda007e3f1acb0adcae98e948efee11e85f7ef47,Parvatasana,Right,Right,0.8000008933459031,47,True,True,False,True,False,False,False,26-50
+83c0b0d091e2d38e991c62af5655cf0df7cee46fd95dd32873347eb58e014f23,Ardhakati Chakrasana,Right,Right,0.7358021299081151,71,True,True,False,True,False,False,False,51-75
+83e6a1c27981cec02bae9537280eeed1f200529fee4c9a6845e90a994997ae79,Parvatasana,Wrong,Wrong,0.714869686856692,77,True,True,True,False,False,False,False,76-100
+854758e77df72417eb432e75124674cebd846772b8abc9c83a22e6ce423e7031,Parvatasana,Right,Wrong,0.5093525336664686,77,True,False,False,True,False,True,False,76-100
+8583c41da75b09b9442ac3d0d8986cc0955c2f95f554458a19d226e69baaf6d7,Bhujangasana,Right,Right,0.8209176783831644,79,True,True,False,True,False,False,False,76-100
+85d580871f981769f1c5e6f9634b8f8022af51046a772b5e09f795c7c319a39b,Parvatasana,Wrong,Wrong,0.979169512658804,103,True,True,True,False,False,False,False,101-125
+85e6cc7fc21477b8e5cd5457127b45463fc58f4646c4e6779f5c71e2894273ee,Bhujangasana,Right,Uncertain,0.6508721324318867,25,False,False,False,True,False,False,False,1-25
+86710924289fd1ca1f751b6a862e2176571bd138b3c1e4ce9be52497c281b9dd,Marjariasana,Right,Right,0.7359301122754202,55,True,True,False,True,False,False,False,51-75
+8695dfd2e16fd9e156f2d44a2a2782c792d2d8ffe0d09fbdab532896c214d1a0,Ardhakati Chakrasana,Right,Wrong,0.5773529868859074,77,True,False,False,True,False,True,False,76-100
+86b1e1324b1575bdf09893a31e8729dff57350b20dd11d0d80fd29519e29555f,Marjariasana,Wrong,Wrong,0.8587664967270179,59,True,True,True,False,False,False,False,51-75
+86b3d8301a21e67b50b89a1649bab82c26c1c3722a806ac0fd0fd7a3d1ede35a,Marjariasana,Right,Right,0.827298706447498,91,True,True,False,True,False,False,False,76-100
+86b5374a5afc9e95dfd3226ad4690d4b4859ce5b4ec5810fc70ab3d994d30485,Parvatasana,Wrong,Wrong,0.6168564567779764,125,True,True,True,False,False,False,False,101-125
+86c8493665e3bca4c8e462e4989846eeea0080bf192f987f372d5d32b7b66e3d,Parvatasana,Right,Right,0.7280953041898719,23,True,True,False,True,False,False,False,1-25
+86d4d188b66dcc8be20a8258f4407fb7f627ff05c8a459a0a445bd630ecce20f,Bhujangasana,Right,Right,0.7510814328635387,79,True,True,False,True,False,False,False,76-100
+86fc702247d81f2a3b39cbd111eb74cba9b3380155707b72f2c8c6c37e267811,Ardhakati Chakrasana,Right,Wrong,0.7574007793298613,91,True,False,False,True,False,True,False,76-100
+87bb4a5b21bd1884d94d0418b80fdc57d1459ecbf45dd8ca148eae97eebb2b26,Bhujangasana,Right,Wrong,0.5885145960450646,45,True,False,False,True,False,True,False,26-50
+88113309dc92b291036e0af922a3a12bf1a93a5be3461d243ce745ba1cc648ee,Bhujangasana,Right,Right,0.7706127001945793,25,True,True,False,True,False,False,False,1-25
+881965d10477c86b5bebe77cb7ed816f56f2f78290b4b0f10d370bc907b87075,Parvatasana,Right,Uncertain,0.6619776749385471,77,False,False,False,True,False,False,False,76-100
+883a6147d8ea87918cc93653b804eef8bf8f2817954454dcdddb53fa45e353af,Parvatasana,Wrong,Wrong,0.8858727372741101,63,True,True,True,False,False,False,False,51-75
+88a4b81d8e3e665cbd0d7ad92c8e552daa68b663fa6a77dbbe67a7d742a76835,Parvatasana,Wrong,Wrong,0.9711941806768946,103,True,True,True,False,False,False,False,101-125
+88af47e0af082c2594b86769c1c895eb13496914af1eab62eeee51d0a762ad45,Kati Chakrasana,Wrong,Wrong,0.5900144592349263,53,True,True,True,False,False,False,False,51-75
+88c4201cf5b03ae9858b2f0c6d69d6880327bdf3b7f9ce6ae1f40fbfcdfee501,Parvatasana,Right,Uncertain,0.5556757244418554,39,False,False,False,True,False,False,False,26-50
+88c8c9a91a1f419fe89703b660487082b114934e9851c5bdd46743af00517b1b,Bhujangasana,Wrong,Right,0.7347517111095125,25,True,False,True,False,True,False,False,1-25
+88e26fab4de90b8ccceb4e77e4198391e5fa36736f81c232bc15d3250273918f,Parvatasana,Wrong,Uncertain,0.6616595403257254,35,False,False,True,False,False,False,False,26-50
+89505903c84edc912240e2af7d6b59b90c2105e1f90a0d0092e81662b71d7a99,Tadasana,Wrong,Wrong,0.5765243986804465,125,True,True,True,False,False,False,False,101-125
+895283a206b3acba9e140205fd3b4d53ece8cb02d9760040becab986e3791679,Anantasana,Wrong,Uncertain,0.5547836581782952,81,False,False,True,False,False,False,False,76-100
+895e731218453701e6bef277219eff1e7e2cf27dfd1b8bb3d4673b46a8fba34a,Ardhakati Chakrasana,Wrong,Right,0.758456054985,91,True,False,True,False,True,False,False,76-100
+8ab46e0624aa06e8e106fd632e28764aa6ec7b35aa7fa4011837617c5ba41c7c,Parvatasana,Wrong,Uncertain,0.5774539981796422,59,False,False,True,False,False,False,False,51-75
+8b3fe6ff747eb9d9d5125e1147696c055c7790fc17a191cf8c005628ed7a2f86,Marjariasana,Wrong,Wrong,0.7175170504079418,39,True,True,True,False,False,False,False,26-50
+8b667020062630e48cc8940f11dbe69276f0ececffbdf6c05e296bb6a3dd2051,Marjariasana,Right,Right,0.8114921189126705,77,True,True,False,True,False,False,False,76-100
+8b783563da263eaf1d1dbba0447bdd5682b4982683c29dd381524d2e78fbdacc,Marjariasana,Right,Right,0.7105327147020326,101,True,True,False,True,False,False,False,101-125
+8bce5ea2e7b508f52b4c5819f6c82bd5c3578149b321b5d5ce188597736dee5e,Ardhakati Chakrasana,Wrong,Wrong,0.707876626932368,77,True,True,True,False,False,False,False,76-100
+8c652ae90fa93d640e636d77f6e5ea64b65db72a96b921ff5e47e434f95e7393,Anantasana,Wrong,Wrong,0.9518877252586803,91,True,True,True,False,False,False,False,76-100
+8d1a56e6947a337cd3183154a719c69112f283a4cce49386f0076d993c55f7a8,Parvatasana,Wrong,Wrong,0.5033411137920522,37,True,True,True,False,False,False,False,26-50
+8d53d29d56a0699e23d8cb32024f5ae376ab9349306a125f6552d96b819adf55,Parvatasana,Wrong,Uncertain,0.610074939232362,25,False,False,True,False,False,False,False,1-25
+8d6eb3d06a26f6659065d79d9e9ed3f86c1412d50ad8c6aa79a391372b344a3b,Parvatasana,Right,Uncertain,0.5653968445532077,37,False,False,False,True,False,False,False,26-50
+8d8af197b928ed9edc89bc06f357338aba64dd72143539598a48b018c6d05ede,Ardhakati Chakrasana,Right,Right,0.8155443555763426,77,True,True,False,True,False,False,False,76-100
+8e22c0dde0022060784cc14c38d916b6c8209954e684582309ce1d2a17e2709e,Tadasana,Wrong,Wrong,0.6227180925885953,45,True,True,True,False,False,False,False,26-50
+8e27f3cb248f6a1a18c6257f55d070ec65dcd95855c875f1d7a78237a5ba43a9,Parvatasana,Right,Wrong,0.6633616873504506,79,True,False,False,True,False,True,False,76-100
+8eab29fd35e56cd182d795c59deb1ffcf6c9c1e2863737ce05a1a15bf7c1bba9,Bhujangasana,Right,Right,0.8514052167336438,91,True,True,False,True,False,False,False,76-100
+8f0ed33954ecc0d346dcb3ed2e64ded24e0f07accc74a2a319e77a61cbc65188,Marjariasana,Wrong,Uncertain,0.5460790481305794,49,False,False,True,False,False,False,False,26-50
+8f0fe9a8b8d9c8c2973c359579c77e610472ebecd153989397fe543347543f96,Tadasana,Right,Right,0.7809106425670169,25,True,True,False,True,False,False,False,1-25
+901f6d1e604887befc352d76288610f1d7c375d203a71105cccd7a40f522fac4,Marjariasana,Right,Wrong,0.6400308673815389,91,True,False,False,True,False,True,False,76-100
+902172eb5f43fc5c9fad1962771fb0000183de437ee767579ac86f0df55ba72b,Bhujangasana,Wrong,Wrong,0.8050656491042869,81,True,True,True,False,False,False,False,76-100
+90280efeedaac83f5c0ae02fde48109f38f766b40905d1039aa7dcb399ca31fe,Parvatasana,Wrong,Uncertain,0.5921270759408895,67,False,False,True,False,False,False,False,51-75
+90c3cf1c367373718f0d59ef46983b98f5a0d67c55417d53e2a71950e718932b,Parvatasana,Right,Uncertain,0.6016873340231836,25,False,False,False,True,False,False,False,1-25
+91275845a53f545748b9ba58a21d56632b34eb7b92065997fef8a73b57dd76a5,Parvatasana,Right,Uncertain,0.6019491366480751,77,False,False,False,True,False,False,False,76-100
+918e4a67ba55f81600b60c5e544c83f8876d0e10e93b931b481f49b314d333dd,Tadasana,Right,Uncertain,0.6386177675668777,25,False,False,False,True,False,False,False,1-25
+925bb5f2a67c17545735b8e2c5720f4dd4f1730da5d26b0cfdf8b5178a6cf691,Parvatasana,Right,Right,0.729657724080091,23,True,True,False,True,False,False,False,1-25
+9342188f08c5eddabee912a8a1eca7b39a0191a514f4e1af1f9677a1b43fc035,Parvatasana,Wrong,Uncertain,0.636404519609176,79,False,False,True,False,False,False,False,76-100
+937f6bf9fd3cabf4342c91454b348235ce41a0f527579fdca85aae9fc23e0e2d,Vajrasana,Right,Uncertain,0.5948433223213693,33,False,False,False,True,False,False,False,26-50
+939614d33c92830d85c1505cd9625f97d5cd4690a340a06bcb4b1aec20f7b8d8,Parvatasana,Right,Uncertain,0.6201408217959465,81,False,False,False,True,False,False,False,76-100
+93bc1d565bfc5ff2e06c2254e9c2010740e1f3959d277f2ee66d05bf00345c19,Parvatasana,Right,Right,0.7002954565590873,77,True,True,False,True,False,False,False,76-100
+9481b1bf0fb7acdce0e7b7af1955f539bce10e4e633904f5f2e1e5ca53dde209,Anantasana,Wrong,Wrong,0.7908342871748398,101,True,True,True,False,False,False,False,101-125
+94fcb029cb3895e0a0f0a2092e1b7d31d08b274fae4842658fa2ec337ae6a1f8,Parvatasana,Wrong,Wrong,0.9026622731259542,91,True,True,True,False,False,False,False,76-100
+9603e14505f1bf2ba9b672508e5732560ec6da59d0fd1cef449a9faa067e728a,Tadasana,Right,Uncertain,0.6922638735034324,25,False,False,False,True,False,False,False,1-25
+9665a30ceb9a76760b42cb2902e74b8c4761ab25699e679aead825d2c6dcee92,Parvatasana,Right,Wrong,0.6525180203264852,33,True,False,False,True,False,True,False,26-50
+967817737ffd4fbd0239ce9ba3640945c52e60bb964107c556d8f51fb15a2b28,Parvatasana,Wrong,Wrong,0.5885239227265737,27,True,True,True,False,False,False,False,26-50
+967eb6447cbc1361ac3ffc7bf4198cdbec8b44f046c69469f4ff4f2f06ee67d9,Parvatasana,Wrong,Wrong,0.6161163389102411,43,True,True,True,False,False,False,False,26-50
+96b4219d833958c9a1c4b327be59fc55eb1a0b62b7fdb9e4697efda726d26b43,Tadasana,Wrong,Wrong,0.9752811611059858,125,True,True,True,False,False,False,False,101-125
+97237205d68f7f926c296d086ef5a73caa01783ce720c64ba1efc32e8d033389,Parvatasana,Right,Uncertain,0.5585272671205448,41,False,False,False,True,False,False,False,26-50
+972f46c5e073d1bb4bfb74bfe75619a2f91ca7ba1954aa246ebfa104e33c8e26,Parvatasana,Right,Wrong,0.8395920234577324,85,True,False,False,True,False,True,False,76-100
+974780d322a150e061c270a527bdb2265a96799deae4eb015ab9016b4ea05a37,Kati Chakrasana,Wrong,Wrong,0.5938164851957108,55,True,True,True,False,False,False,False,51-75
+974e411f479d38c9776cac14423cd59f7f2e06621b66cfa3cc39e1eaca15e805,Marjariasana,Wrong,Wrong,0.6052090173984974,23,True,True,True,False,False,False,False,1-25
+976a23d4a43504974ec547cb1911f486be12a9370e1bf35a72f41ed60319d373,Marjariasana,Wrong,Wrong,0.7071997862543378,35,True,True,True,False,False,False,False,26-50
+977bfd46c33804123f24b51d705c521abece1034242a62dababa81c3b5168e01,Marjariasana,Wrong,Wrong,0.8525540170293904,91,True,True,True,False,False,False,False,76-100
+97c29a159e5f9613b547859a18950cc0c9408b47f301f9591c2bbf3cd94dfad8,Parvatasana,Wrong,Wrong,0.804414816260097,53,True,True,True,False,False,False,False,51-75
+97da10463db3dec8cfbfcf2c5efeff66e96123d431598f37a301638940deda3f,Kati Chakrasana,Right,Right,0.813648918041323,93,True,True,False,True,False,False,False,76-100
+981ead8d262a6c9ed4ff1ecf6e16409278ce493ec5f147bb4f1da6bf9a579ea3,Ardhakati Chakrasana,Wrong,Uncertain,0.604571145380997,37,False,False,True,False,False,False,False,26-50
+98206038beea0d9dd99b0c3525c3cda958221f051c7ddef85f37a6761e218a3f,Parvatasana,Right,Uncertain,0.6348224763148245,35,False,False,False,True,False,False,False,26-50
+9840701ec48fbd011f2a8c2e7b558d6e2e9f89b3666af868ec5f030a67f48245,Tadasana,Right,Right,0.948019309695889,93,True,True,False,True,False,False,False,76-100
+9848684452ea4c47407b7f05b82e61cbf7d576938a92bfb93d2db7390d90a9f7,Ardhakati Chakrasana,Wrong,Wrong,0.501823609515724,125,True,True,True,False,False,False,False,101-125
+988e47ac863fe88c17f80dd0d801846f0259fc702c3451308e9a6216a08fdb4b,Kati Chakrasana,Right,Right,0.7853724735218036,71,True,True,False,True,False,False,False,51-75
+98e7d14a04a5618c0ba34ac217a1cc788653bd69baff215a839fca4c0531ba04,Parvatasana,Right,Wrong,0.5278446813265747,41,True,False,False,True,False,True,False,26-50
+9987a1d85725ff2f30c3aecd131cce64be195e478875b8d8153d581793711118,Vajrasana,Right,Uncertain,0.6826309907164384,91,False,False,False,True,False,False,False,76-100
+99a3dc500a8efe37b18f59c9b0614c79b7e8db4eaee97f65f6ff3540844257cd,Marjariasana,Right,Right,0.8169722368235995,69,True,True,False,True,False,False,False,51-75
+99d499baf4836e9aed850f1cec18e4eb1d4bfb534f614ccdd1aa46c8b0e555b5,Marjariasana,Wrong,Wrong,0.953624921957936,125,True,True,True,False,False,False,False,101-125
+9a33fdfa3452554662b0ae6cf532e2980e623e4824819c994185b1b1f7b2e07d,Tadasana,Right,Right,0.8504731392365419,41,True,True,False,True,False,False,False,26-50
+9a3ef9b7b77fb83d73223055f61dcf1f6f938272046a3f3a9afe3438e9c1eb00,Ardhakati Chakrasana,Wrong,Right,0.788369878706638,91,True,False,True,False,True,False,False,76-100
+9aa352890ec2cc8b62ab7b99cce24d8ab96447782c01d99d348150be299fad6e,Parvatasana,Wrong,Wrong,0.8802844202632815,45,True,True,True,False,False,False,False,26-50
+9b5d22a9c25bb3d30679f92f8714dff226898eac4d1998908f8535153dc1060c,Parvatasana,Right,Uncertain,0.5477681864983768,41,False,False,False,True,False,False,False,26-50
+9bddf325780aaccc98c63ceba60d7de9b44e9152c9a569c9f77e44c2e97e9184,Ardhakati Chakrasana,Wrong,Right,0.7709856297391473,59,True,False,True,False,True,False,False,51-75
+9bf4309e6bb45c66ab3c33a5704b615e57fc4e245ed866ec0b5d7110f18d9cf8,Anantasana,Right,Right,0.8569887731132199,79,True,True,False,True,False,False,False,76-100
+9bf79185d38a7987bad09cf6a258fa838c9238d6633f9456b79b667141bd7ab4,Ardhakati Chakrasana,Right,Uncertain,0.6567866592416352,31,False,False,False,True,False,False,False,26-50
+9c46391f659ee9c8a507c7f4da4adf4aff6bc38dfaff9b4fd6d4d4fa7b8f01d5,Ardhakati Chakrasana,Wrong,Uncertain,0.5949155202109623,31,False,False,True,False,False,False,False,26-50
+9c71ab862076dcdfff64d6eba09e7d19483eab3e53d8801d35ac46889f7348e0,Bhujangasana,Wrong,Wrong,0.8858116459115989,79,True,True,True,False,False,False,False,76-100
+9c97812ddbc56058e28ccb791b8cfa6ff0a09fd7fee3e6cc84ea206721e0c6a2,Parvatasana,Wrong,Uncertain,0.6578576549331573,27,False,False,True,False,False,False,False,26-50
+9cee9ec249b7348fef082e83935abc2aa4985979d4421c4328f478e6a7e69957,Bhujangasana,Right,Right,0.7979121407165032,55,True,True,False,True,False,False,False,51-75
+9d00910244e8eea8f77476b297665a48e3c0b9cdc560f7b1a3ef5c3c820ac42f,Tadasana,Wrong,Right,0.7618715906013855,37,True,False,True,False,True,False,False,26-50
+9d00d6cf62fdcc69f434cb8ef37fbb94b713d4b1b4250e30b0b1b39fc58664f2,Marjariasana,Right,Uncertain,0.6982539421513574,45,False,False,False,True,False,False,False,26-50
+9d063f56c9fd4ea158f613ddb42a394d091c1e25046859ee43c75f8d2e667514,Marjariasana,Right,Right,0.8219905187440195,45,True,True,False,True,False,False,False,26-50
+9d08b94cbfe7803f8e7a6fc5d7de4dafcf7ef8d769108ad2f77a02614d68afb1,Tadasana,Right,Right,0.8768898231371077,69,True,True,False,True,False,False,False,51-75
+9d0ace4c7b3dc93d5217e7d0c2ba1536439b6a6785143cefbe533ec07ec11643,Marjariasana,Right,Wrong,0.7752799139073472,79,True,False,False,True,False,True,False,76-100
+9d4404d72f1fec9da44c8910dd5a91d8a3c2f88c4e11b3c1209c3b2e89fa31e6,Parvatasana,Wrong,Wrong,0.9814712302487861,77,True,True,True,False,False,False,False,76-100
+9d84aa8d5af12121ff2d50690f35771ee6cb2121d62d78f9f81fe29fb6597376,Parvatasana,Wrong,Wrong,0.9736365958831827,61,True,True,True,False,False,False,False,51-75
+9dc7545dd710dcb290e6ad3b9cfb4e6135fbdb7b58735fb81cbdffecb9f3b6cc,Ardhakati Chakrasana,Wrong,Wrong,0.7831913886953581,125,True,True,True,False,False,False,False,101-125
+9e2be1e804be3ee7296b562de56a2897392ae5d0d8ca72ace4e666dcad7d2f8c,Anantasana,Wrong,Wrong,0.9598011725368815,91,True,True,True,False,False,False,False,76-100
+9e3170ea48bf171eb05eacea4854978a8be31a22758f1b633b81d420fb770ee6,Parvatasana,Wrong,Right,0.7001684725365404,27,True,False,True,False,True,False,False,26-50
+9e8eb40f80ce3237819d853f92d27155e90e5ce57a0987f0a6d52fc51d6e7d43,Tadasana,Right,Uncertain,0.6804877147188958,25,False,False,False,True,False,False,False,1-25
+9eafae9ea66c95d40434dcd39176dfbedf22b4eb55f75aa1d865d2242cf2086c,Parvatasana,Right,Right,0.7279815775460228,23,True,True,False,True,False,False,False,1-25
+9f4f7375aac12127d3f27f748828dc537a2cc76f92c1666ff070351e4adbd291,Parvatasana,Wrong,Uncertain,0.5453454537029683,25,False,False,True,False,False,False,False,1-25
+9f8ac55d078f577e0a750149ea2aa078a2ee15b646de2d31c1681d093739a6cf,Parvatasana,Right,Right,0.7547122827882682,23,True,True,False,True,False,False,False,1-25
+a0642cb03dcdf97735b1426566a1197542b4539579581da48151774cc8536e4f,Parvatasana,Right,Wrong,0.6146240469729028,79,True,False,False,True,False,True,False,76-100
+a0751e0af295e11d623fa7c8e5259607e9922e2af7a8a344175a4e6ab9673400,Parvatasana,Right,Right,0.7245565895879349,39,True,True,False,True,False,False,False,26-50
+a0abd624140be427b9c93b45c7f12a764c39863e28c3d79cc72450d042aa9616,Marjariasana,Wrong,Uncertain,0.5915037322322828,101,False,False,True,False,False,False,False,101-125
+a0fdabf2989b6a805827dc880465f8df2e02d260ec4ae3c2cb02592f132eeff3,Marjariasana,Right,Right,0.7482735845313158,45,True,True,False,True,False,False,False,26-50
+a1c14a60e62d6137dbb0c7bb8320f851ef74ec844b2b823f5d815e12a85a0829,Kati Chakrasana,Wrong,Wrong,0.9627519460668202,125,True,True,True,False,False,False,False,101-125
+a1d03a20cef9ee89b2257ffc3639773ac32714a64beb571d8cc95a950b79627d,Ardhakati Chakrasana,Right,Right,0.9449780569463576,61,True,True,False,True,False,False,False,51-75
+a1d3d07aa6b8fceabecdb94d50398270058adfba78039197482485e573fa18bc,Parvatasana,Right,Uncertain,0.6694319520912149,71,False,False,False,True,False,False,False,51-75
+a1e7154a0322c4110288ce294fbbdec09f3735bfb97d414422cff82e521be281,Tadasana,Right,Uncertain,0.6557206242468337,37,False,False,False,True,False,False,False,26-50
+a1fe9b31bb30519b6798fb3f34c1998034769ca95971adf2c48dea3174a91e68,Parvatasana,Right,Wrong,0.6087835781350915,91,True,False,False,True,False,True,False,76-100
+a2597c35e38c7a86e94c63b1cf4dcf58ed4b7acd65c85db849dda6e47b80c728,Parvatasana,Wrong,Uncertain,0.6408134216268794,35,False,False,True,False,False,False,False,26-50
+a26f789d79838d735b4bcd949a12e69e955b035c19b99c6ca5d11bd811985fcc,Bhujangasana,Wrong,Right,0.7341987121865448,25,True,False,True,False,True,False,False,1-25
+a273e53534dc0ebc07a2f47304b094127e6903dac31d84e7d1f4de02e548992d,Marjariasana,Wrong,Wrong,0.8604292997565897,91,True,True,True,False,False,False,False,76-100
+a2bc043a4118d59b0c557e8e300596e1b14ce3010281fd669198d8cf9b2228b6,Kati Chakrasana,Right,Uncertain,0.5807229084901913,59,False,False,False,True,False,False,False,51-75
+a3236d9138d7ce5f7d56c2efa51f6641db768ad03bea63874ff7251922f11307,Tadasana,Wrong,Wrong,0.5695840065948121,47,True,True,True,False,False,False,False,26-50
+a337f3ad4ebe25f22c4195f542bcbdfc9bb1cc1da29c6f3738039ac82cba83a4,Kati Chakrasana,Right,Uncertain,0.6735687694033876,71,False,False,False,True,False,False,False,51-75
+a34141c95515a0eae5150fd53d47e15bd71d10a201725798a9dfd5592487bf74,Marjariasana,Wrong,Wrong,0.8322642687866291,77,True,True,True,False,False,False,False,76-100
+a3692f4d199c50bfaaad79538ef75d9edfa860c8724a5fce0ae592036cdddfc3,Parvatasana,Right,Uncertain,0.6604646235518913,47,False,False,False,True,False,False,False,26-50
+a377e4ed31b3e5e0670e999a46be840cb85dd7b6e77657806b15ab8b36c54dc9,Parvatasana,Wrong,Uncertain,0.5489296563129132,39,False,False,True,False,False,False,False,26-50
+a441807b41cd4883f0dbfdf010ce9fd955b3a056bee75224f09b99867ba2d94e,Vajrasana,Wrong,Uncertain,0.6848921510208502,91,False,False,True,False,False,False,False,76-100
+a44f4651a214800988322985bfd7e8cb50104dfd814b6aefc1a7c5d5e74781eb,Ardhakati Chakrasana,Wrong,Uncertain,0.5463591286165953,53,False,False,True,False,False,False,False,51-75
+a4707ff4e655000803f207da1ebe79fc1ebf9eb446162393dc6c95ebab91c9b7,Parvatasana,Right,Uncertain,0.6078645122659716,71,False,False,False,True,False,False,False,51-75
+a4da1c280f8e92ea81452cb1b97fd9ccc98fd980eb2010371e9c08a5808190ad,Kati Chakrasana,Wrong,Uncertain,0.6461746810489605,59,False,False,True,False,False,False,False,51-75
+a56baff364cb3189094e60483450182d24b5b68fc2928d92d82878bc1df62e5e,Ardhakati Chakrasana,Right,Uncertain,0.5240118808556082,47,False,False,False,True,False,False,False,26-50
+a65a7821e0da96cb6109f3303015ca4fc8d7baeefcbc3cc4119d413f62b75685,Ardhakati Chakrasana,Wrong,Wrong,0.829936970207569,103,True,True,True,False,False,False,False,101-125
+a68d7fba5ac329485243d9685609a8cae8835ae447270ee6590b570178ff7345,Marjariasana,Right,Right,0.942993628458571,91,True,True,False,True,False,False,False,76-100
+a69bd5cd3dd0f79a6b6b0ad5a87ba395e8a3570a56dc02113086f85133dcd96a,Bhujangasana,Wrong,Wrong,0.9697342941034187,93,True,True,True,False,False,False,False,76-100
+a73ae8f18ad19308bb0bdf610572ec346018fc2be6e9123daf585b1373b4e4e4,Marjariasana,Wrong,Wrong,0.7874134258175653,47,True,True,True,False,False,False,False,26-50
+a8281782830a83b6cedf6e1da5d9aae6dd60c6c40195b9695d8f5077b3106be0,Marjariasana,Right,Right,0.7700746615556395,91,True,True,False,True,False,False,False,76-100
+a84b3f94b001c32e6bffe4b1e1ada9db0384f15d3632a612bbbdeb98522c54bf,Parvatasana,Wrong,Uncertain,0.6853113669843207,35,False,False,True,False,False,False,False,26-50
+a8521e21cc1e1a2967f361d3f6caa07544306c741db0274271766d03acd4d1c8,Ardhakati Chakrasana,Right,Right,0.8662459733231285,49,True,True,False,True,False,False,False,26-50
+a8e40c88db010177e255787682b005f7f3b18f727f6142d31ac8ac2806c8832b,Anantasana,Right,Wrong,0.7010865377291823,49,True,False,False,True,False,True,False,26-50
+a94ee88fea594ae12708fcee3fd39cf4c0cbecdab566ac97e4d0f42f1fb857b9,Parvatasana,Wrong,Uncertain,0.6669140225845105,47,False,False,True,False,False,False,False,26-50
+a96147d0dacda44bfe9723f113a6d1ee905672648b9813f22d743e2f343e4bdf,Parvatasana,Right,Right,0.7630391044004902,61,True,True,False,True,False,False,False,51-75
+a97e52bd67b6b75c1098581527d4fa99701e53dfe56be87aba98722c3088fc5c,Tadasana,Right,Right,0.7299065816181228,71,True,True,False,True,False,False,False,51-75
+a98446681d5ebbba42a016b502ea9d8c3cbbd4b27eb0b64d7c766d0014848adc,Ardhakati Chakrasana,Wrong,Wrong,0.9578234824823947,125,True,True,True,False,False,False,False,101-125
+a9ccaac4e76041187e15f8f8bbaf90d26926a1522f71be238545af8f0c1fadee,Tadasana,Wrong,Right,0.7450972239402677,37,True,False,True,False,True,False,False,26-50
+aa1ede7bcf038cc0aeec561c1928a3b6a17b5ddf7bce5829d6bfbe4cb6b8e055,Marjariasana,Right,Right,0.8713752001056038,91,True,True,False,True,False,False,False,76-100
+ab7cf8262c3eb72064b5338f057eff4acbbb4408d6d87f728e9e0e9ccd305223,Ardhakati Chakrasana,Wrong,Wrong,0.5944232114477946,71,True,True,True,False,False,False,False,51-75
+abcec7b32f4806ab3d6e67cef436ea9563c938ea905881d3d50fbb9424887dce,Parvatasana,Right,Right,0.7148948623917114,53,True,True,False,True,False,False,False,51-75
+abe0680d6ef88cf30f3e13311e0e11ed0ee9de7af4c620ccfc446c42347a9349,Marjariasana,Right,Right,0.7590435814623023,91,True,True,False,True,False,False,False,76-100
+abe9e5643a79860940882f65c0ebe637111b3962822afba24b948642e6d86fd3,Parvatasana,Wrong,Wrong,0.5646450547589903,35,True,True,True,False,False,False,False,26-50
+ac8f11c448ab324a2b21ba7b1e6a32d092657b5da1007cba813a9bc03c6c157a,Tadasana,Right,Uncertain,0.6903468006452356,81,False,False,False,True,False,False,False,76-100
+acc6e854f132260daeabbe1f171a890c2cf92d6af680e3fa0cd42f48c1d053d4,Parvatasana,Wrong,Uncertain,0.6303105138877356,37,False,False,True,False,False,False,False,26-50
+aceb0f484024f9029e48203dd0a057538b7802d40d0e46c1b394ede9ee99de46,Tadasana,Wrong,Wrong,0.9420525503603623,125,True,True,True,False,False,False,False,101-125
+aceca50e9df099a6bb16b6d7e3530431c0a2ff5968eedf2275ad9cd1cc7c2008,Parvatasana,Wrong,Wrong,0.717627079841386,45,True,True,True,False,False,False,False,26-50
+ad145f7c44f8bd21ef13b277598c36c0d1d5b9b5df64d8deae67bd3552d83a90,Ardhakati Chakrasana,Wrong,Uncertain,0.6913171080234048,47,False,False,True,False,False,False,False,26-50
+ad5369a994e14b9dcd275e3f5979ddca02e4799a46e8501333f31a3c174132c8,Parvatasana,Wrong,Wrong,0.7551775593426768,43,True,True,True,False,False,False,False,26-50
+ad67e564a943945a6d78bed86b9e50f227dcd2ab9673267380f6beeafc1c5d62,Parvatasana,Wrong,Uncertain,0.5092570809262602,45,False,False,True,False,False,False,False,26-50
+ad83823882a129632459c3e7a04d0a9b73294d11d982d68439e83b436abb0941,Bhujangasana,Right,Right,0.807567608055693,45,True,True,False,True,False,False,False,26-50
+ae2085495223e2c426f960b266a7a3b3e3dd4d71606c34a541e1e5aebbc92910,Marjariasana,Wrong,Uncertain,0.5056397796460699,59,False,False,True,False,False,False,False,51-75
+ae9411aa931e3eba04f2b42ea64f674684067ed05013fd7bf32e447cda07bf5a,Bhujangasana,Wrong,Right,0.8026744463149008,37,True,False,True,False,True,False,False,26-50
+af1280df19eb3721013bf20a99fdd365bc85ae3f89ea7b0f13e3551b1a86532f,Ardhakati Chakrasana,Wrong,Wrong,0.7180250121761154,103,True,True,True,False,False,False,False,101-125
+af5a9cbc77731b349ae05a01bde82106e6a6000068ca90cd1c3c932c538371e2,Ardhakati Chakrasana,Wrong,Wrong,0.9617034858829382,125,True,True,True,False,False,False,False,101-125
+af6d10471063fc26712250476cc8ecb510af9bf412453689dfad8de3fba9e082,Kati Chakrasana,Right,Uncertain,0.6002799019014879,35,False,False,False,True,False,False,False,26-50
+af6d2452eab6dbdd8e50b72bcfcd21ae0986e80b49538a9dd11649edf8f47641,Kati Chakrasana,Right,Right,0.9478684013050687,125,True,True,False,True,False,False,False,101-125
+afc3d45143a088d78b64c097715b65a0c4ef1592cb977551291d96ed1c363d81,Parvatasana,Right,Right,0.7074311742142284,25,True,True,False,True,False,False,False,1-25
+b0362d4c3093d209536008bc31b427a2c42f73d05458be0032404411c04db484,Parvatasana,Wrong,Wrong,0.5382007459710687,53,True,True,True,False,False,False,False,51-75
+b0435725fb74fd810dd9552774308793a2e3c8e11204a0410431f74ad4d4b251,Kati Chakrasana,Right,Wrong,0.9130235938644071,125,True,False,False,True,False,True,True,101-125
+b08381e821ea7ac725ed725cefd45dcbe65260095769bb6d742250313c0f3087,Parvatasana,Right,Uncertain,0.680912062888257,125,False,False,False,True,False,False,False,101-125
+b0d8895239afb046333a56ca215b5e314b0e4a054019b2c92fa0ed0ecb426647,Bhujangasana,Right,Uncertain,0.6976870485699463,79,False,False,False,True,False,False,False,76-100
+b0df45bc0e2119059f1a8b9ac5796dce131c85aebb85db06891fad2bb5af0f85,Bhujangasana,Right,Right,0.8941382890313788,81,True,True,False,True,False,False,False,76-100
+b0e8189c6df7b9ac34f06a4109731342d3f669a7e1ad76ad2873ee1bcc913ad4,Marjariasana,Right,Right,0.7564110507359771,45,True,True,False,True,False,False,False,26-50
+b0f0b4d0cdbabcefd05071e16e75cd7b548c1eee80e1850dc3c6108738403da7,Ardhakati Chakrasana,Right,Right,0.8154437702481467,101,True,True,False,True,False,False,False,101-125
+b1048c8dd3d7f5ed11757825c2bfe5acbba27c7dd7c1db0f8ebc47fc2bdc85aa,Parvatasana,Right,Uncertain,0.5760960181964836,69,False,False,False,True,False,False,False,51-75
+b14cffd8f949d0fb3139531794c01a212520c25e06dc22fd7a7029d2d876270d,Parvatasana,Wrong,Uncertain,0.5194676805496794,91,False,False,True,False,False,False,False,76-100
+b18ba65c2a34094391c33a7c41a369de4ecd51abcc4081acdc12e18d97ab3c08,Parvatasana,Right,Right,0.8536182562876594,77,True,True,False,True,False,False,False,76-100
+b195c96a7d6601f351bc0d8ac62587f9887f869a2bca12680d0278a994f2bdb1,Bhujangasana,Right,Uncertain,0.6835373506204186,79,False,False,False,True,False,False,False,76-100
+b1a75ee914c4c5f7124f58377ed90acdf5d085cb06ae5e029d50b6abc80b751b,Ardhakati Chakrasana,Wrong,Uncertain,0.6596959245506666,77,False,False,True,False,False,False,False,76-100
+b1ac98db04848922cc8cfa8357d1692209e8409dea48838deafa8d330a269c4f,Parvatasana,Wrong,Wrong,0.8404462275544856,45,True,True,True,False,False,False,False,26-50
+b307fa57d2a60c667af262c9f0b3e3b11d201f6f8d2aa64ab2d0a831f1aa87b4,Marjariasana,Wrong,Wrong,0.5589646671220575,59,True,True,True,False,False,False,False,51-75
+b3111ecfb270ef86e9827c43f2de8ee7b0bbac161be1c026160b8b6dcc0a9189,Ardhakati Chakrasana,Right,Uncertain,0.6156169231945409,37,False,False,False,True,False,False,False,26-50
+b34a72274f28e84d05910ac739c085c3ede1c3c002fbb89ac6d8801ae097fd29,Parvatasana,Wrong,Wrong,0.5787214803091505,39,True,True,True,False,False,False,False,26-50
+b37acfe327e7be5d8329e36576b3026aeb630a0e035a48abb835167c5f45b4a8,Ardhakati Chakrasana,Wrong,Uncertain,0.6780723390942544,25,False,False,True,False,False,False,False,1-25
+b395deff434c98ca7411bd16d06f9df2325c45d4b476fbb73030596c2da632c4,Marjariasana,Right,Uncertain,0.6294327992208305,69,False,False,False,True,False,False,False,51-75
+b3ac84f731dd4197182954eddb6771c2660ca30da2f81f9ee9e2f43934416ef5,Parvatasana,Right,Wrong,0.6073317616432347,77,True,False,False,True,False,True,False,76-100
+b4114d90ceb9f7c085e2edb187424e6396db3216df3aec1432ce209364fc3aba,Marjariasana,Right,Right,0.8228992193071963,91,True,True,False,True,False,False,False,76-100
+b4d8eccaf87f6acd1c08aa3576b577442e0e314fabff104d553a9e097d37a2d4,Bhujangasana,Wrong,Right,0.837367436687165,91,True,False,True,False,True,False,False,76-100
+b57590712c47423932d934a1b5c4f5bd4784a01ac959551cbdfb85619b895219,Vajrasana,Right,Uncertain,0.6890088815803967,25,False,False,False,True,False,False,False,1-25
+b5baa9943ffc16bee566f5d2d43fe05a78eabe9d7d49fe8cb10030d56a9dac16,Anantasana,Right,Wrong,0.6121452952800353,37,True,False,False,True,False,True,False,26-50
+b5c5c7d573c05c89f3265adccd96c28e2a01e2fbad451cfd1b6ab8722128ee8d,Bhujangasana,Wrong,Wrong,0.7527676124051534,51,True,True,True,False,False,False,False,51-75
+b5ee5ba42a89edb29b53cf4a1661cdaf1fd0b5fc5960093c7cff6ffc4270898b,Ardhakati Chakrasana,Right,Right,0.7653542698558747,77,True,True,False,True,False,False,False,76-100
+b5fbf8c358d1805731d4670683b6ad3c8b95581706597d66db3bf74a94dae49c,Tadasana,Right,Wrong,0.5307562707570158,31,True,False,False,True,False,True,False,26-50
+b619ddf0d3d1c984ec7436340a7b8e151bcccefe72d3132b01e8910784ac6860,Parvatasana,Wrong,Wrong,0.663722658233646,35,True,True,True,False,False,False,False,26-50
+b69ca9660b67f5fed4c41efdbc019d07058167d76b08c93f6416d1deb91cd697,Anantasana,Wrong,Wrong,0.9044252791187697,91,True,True,True,False,False,False,False,76-100
+b6a907c1a6b11757683317d153e9856b8ebc020e0bb8ebe50bb9d3d7c642d090,Tadasana,Wrong,Wrong,0.6555544248867653,81,True,True,True,False,False,False,False,76-100
+b6f4158e834bfe00a3d80870385da0c0dcef4483b11c212132f770595ff2c7e7,Parvatasana,Wrong,Wrong,0.9223540590644451,91,True,True,True,False,False,False,False,76-100
+b7170ae70fe17700b5c67a2a14bde68643c48b626af424165c1d0f58d6d0d3c4,Kati Chakrasana,Right,Right,0.9241137005846676,93,True,True,False,True,False,False,False,76-100
+b77429427a404de661969f8d09134c3df9514b29faea20734e3ae45685f63918,Parvatasana,Wrong,Wrong,0.9830286779334579,77,True,True,True,False,False,False,False,76-100
+b7a52dc2fed1e714e5c2b275b015b88637de49b395f3230ee847f2024ceb319e,Parvatasana,Right,Uncertain,0.5523035770451928,25,False,False,False,True,False,False,False,1-25
+b7ccf3530a7005c31e53dccc95af01a98edd161b56966e94ee77b1964fc459d4,Tadasana,Right,Right,0.9658152476623851,125,True,True,False,True,False,False,False,101-125
+b7f2fc9792ee39ec3c04180c24ee578784325269250cf5f98b2d578b64a80c38,Tadasana,Right,Wrong,0.5558020915674639,37,True,False,False,True,False,True,False,26-50
+b87f3247ca8c30f46afa1e368e3a2dfd866e24657ff6e3308bcafe30900aa294,Parvatasana,Right,Wrong,0.8367703933430634,101,True,False,False,True,False,True,False,101-125
+b8851a47c23cbb1755e747450e5262040f6b20ed8d1bd0c364d8c2464a2241fa,Parvatasana,Right,Right,0.8594991173553402,53,True,True,False,True,False,False,False,51-75
+b8a87cbd1c6522d9cc2db7e20cd9b71244d6f5d598fdd3c4b7da4ad8c24beefe,Ardhakati Chakrasana,Wrong,Wrong,0.6442450426971597,59,True,True,True,False,False,False,False,51-75
+b8d141222eaa627c234d7d46f7c5320dc297403715f228a3d7b577773eb1c59e,Parvatasana,Right,Right,0.7276495502606599,33,True,True,False,True,False,False,False,26-50
+b8ed1e14058ce33267728b86a500d1eb5814f729c3f9e5c184b02074df92f576,Parvatasana,Wrong,Wrong,0.5932768720719911,79,True,True,True,False,False,False,False,76-100
+b8f191b9f4a3c74e5aae6c07faea093dd0a9891eb3892b7a42597a7de71f2c53,Parvatasana,Wrong,Wrong,0.9153509511491511,45,True,True,True,False,False,False,False,26-50
+b92e05c47471fc0b4742d410bcbe1a5a7fc7bde7e755e534e207c7005f78f4dc,Parvatasana,Right,Uncertain,0.6325349377402929,25,False,False,False,True,False,False,False,1-25
+b939517c3e2426218bc3d3d417ba943ee29010550a266a2900f6920431700e26,Parvatasana,Right,Uncertain,0.5820665028761991,79,False,False,False,True,False,False,False,76-100
+b93d6b4f4b864fb7a4777fcb1ad2390b76385439d900d525746fb9e513576f87,Parvatasana,Wrong,Wrong,0.5327117544922918,91,True,True,True,False,False,False,False,76-100
+b945435d78f5af7f3e060d73f4e27b413d0a3af09e703b6a48d1cd92e183b870,Ardhakati Chakrasana,Wrong,Uncertain,0.6833298566691967,27,False,False,True,False,False,False,False,26-50
+bb377535438fa449da23d9cb23ff925619fd1fcd40d9e8a91f86cd4d5f88a69d,Bhujangasana,Right,Right,0.7713990788825041,41,True,True,False,True,False,False,False,26-50
+bb6850fa1616106150d9250accdda26b28f5b052e3e729e45c0ac87510b31e4f,Bhujangasana,Wrong,Uncertain,0.5166457797773598,59,False,False,True,False,False,False,False,51-75
+bbc603a6cb560f876393e038e86317e83c3659dcfa3d6f1a178bb0109d022775,Tadasana,Right,Right,0.7986197506173026,39,True,True,False,True,False,False,False,26-50
+bc07d94ff7e861bbef522fe6d66727230d5feca99a0d3e7393f4c14ff6f2d799,Marjariasana,Wrong,Uncertain,0.561670190462051,59,False,False,True,False,False,False,False,51-75
+bc091f93b5607378c8ba9d5397589227ce2988ec948b37412135e963e577ec4f,Parvatasana,Wrong,Wrong,0.5796894667878991,45,True,True,True,False,False,False,False,26-50
+bc44d3b4577b80eb35ea402e044b4fd133546491eb918b72285364c636ce0e04,Tadasana,Right,Uncertain,0.6555580025108455,77,False,False,False,True,False,False,False,76-100
+bc63764d11c0e459a86ab39de47581670cc10c76fd8cdc113fc24d0c807e757f,Bhujangasana,Right,Right,0.8625808405504237,49,True,True,False,True,False,False,False,26-50
+bcdd24f0aeb6fe4826698d27e9977429ab8d423646050b0f28c3f94f14a7fc7a,Parvatasana,Wrong,Right,0.7257147808183946,71,True,False,True,False,True,False,False,51-75
+bcfaa429e58034338ca6db4d9bcc748c1f9610308c8b89b4fe056684b082c765,Bhujangasana,Right,Right,0.7456375700885969,37,True,True,False,True,False,False,False,26-50
+bd077a310756024a419d15aa14570a12fb30454fd8528da2a1960dd4a37b6966,Parvatasana,Wrong,Uncertain,0.6768795635527903,41,False,False,True,False,False,False,False,26-50
+bd274a4cfc7fb328222aa47b0845ab00b6942c2d4db5282196891eedd5f63999,Marjariasana,Right,Right,0.9189278702072721,53,True,True,False,True,False,False,False,51-75
+bd2b1ba95788e645f22c117ea97b1c3c50702a55364977e6746565bc448f73c4,Parvatasana,Wrong,Wrong,0.6032563787643731,35,True,True,True,False,False,False,False,26-50
+bd3bdabbf359b8d84509a969c03b0bad5609ba90bf6a8d70efb80b042ce62630,Tadasana,Right,Right,0.8625066246573314,37,True,True,False,True,False,False,False,26-50
+bd7275608658bdfa57c0a66c23ed8dcaea003727deb03de578e0642500743694,Parvatasana,Wrong,Wrong,0.8365682588952004,33,True,True,True,False,False,False,False,26-50
+bdda0cef1718bb7f1360fde627697d9ae9880f593ec0e209f0d680827c0c2fb7,Ardhakati Chakrasana,Wrong,Uncertain,0.5890632600020509,77,False,False,True,False,False,False,False,76-100
+be12340bb4f67c392443f9a2fa245ebbe395c03cb94478c6e4fca6b13934dcc4,Tadasana,Wrong,Wrong,0.9917681311224759,125,True,True,True,False,False,False,False,101-125
+be1be0f3736c8e6121e8d9db5ce845cef0815ed6125fda810cd8635c11c7ae99,Parvatasana,Right,Uncertain,0.5472323317015142,39,False,False,False,True,False,False,False,26-50
+bf34a28b48e0a46fb6e6184d75d0a60204eadedff4b0d3d13b1c28c6e09a7a27,Marjariasana,Wrong,Wrong,0.8855646922560274,125,True,True,True,False,False,False,False,101-125
+bf861ce1150a261c1537949c05d3e8b3e2d8a4539fa0c10da43ca7d0f63b4cd5,Parvatasana,Right,Uncertain,0.6014265245677698,47,False,False,False,True,False,False,False,26-50
+c0172de00c4527e4b35399534ccdf4880fdd4661af77e3475e3e8b8a52bfd825,Parvatasana,Wrong,Uncertain,0.5891959249213942,23,False,False,True,False,False,False,False,1-25
+c061850bdc019ac901bf08177dd17bdb6dfe4aa954af13f07ac6a3baf82fe70b,Ardhakati Chakrasana,Right,Right,0.854397197653953,61,True,True,False,True,False,False,False,51-75
+c0a895547a1f833464268436793d4a1cdafce829c04cb01d1c0d00de595314c7,Tadasana,Right,Right,0.7686936206895,25,True,True,False,True,False,False,False,1-25
+c0d6dc34197e28591953e153d3d9151b1528f9e1be97f3374021241b358fe29d,Parvatasana,Right,Right,0.7232293471876986,25,True,True,False,True,False,False,False,1-25
+c10bd97991a153f94eaafd008ef13dfa918f17b2269ceb9cc78ed359cb6a7e7c,Marjariasana,Wrong,Wrong,0.9102570161417045,81,True,True,True,False,False,False,False,76-100
+c1a74665260968a78c568d438353711349e3ea47996ae130eafd9c5a0b9df39f,Marjariasana,Right,Wrong,0.5990054010395293,101,True,False,False,True,False,True,False,101-125
+c1dd097d86d85870460adc28bf1d2844846b179f6aaede727c819d15a34f6cb4,Parvatasana,Right,Wrong,0.5585434349761788,81,True,False,False,True,False,True,False,76-100
+c1ea84f4892f8872a7443313d4717764de6fc4ec6649b54dc4a72507c129511e,Ardhakati Chakrasana,Right,Right,0.759523791401787,77,True,True,False,True,False,False,False,76-100
+c1fbdb73c28f2fe8e2ee8a7b0a9507c4e18b2c8c3d2d77d0bfb4edac6d2ad448,Tadasana,Wrong,Wrong,0.9919372268115307,125,True,True,True,False,False,False,False,101-125
+c2335f718bcaae087cfd8d8a7240e5cb7e13393763aef03e46e7a27f65a406d7,Marjariasana,Right,Wrong,0.7500731317532882,59,True,False,False,True,False,True,False,51-75
+c281594e59b45260e8728bb1a2fecf8c987e4af463d61a86ae43335c0d2347f3,Marjariasana,Wrong,Wrong,0.9147300721352776,69,True,True,True,False,False,False,False,51-75
+c2e04350b15e76a09727b682b9e7c2e5c0df1df951e0432307ac0960e72ba781,Marjariasana,Wrong,Wrong,0.9481373097005648,101,True,True,True,False,False,False,False,101-125
+c33a642d3a8f05dee861ed5b46469ba78115d4d1c0ff29c7b92294dd8d6675bf,Marjariasana,Wrong,Wrong,0.81473288651494,59,True,True,True,False,False,False,False,51-75
+c3a8c9074919d4cd7f9447860296745e472e4353d9862afbc4e0e24364f3d722,Tadasana,Wrong,Uncertain,0.6067179515338877,31,False,False,True,False,False,False,False,26-50
+c3b4b3fb5f88eeb3bff28ce5c39c1423d107689ad1d92237d1ab83d7cfa0c6e3,Parvatasana,Right,Right,0.8369075956889177,91,True,True,False,True,False,False,False,76-100
+c45ec147d9ef95d095073904469f5e10325e713f1a4c63e56a9f27c04853b9ab,Tadasana,Wrong,Wrong,0.9491554651575043,125,True,True,True,False,False,False,False,101-125
+c505a6cb63b88d815c5f49fccf27d7e78e857142e421d6c197a82496f5ae013e,Bhujangasana,Wrong,Right,0.8447207589375626,37,True,False,True,False,True,False,False,26-50
+c53c64cfdbcf3f2c0b7ceef5dd9a76a9b3eae3b7b00ce2839939883022660be8,Vajrasana,Wrong,Wrong,0.5599883902876716,77,True,True,True,False,False,False,False,76-100
+c5953174f975bcaf72936f61aea6ef1d46f2e61d6edfc439635833fd055e5ae2,Tadasana,Right,Right,0.976015682136856,125,True,True,False,True,False,False,False,101-125
+c5c57c9268fb6915868c99f8659f5cdcb787c042481a8edbb80653eebaa7fd19,Marjariasana,Right,Uncertain,0.6791822769755276,101,False,False,False,True,False,False,False,101-125
+c5c65b776f6fc1878819c82cb8417201e8c63c1f8273d01ae9890c3a0b79c0d5,Kati Chakrasana,Wrong,Wrong,0.6555414214581221,125,True,True,True,False,False,False,False,101-125
+c5f83b4465ecd5bba254d526b06a48926927955faf01c5b063ac59d1d3a1ed44,Tadasana,Right,Right,0.7420771962447597,49,True,True,False,True,False,False,False,26-50
+c6d9d9fd288ff15abeda2f5e5b8230c30020db8b645c65f7c16ae5066024adf2,Marjariasana,Right,Right,0.9260766871720683,91,True,True,False,True,False,False,False,76-100
+c730d7b948057c513e73b018807c027d39fbe4350802f6504ab420c3abfd8558,Ardhakati Chakrasana,Wrong,Right,0.7482219397638182,23,True,False,True,False,True,False,False,1-25
+c789ef96a8f1d483e24da343a47d45f5a5d11b71253443f576a4d7dd82a95b55,Marjariasana,Wrong,Wrong,0.9441551255697882,69,True,True,True,False,False,False,False,51-75
+c7b76f61affed1ce4445238aa119b78fd4dc93269bbe47048bddf07c06497432,Bhujangasana,Right,Right,0.7320917777187885,91,True,True,False,True,False,False,False,76-100
+c83685fa79221827b7fa7622757f0085af0cb657243671ba6f8af995066c4346,Parvatasana,Wrong,Wrong,0.9355969875561172,89,True,True,True,False,False,False,False,76-100
+c86b921b12fbbfb31b27824af8134889a448b803b745de1b5d9c0a5734c97baa,Marjariasana,Right,Right,0.8866508654031747,45,True,True,False,True,False,False,False,26-50
+c8df377e8968f7643b90aeeba654459ca5de57ba454cfd8b425c830abe8d96bc,Marjariasana,Wrong,Wrong,0.7441135075662432,45,True,True,True,False,False,False,False,26-50
+c90e2a36a3ba455162cc39b2fc0f8264a5ebcc64bf9b6515e245c762b8357581,Bhujangasana,Wrong,Uncertain,0.5619575407787947,69,False,False,True,False,False,False,False,51-75
+c91496a79234748485b266b34d63a91865283ec12469ab8f9936c2cd013a1dd4,Parvatasana,Wrong,Wrong,0.6390769199588069,45,True,True,True,False,False,False,False,26-50
+c944146fbddde429985186a5c09652dea50b16562c76015d28453eb7211f8ae9,Ardhakati Chakrasana,Wrong,Wrong,0.9716265812566035,103,True,True,True,False,False,False,False,101-125
+c95b38f50599e87b45bc4ea7c3cff99abe1aa9ccbb2484fe586874117473d8ca,Parvatasana,Right,Right,0.7399741881083614,23,True,True,False,True,False,False,False,1-25
+c9bda5797381f3de852849330cdc9a58cfe7203a279eb3ab1901ea2aabf0d488,Parvatasana,Wrong,Right,0.7634880759386764,125,True,False,True,False,True,False,False,101-125
+cabd687422ef3905107fe98dd21508b1383b6cc293e753cb75dedef4bb595431,Marjariasana,Right,Right,0.9097887163570608,45,True,True,False,True,False,False,False,26-50
+cb3469a8e2e49aafb7cbe2736fc0717dc648872d949203afce3f385afddfd89c,Kati Chakrasana,Right,Uncertain,0.5791614898169478,37,False,False,False,True,False,False,False,26-50
+cb64d5fbb23ddb8048444203e9fbaf8907553e6431a1ba47a04b14bd362beaae,Anantasana,Wrong,Wrong,0.8360932323127742,91,True,True,True,False,False,False,False,76-100
+cb74596b4407cf3c9834a9b229757a2ed4cccc9863ff21ff1b53a98e6474b764,Kati Chakrasana,Wrong,Uncertain,0.6027226177199534,55,False,False,True,False,False,False,False,51-75
+cb8b45035ec69dd167fed70942e9b05a6a4ce531a6289f0af4dd548d7e51e598,Tadasana,Right,Right,0.9647227109371975,125,True,True,False,True,False,False,False,101-125
+cbe83d1dcef86096284e081dfd84cb1748d3c50e3df163eaab6835865b3e6845,Marjariasana,Right,Uncertain,0.6539077908165353,61,False,False,False,True,False,False,False,51-75
+cc4a1c562917ac15636ccb4f34237f1a7a9b45ed260fa0e974f59de9755098c5,Ardhakati Chakrasana,Right,Right,0.81662172586159,31,True,True,False,True,False,False,False,26-50
+ccc0f20140143d4ddad64593282949f042d8d0def98ee33fc77c1d876ad02f91,Tadasana,Right,Right,0.7265732541484078,47,True,True,False,True,False,False,False,26-50
+cd5ecbd28c9135f329b81c293e5097f94ec0f9955559fc195825b84e77ec493b,Anantasana,Wrong,Wrong,0.9413911443168437,91,True,True,True,False,False,False,False,76-100
+cdb7e16b933e7131dcfe3e1c2e447f46ac91eb18a6dd3c15a1010ab1596f3df9,Marjariasana,Right,Right,0.8605543085647619,59,True,True,False,True,False,False,False,51-75
+cdf8b9e56ba0bd7d0510d52b47619cede34ef91abc4f551b86aef52e6632e93a,Tadasana,Right,Uncertain,,85,False,False,False,True,False,False,False,76-100
+ce80bffe958f64082ce4e5a564622196399aefc87e0e2aa0a921226cef9282c8,Parvatasana,Wrong,Wrong,0.7258609624444794,91,True,True,True,False,False,False,False,76-100
+ce879b612552766dd7696f7a31fffcd4a80dbef0913a7ff14348d6e6fb81b47e,Tadasana,Right,Uncertain,0.6370618268702025,33,False,False,False,True,False,False,False,26-50
+cebeb4cefa542bc2623e920b886f6da523a8d674f049fcd2e1b5478f5db5ba47,Tadasana,Wrong,Wrong,0.9362620652549456,125,True,True,True,False,False,False,False,101-125
+cf00aa15ec7d6c8e1a0165cba89161f47d3c897ff669000853d3134ba8d81ab4,Anantasana,Wrong,Wrong,0.5349375001158915,31,True,True,True,False,False,False,False,26-50
+cf104aaa5ab6b24427141ed18070c0b25362b70cd46becc5f1a6cdd6e8da3f41,Parvatasana,Wrong,Uncertain,0.6593219653130817,93,False,False,True,False,False,False,False,76-100
+d004bf5d7b163681d0d61f9b8132748e3e8ec85504f76b0bd86a368a6530600f,Marjariasana,Wrong,Wrong,0.7622914719396864,91,True,True,True,False,False,False,False,76-100
+d025bad3b2020253b56000c76479ccd35048dd507e5eb608f46143b73bd0a4f0,Marjariasana,Wrong,Wrong,0.9145959711527033,91,True,True,True,False,False,False,False,76-100
+d0615fa3789cff62e5e072efb5d2d37d71fdf0904e79c0ccc16d7e5d55fb09bd,Parvatasana,Right,Right,0.7685771564038946,27,True,True,False,True,False,False,False,26-50
+d0a6c1e88e55841b2010bb8a6556f34d8e7c96859bc3d60303e49ac0fa35886c,Marjariasana,Right,Right,0.9331199217151337,91,True,True,False,True,False,False,False,76-100
+d0bff6d96e7a40ae242e34f4eec039ea9941140ef136a12be876434ab4901644,Anantasana,Wrong,Wrong,0.9179929520689278,103,True,True,True,False,False,False,False,101-125
+d0c588fdcd3f0749db731ec4412ed9511988317e50f79b8fd93fd2703141c822,Tadasana,Right,Uncertain,0.667668822725193,125,False,False,False,True,False,False,False,101-125
+d0f0dd1633111b711b36c284d2bd0e1416943f67b5373ed7a0902e615e3ba717,Ardhakati Chakrasana,Right,Uncertain,0.5308360223443902,41,False,False,False,True,False,False,False,26-50
+d13f34f78a68d8eea17e9586156144984b66748f39d684df923e59d7f7f007fa,Parvatasana,Wrong,Uncertain,0.566548492609771,79,False,False,True,False,False,False,False,76-100
+d1624aed2ff364c4125d735759d78218add7d43cb391b93648d072f9b308e4a0,Parvatasana,Wrong,Wrong,0.6893798683244771,125,True,True,True,False,False,False,False,101-125
+d169fec8f826e9461cc99540daef711916096f1ef2d718fa70008c65abbf1958,Parvatasana,Right,Wrong,0.6664913682201936,27,True,False,False,True,False,True,False,26-50
+d184f82d01c1fa295f00339f1581a9c7c97c5d1491f26f43878f371837d91663,Anantasana,Right,Wrong,0.8430499031122096,125,True,False,False,True,False,True,False,101-125
+d191ede0c8ea78c922be7ea0af971fa319a362a4ced707615d5671cbabbccdb8,Ardhakati Chakrasana,Wrong,Uncertain,0.6867021957366808,125,False,False,True,False,False,False,False,101-125
+d1bbe47724ae45d4e64c4db6ea576528eb5c468d22efcbf50c2f677688e8009d,Bhujangasana,Right,Right,0.8394761392888351,93,True,True,False,True,False,False,False,76-100
+d1d6f90318eb4a99c9c22b73ceb37aec74bde308ffdb8b94f60c3e4802363f74,Bhujangasana,Right,Right,0.7847120638288166,91,True,True,False,True,False,False,False,76-100
+d1f92395df6000882377a3732e410a00566a3783c801814b61ceb34cc7c29c05,Vajrasana,Right,Wrong,0.7112604893492797,45,True,False,False,True,False,True,False,26-50
+d202fd093fdadd1a441370b9dd3794103e43598387c34300e8b255a575372eeb,Bhujangasana,Wrong,Wrong,0.7424546115673246,85,True,True,True,False,False,False,False,76-100
+d2613db6ca34918cc21c6a659568b191ffe7cf84ac53dc75f7a7c3fa18227020,Ardhakati Chakrasana,Right,Uncertain,0.5352520479888797,43,False,False,False,True,False,False,False,26-50
+d2c4c13775e62a2dd6412ff5f4cf6cd9a7a0a5d3bf2dad29a1df59d184f56e38,Marjariasana,Right,Uncertain,0.5828314291250637,81,False,False,False,True,False,False,False,76-100
+d2ea200192a888e474b70a85deb344e8775d3fbb6b89e52cf137577ca6ea81bb,Parvatasana,Right,Wrong,0.9581570836349732,91,True,False,False,True,False,True,True,76-100
+d32ab5bb6daac41833b4d9d82d492fc18c7123a8a52c1d618a374fe302dcf1fb,Marjariasana,Right,Right,0.7305881716727004,69,True,True,False,True,False,False,False,51-75
+d3758c0ec200a26446bfbfc15cd5d32a66d39e9dbb52ab8873c53fbcb7d502bb,Anantasana,Wrong,Wrong,0.6793597580363939,77,True,True,True,False,False,False,False,76-100
+d4b0d4af536313f01e6a38fc3e42d53ce3d1282baf65ad7cd7b6b173944048ba,Parvatasana,Right,Right,0.8368460104884727,59,True,True,False,True,False,False,False,51-75
+d5187ddf309009f7b8cd3d68f88699770d8af55896cd61d2c5e44398aca799b0,Tadasana,Right,Uncertain,0.6008717086330113,31,False,False,False,True,False,False,False,26-50
+d5330e6f6e6e703dedf6bf4f74b71435948e3054df7715dd46606d35963fc0d3,Parvatasana,Wrong,Uncertain,0.6948519765848606,69,False,False,True,False,False,False,False,51-75
+d551f9b04bfbaa7b848f2ffa1b6fb41abd2009ba290443f2b93777299830a5ce,Parvatasana,Wrong,Wrong,0.884376601056113,77,True,True,True,False,False,False,False,76-100
+d5598411bf3a9cbdaa1b7362bedb63b4b56c37223b0fdcaac11ee3a526f265fa,Bhujangasana,Wrong,Wrong,0.8303232127794073,91,True,True,True,False,False,False,False,76-100
+d59d21851beca5473b3f12c6248ffdf5ec61fed8700c9d4954e5fcdab650fb0f,Ardhakati Chakrasana,Right,Uncertain,0.5523293254381179,49,False,False,False,True,False,False,False,26-50
+d6174838bbf5f90aa17de0d0e44c5055de9cdca7c57f5b25d95fa5e531b737ef,Parvatasana,Right,Right,0.8479263095528774,63,True,True,False,True,False,False,False,51-75
+d65daa9283f7ed305a22b824a1071da14c5a6e7d65149a4216f23abb388890ac,Ardhakati Chakrasana,Wrong,Wrong,0.8295730008548506,93,True,True,True,False,False,False,False,76-100
+d66647f3aa914c0619ffe6f03e34c1bfc6254b8f2836940a023596ec01c044a4,Parvatasana,Right,Wrong,0.69900297199273,89,True,False,False,True,False,True,False,76-100
+d66e21b7ab140924c1666c6088501c660999f00fd641e09346da5666a703df95,Marjariasana,Wrong,Wrong,0.7465017356150171,45,True,True,True,False,False,False,False,26-50
+d697dbbfe699cf2619ee0c5cfea521d721f617184e2fd3f2d13cee56911a6931,Ardhakati Chakrasana,Wrong,Wrong,0.8691948672240251,125,True,True,True,False,False,False,False,101-125
+d6d128577cce73f30affffeeb92c9ff71bc496c8a01e3ecea004d67cfc933176,Bhujangasana,Wrong,Wrong,0.7502188436159588,81,True,True,True,False,False,False,False,76-100
+d73708674662645492bf34f537b8ee2ae021ea72a6344c180de13530ccafe396,Parvatasana,Right,Uncertain,0.6125759159715006,61,False,False,False,True,False,False,False,51-75
+d7786942b9e95488548789340eeb1a276350d19b63319719a5a993d2974cbbf2,Marjariasana,Right,Right,0.8331607417019958,53,True,True,False,True,False,False,False,51-75
+d851bf2a80eb2878800a119f8c85097bed6e4103c4f7f56e3ff2e0c55a8857db,Parvatasana,Right,Right,0.7729342692200123,25,True,True,False,True,False,False,False,1-25
+d8c6e03af62cf4d33b714b813ae4524f43e555f7003386494b8c72af7cf2eff8,Parvatasana,Right,Right,0.9015122347204317,53,True,True,False,True,False,False,False,51-75
+d8ef921618125c0689c88b0772e6c6bf1fb1bf175f76ee92f4b420f19de8e158,Marjariasana,Wrong,Wrong,0.9617537798803218,79,True,True,True,False,False,False,False,76-100
+d97f8b5a66344dad43238c4cf1702cd777616f8730d9e217da5eda3929aa3122,Parvatasana,Wrong,Wrong,0.7884811322718376,59,True,True,True,False,False,False,False,51-75
+d9e371a9cba7c1ead523ea9a4e43b60f16f905db9c66bbd0a2636ad3119267b4,Parvatasana,Wrong,Wrong,0.9573865365302329,125,True,True,True,False,False,False,False,101-125
+d9fa5e48e30cfd6ff82ffc5542eab948d2e9b7bc6da783a3003093e8374bead7,Anantasana,Wrong,Uncertain,0.6631535973032772,53,False,False,True,False,False,False,False,51-75
+da3a1cbdabf3b4e8c33466f0d926c701e92572895f3927c652aab4aaf323bc1b,Ardhakati Chakrasana,Right,Right,0.7351541115452269,59,True,True,False,True,False,False,False,51-75
+dab64f5d7cf4d6e9f691a79af402b452a635b05b6c9f07e7a16a628abe468bcc,Tadasana,Wrong,Wrong,0.6583823313567918,63,True,True,True,False,False,False,False,51-75
+db7ba775a5d1ae22eae77a67d4fad8a648210b16f801bc58e1f09cfb414021aa,Bhujangasana,Right,Wrong,0.5257493336990342,37,True,False,False,True,False,True,False,26-50
+db7e10e8483b62155da91aa65896e3d857918a35dc26e7c37c44e69fdb395467,Marjariasana,Right,Right,0.7871091168804744,101,True,True,False,True,False,False,False,101-125
+dc651d16c683cb3f616527522599a9008f323eed0a2e1433235be886894c7477,Kati Chakrasana,Right,Right,0.8100904410935815,125,True,True,False,True,False,False,False,101-125
+dc655fab03f655b86e1f3925717a46db39b55c62dcbe2cea3d3bcccb29545bdc,Parvatasana,Right,Uncertain,0.5849028274828533,27,False,False,False,True,False,False,False,26-50
+dc978a41caa83a395725f10c20678d33cba11725ea6ca4a9a0e3dbbb56da77a3,Parvatasana,Wrong,Uncertain,0.5784207682272998,53,False,False,True,False,False,False,False,51-75
+dcd3a55eb5f0d2c94d9afd552d1fff0f1a59fd5550e9b6bb2a0bba0281e0d3e9,Ardhakati Chakrasana,Wrong,Wrong,0.9497382080099924,125,True,True,True,False,False,False,False,101-125
+dd19412f4202e1bcd11b3fa57561c3621901e7bf55c26e7f3074501d1d06b2bc,Parvatasana,Right,Right,0.7222088553117891,23,True,True,False,True,False,False,False,1-25
+dd3fb9194b8c8f39fcd7789205410ffb96a9bae3ae7795a72b173fb0c516ca72,Anantasana,Right,Right,0.7792289990743674,125,True,True,False,True,False,False,False,101-125
+dd61f92ebcb867d01a6bf06dfc12181ff45c0663da5055d6479e66f4500d176a,Marjariasana,Right,Right,0.927882262781126,37,True,True,False,True,False,False,False,26-50
+dd93564fca87bf0281949cf77dc752cf720b0f8c7d79a9896f105a9fc02e53af,Anantasana,Right,Right,0.7548593954198373,125,True,True,False,True,False,False,False,101-125
+dda8482aa3fc3384b990dc37def65aee94a494d177bf58c5b0046c4f06373537,Parvatasana,Wrong,Wrong,0.987278423969856,125,True,True,True,False,False,False,False,101-125
+de16d53db5079faeec11150feed1eb8baabad9cc311e776c0fb8e83b7c94531b,Parvatasana,Wrong,Right,0.8952461280938624,77,True,False,True,False,True,False,False,76-100
+de2a7feeaddb2db12c35ab2f6c19cc359f728009bf13c809ab5a219df934396c,Marjariasana,Wrong,Wrong,0.9528255251275392,91,True,True,True,False,False,False,False,76-100
+de74586a5023fe4fb1e37a9e06c5b708f0ffe5ca321980b854a56e034204570c,Kati Chakrasana,Right,Uncertain,0.592986582113494,93,False,False,False,True,False,False,False,76-100
+de94c541aefac7fa3fe6c6ed3b57670834b73669d6dd19b3216b7627ee45c8b7,Anantasana,Right,Uncertain,0.5800978297827198,79,False,False,False,True,False,False,False,76-100
+dee1806b97caf2c7cf4607d8a2e1eaa18077744e74a4fb704c2a9d4476418563,Parvatasana,Wrong,Wrong,0.7481230924892308,59,True,True,True,False,False,False,False,51-75
+deeb1cac9a93ae24c87df10ecfd651365e1cba1e71d9d4fd13a797694c0d379f,Parvatasana,Wrong,Wrong,0.6071199341113256,35,True,True,True,False,False,False,False,26-50
+df2ece5080d90bebf422a27d01bbfb270448140656628240468ec2823f838c81,Marjariasana,Right,Right,0.7754377625239834,59,True,True,False,True,False,False,False,51-75
+df598b248e37b8802bfbc7abd7edc3d5adfab1b7ff597d33158f7acca4e99f37,Anantasana,Right,Uncertain,0.553933327522059,37,False,False,False,True,False,False,False,26-50
+df6013ecd5bdf46cc4d5cec3ecb1cbfeed7e384b0fe33951b5b9a1565f3e99d0,Ardhakati Chakrasana,Wrong,Uncertain,0.5780275169199591,41,False,False,True,False,False,False,False,26-50
+dfafa4b5824acf0f3730c53b740bbeca560245a6d4d75a1a5c6c35d5046cec07,Bhujangasana,Right,Right,0.7536499312966455,61,True,True,False,True,False,False,False,51-75
+dfe454d1b306f6b7010983bdf59532c356fae71322b0da9ba53f40f908b57521,Parvatasana,Wrong,Uncertain,0.5914596506217724,35,False,False,True,False,False,False,False,26-50
+e02b7427442230ed8aabdeb951182ce2798b700fca8b51af96d5d70b2808383a,Kati Chakrasana,Right,Right,0.7781351557168605,93,True,True,False,True,False,False,False,76-100
+e102af1cb6b89600fee750e76d74f4936da4dccd99bff43f3f5513c8f003c7f9,Marjariasana,Wrong,Wrong,0.9160803137856239,91,True,True,True,False,False,False,False,76-100
+e11efb75406c05a51dc546615464365b934ee4780cf1c3e06256705612f2bec0,Marjariasana,Wrong,Wrong,0.5965548472585984,77,True,True,True,False,False,False,False,76-100
+e1e59ff76104e312376da046b2f2811f551cb736ac6be5067bf99f4bb99efabc,Anantasana,Right,Uncertain,0.5217233936914443,35,False,False,False,True,False,False,False,26-50
+e1ecfea5e1381f4a453d86bbd5c45ced93bb5367d1d28fc1fdf71c258613dc7b,Anantasana,Wrong,Wrong,0.8157464953677408,77,True,True,True,False,False,False,False,76-100
+e212d4f61412f52c568eaae0483494b5c603b559198ae33568f01de3381c2e5a,Ardhakati Chakrasana,Right,Right,0.7011579646366238,77,True,True,False,True,False,False,False,76-100
+e2c30fbe64cdd9f065c2807476a03bb24d7cc01eed604df250ecd92121745591,Kati Chakrasana,Right,Uncertain,0.5255884543257487,125,False,False,False,True,False,False,False,101-125
+e2e338c1b4d9f6bdc679a6ee6b6d65e9f5da50f51729f8cff45afb7549c70bf4,Bhujangasana,Right,Right,0.8376702594824077,55,True,True,False,True,False,False,False,51-75
+e311c81fa3bd42b58925a897fc1312cf00ec4119d8f993ef65538d80a846f775,Ardhakati Chakrasana,Wrong,Wrong,0.697004365751654,77,True,True,True,False,False,False,False,76-100
+e34ce17e7dc094de58f0f331a4d98ae8dd8e6eecf26f3024b7974028c18a70d6,Ardhakati Chakrasana,Wrong,Wrong,0.657613711931002,77,True,True,True,False,False,False,False,76-100
+e3e58f5c1d144744a7dc366fb064477bbe0f971c738539e0435ff995bb2c6c9a,Ardhakati Chakrasana,Wrong,Uncertain,0.502201140200985,37,False,False,True,False,False,False,False,26-50
+e40b8ef5a6a916b5da4fd47ca979843536c693c771f1b5074778fad6deff5dda,Bhujangasana,Wrong,Wrong,0.7360766013677086,81,True,True,True,False,False,False,False,76-100
+e4425bb1e361a34c384e3527b0927c1a267bbb3c3a26a8cb9f08c4051054a917,Parvatasana,Wrong,Wrong,0.5762380212451435,35,True,True,True,False,False,False,False,26-50
+e46dfac15c04f6c504cd5e51d1f2c65213c6f97486f568ca76164806a19f4f39,Vajrasana,Wrong,Wrong,0.7181037047144473,91,True,True,True,False,False,False,False,76-100
+e47c5a3a258e3994d0baea452ea0aa723dccda2aa6c91b19b52393550643afbb,Parvatasana,Wrong,Right,0.8523170010440047,39,True,False,True,False,True,False,False,26-50
+e49d4b8fe77bdb75d84baefb122b1773e70e3c4500a9f9992553de488c9fc25c,Parvatasana,Wrong,Wrong,0.8387281372309864,77,True,True,True,False,False,False,False,76-100
+e54fca7c286b4ccf7b96e2f2bd2595d14fcd3c839ca117f57072d2e3a2dad455,Anantasana,Right,Uncertain,0.5538964498199945,59,False,False,False,True,False,False,False,51-75
+e57b3bce7a9d17bd15bc72d3768b02fc71261cf792b6ec3a39393528ed6361ea,Parvatasana,Wrong,Uncertain,0.5140981054913865,33,False,False,True,False,False,False,False,26-50
+e601c1ef5c31ffb0758770a18d42293174cbfe47d5a5c46e7aee624d663915a9,Tadasana,Right,Uncertain,0.5963828839417057,31,False,False,False,True,False,False,False,26-50
+e65160f0ef8e6d11a741782b2008fb95e565a9fd367b90156bc14f22e7f76ad2,Ardhakati Chakrasana,Wrong,Wrong,0.9575450414209041,125,True,True,True,False,False,False,False,101-125
+e672b65f58e7b96fcdc963785870cf5330cae150748ea116b15f0daf4d6a467f,Vajrasana,Wrong,Wrong,0.8718720972889273,125,True,True,True,False,False,False,False,101-125
+e6db2f640dcfa19449cb67ac14367c06e65fb2e51509e8752d4127f5242d818a,Tadasana,Right,Right,0.9111600203194675,61,True,True,False,True,False,False,False,51-75
+e6fdb92e0f473a8e125fcb26fa4fef835295f596cd1e8f24cf10b502961f91ea,Marjariasana,Right,Wrong,0.5406953810777736,69,True,False,False,True,False,True,False,51-75
+e71384f8cdb1edb4a80bc790046762ed2b0e4b83b80a1e841b1ffc8aaff26898,Tadasana,Right,Right,0.8567454444646186,41,True,True,False,True,False,False,False,26-50
+e72f0316a81b54e87133708a889999658bfa0a9c6fc916f96d8357b08449d725,Bhujangasana,Right,Right,0.9009464424711827,81,True,True,False,True,False,False,False,76-100
+e767aff685b35ed5edd02dda8620fc6e4f08b17d5ff76a3dc42b644fc6b96eab,Parvatasana,Wrong,Wrong,0.7947863537071946,125,True,True,True,False,False,False,False,101-125
+e7e91c9d5888130d2fb75008d2afb3f1dda251dde7a3f34f2241c6fd70383955,Anantasana,Wrong,Right,0.8805876535164275,59,True,False,True,False,True,False,False,51-75
+e7fb5035c35bf429738c06baf8510993ccf3e253afd8163d09da2471b8fe68f8,Parvatasana,Right,Right,0.8619774129014057,61,True,True,False,True,False,False,False,51-75
+e81f9e70d3cc4f81b53a96b43cf6f5580bde1c51014858d1103a8256a310c93e,Anantasana,Wrong,Wrong,0.5923225066695986,71,True,True,True,False,False,False,False,51-75
+e83eea1fe05852115107bd252efe875c9137facf673776c596d8b97638b5d4f5,Anantasana,Right,Uncertain,,91,False,False,False,True,False,False,False,76-100
+e844df51dec1da0b683eecdb0e9bb305b0e52d8c2f21febf92b1f60e0b41d274,Bhujangasana,Wrong,Wrong,0.8377447534671815,91,True,True,True,False,False,False,False,76-100
+e859ead6ede5936208e5543581b8c59309feb9c49a7570c16c2f7d0a6730d4f2,Kati Chakrasana,Wrong,Uncertain,0.5153328281519615,91,False,False,True,False,False,False,False,76-100
+e8903b5cd51cb58dcc7a2de937f66f20e3fb5be4af35b2bb52ef2f2c5c462e17,Bhujangasana,Wrong,Wrong,0.7441779665418068,81,True,True,True,False,False,False,False,76-100
+e894690801b4c2f6fe915df9261320593c153fc7789877d73576e23d27c106c0,Tadasana,Right,Right,0.9532828140962992,71,True,True,False,True,False,False,False,51-75
+e8f31c444847d69c7fa62fcd1a5bb21e9f827fdb0f3bd76b710c2ef371e15439,Marjariasana,Wrong,Wrong,0.9184524838106225,91,True,True,True,False,False,False,False,76-100
+e9291c82223ccbf4d3e3bba27c9097985de16a637a9ab55f083c466c8456a7cd,Marjariasana,Right,Right,0.8442884302767077,59,True,True,False,True,False,False,False,51-75
+e978b4a4c1bec9201516223cd61e90b110dc176d5317d766f6326dbc3e7a7b0e,Anantasana,Right,Wrong,0.6585736800916759,91,True,False,False,True,False,True,False,76-100
+e9ff5afeb69edba8111eb519f9e857584bf88684c1cc0d7e34a2984c25d72afb,Parvatasana,Wrong,Wrong,0.7623372499082196,49,True,True,True,False,False,False,False,26-50
+ea803c116624d43cf79d3a07b67c3bbe57d7103280df48bda016f6776232666b,Ardhakati Chakrasana,Right,Wrong,0.805665554766709,77,True,False,False,True,False,True,False,76-100
+eaa4ac20b5b3fbbe7cc9e326d39b6b5083110cc87a239981fcaa055cb50999f0,Tadasana,Wrong,Right,0.7516866526564886,31,True,False,True,False,True,False,False,26-50
+eafcab0f37b93f56bc792e103fa0fe676a90a579bc18d0e9ca538e90aa221a95,Parvatasana,Wrong,Uncertain,0.6485846621024641,53,False,False,True,False,False,False,False,51-75
+eb06cd96effdb9ffb001d9cc46f436d63d6fc1472b2d301952e1bb4e20efd006,Tadasana,Wrong,Wrong,0.7097125362935633,37,True,True,True,False,False,False,False,26-50
+eb0ebec6a64b1d8c5b525d333f89c4740bd4e831cd793c1d321e4a26a53319c0,Marjariasana,Wrong,Wrong,0.7825249378291431,39,True,True,True,False,False,False,False,26-50
+eb31d567fc1c81f395e099e1cb8881e3258dc7972bcf3c1a8b46903df006a109,Kati Chakrasana,Wrong,Wrong,0.8851389029956575,125,True,True,True,False,False,False,False,101-125
+ebb4ef0a0fcb7710fd18b635c008ea9e7d2cb8a66cc21c669c1ea5d28672fbe9,Parvatasana,Right,Right,0.9630916417909499,77,True,True,False,True,False,False,False,76-100
+ebe8c72715e28b342b355774ee34aad05ead29f0d12cb2a77061c162166e2a13,Ardhakati Chakrasana,Wrong,Wrong,0.6039050520234297,91,True,True,True,False,False,False,False,76-100
+ec14a63799c8bfb246a3fd898414236f78b4a1151e17bf21dba284f1d9017605,Parvatasana,Wrong,Wrong,0.7699008480921316,63,True,True,True,False,False,False,False,51-75
+ecc3c47ab7e7533c3d867cc6da7f312d87fe9a0e3a564fd7547c2378a96623e1,Parvatasana,Wrong,Wrong,0.566494824710305,47,True,True,True,False,False,False,False,26-50
+ecf8659226e42a5455e0e947006e979073d727b49c91b9496f8de853103d1d88,Marjariasana,Right,Uncertain,0.5228021718678251,87,False,False,False,True,False,False,False,76-100
+ecfdcdc120010e6fc656982542572d4f56173020fcd120fb584b90bd59a1c192,Marjariasana,Wrong,Wrong,0.9036557750167802,79,True,True,True,False,False,False,False,76-100
+ed00544b450500fff8ce0efe296326890ad597cd345fb763258bff139a49b6bc,Anantasana,Wrong,Uncertain,0.6964293178522359,93,False,False,True,False,False,False,False,76-100
+ed5a7849bc1c57e05b1dfee30516573d24e7c4973d44fe14ee9796ef8b6066cf,Tadasana,Wrong,Wrong,0.6759947547066582,49,True,True,True,False,False,False,False,26-50
+eda7e482e2451e5eea2729b22c2b5a0636ef1e89c07b547ac8eb569f28589608,Marjariasana,Right,Right,0.8257507687367168,79,True,True,False,True,False,False,False,76-100
+ede3eb51b4cc2b63a2daa2edf108e7f1d725fde918014549cde546acf85436b5,Marjariasana,Right,Right,0.953864982450681,91,True,True,False,True,False,False,False,76-100
+edf7efbf99c221f2c3b2fe6eb6d897e2831455fe3ebd6808e07d56def2e0f574,Parvatasana,Right,Wrong,0.6677459144237186,77,True,False,False,True,False,True,False,76-100
+ee10211a511f7b437fbffe366f46011df7446efdcb28f6298efe781605a76bbd,Kati Chakrasana,Wrong,Wrong,0.9170582677277295,125,True,True,True,False,False,False,False,101-125
+ee761c29d1226d385c6cb0159166ef600464123198cf8a0a6932b54cecef9b03,Bhujangasana,Right,Right,0.9838634093315988,91,True,True,False,True,False,False,False,76-100
+ee769c57d1de739bef5d29db4ddaf77666601f801e67f9456d9a92e4232a60c0,Parvatasana,Wrong,Wrong,0.5901601895903891,45,True,True,True,False,False,False,False,26-50
+ee89d9894c342d7cd99d6b077d2ab6fb2c67c87d57c86757c9447263457710e5,Parvatasana,Right,Uncertain,0.6286987404776316,79,False,False,False,True,False,False,False,76-100
+eeed37270b236a346dd8b7bce067fd2fc8b09e4c955620cb2c85d54af4849f59,Anantasana,Right,Wrong,0.541512823699716,81,True,False,False,True,False,True,False,76-100
+ef1ce8f7b305540a3cd3a434842933b6d3b7d035be62595852fe82fc65ba3f5d,Tadasana,Wrong,Wrong,0.5308489003452187,59,True,True,True,False,False,False,False,51-75
+ef46b033fc867bbba3337bd781eb5e00a196578cb8308e2a875ad585ea253fb7,Ardhakati Chakrasana,Wrong,Wrong,0.979171606817972,125,True,True,True,False,False,False,False,101-125
+efce7f644e4e14f9f134b5a6f98323b36dda489e180b79b8eb66fec1ecb533a3,Ardhakati Chakrasana,Right,Uncertain,0.572193383001492,77,False,False,False,True,False,False,False,76-100
+f00b3e2d25bb4789e15be37b8ac76ceb6255c8588e8864347d0ae5178e02030a,Parvatasana,Wrong,Uncertain,0.5115642030046684,61,False,False,True,False,False,False,False,51-75
+f10cf575627b0136b375b92ddd98d692de668b3112eba2e34b161dc26edbd2ec,Anantasana,Right,Wrong,0.9324105427635728,81,True,False,False,True,False,True,True,76-100
+f1528a3b3df7f739f9bb9d516e607c24017c2b1302684afd417e323ab1d673eb,Bhujangasana,Wrong,Wrong,0.7502538459597587,91,True,True,True,False,False,False,False,76-100
+f190f7c6820bd22e4dfe356dc254083778d58d9b951a59c57a95e968c93ca121,Ardhakati Chakrasana,Right,Wrong,0.5196428258436433,77,True,False,False,True,False,True,False,76-100
+f1e3166dc43edc786c94a5356ba74c3018d39e032a93f4b4d858a517f3f5a0fd,Ardhakati Chakrasana,Right,Right,0.7713256021175294,49,True,True,False,True,False,False,False,26-50
+f254c6fa58acf4765c45fab00870a6a6ceb28ec24bab8b3b0d501db1388f2c9d,Bhujangasana,Right,Wrong,0.7131812852358355,63,True,False,False,True,False,True,False,51-75
+f25b484b1f494f6960f7d20b035382b1392d57291cf0ee622dbef5b9827f7cc9,Parvatasana,Right,Uncertain,0.6394777951072511,53,False,False,False,True,False,False,False,51-75
+f26a1c559f30549e42578d4a03914dca3a4340ad106a0a832566d0302c571ecb,Bhujangasana,Right,Right,0.7744868053597515,29,True,True,False,True,False,False,False,26-50
+f2892a1ff758525c1ff5330478f5d58152317ea17ead8d7fed1c3809ada33ae8,Marjariasana,Wrong,Uncertain,0.6346860379167708,125,False,False,True,False,False,False,False,101-125
+f2b86a3121d82bf56d74477ac12823bd9de53f96cd768b6ac2e6ee06ef463d67,Marjariasana,Wrong,Wrong,0.9015534879702479,49,True,True,True,False,False,False,False,26-50
+f356b66f701f9496f197702d40f0ef8d5517fb4b4857140e080812ed28e19105,Parvatasana,Right,Wrong,0.6517757404861387,61,True,False,False,True,False,True,False,51-75
+f35be43aa21540e994c8c02a6bbb6ad75a9a3b724cbfb62184a7aecd7b986a93,Marjariasana,Wrong,Wrong,0.702081653290489,45,True,True,True,False,False,False,False,26-50
+f372f6b90486bd0f273009ef025b7d241d5b01f3b0d4a19a708a3998cb4b2dbe,Ardhakati Chakrasana,Wrong,Uncertain,0.644986497540956,45,False,False,True,False,False,False,False,26-50
+f3b95965529960014013f0c462e192674468fa78572d13a121cda7c80a83f70b,Tadasana,Wrong,Wrong,0.6069984960224871,125,True,True,True,False,False,False,False,101-125
+f4445993c59ef7693f654880c405142ddfebbf686c4f866c056589be540cef27,Parvatasana,Wrong,Wrong,0.9643248348401143,81,True,True,True,False,False,False,False,76-100
+f48657c5c190b416b3f2f18ab7bac6c44313fdfc0d9e30ebadf17b990f8dd08b,Marjariasana,Right,Wrong,0.7661631069636562,81,True,False,False,True,False,True,False,76-100
+f529e4c3c5a650aa2aaca5e3c68f900251c947997b31b7d177d5edeec5c2edcb,Anantasana,Wrong,Wrong,0.8330125860702141,125,True,True,True,False,False,False,False,101-125
+f5380f8fda84131a254387450eda201bd4788ce62e243e0a2795a5b9d0c95131,Tadasana,Right,Right,0.9927093536958236,125,True,True,False,True,False,False,False,101-125
+f577d25ac2fc980e10ce33315f528638faf7e05bbf2138187d5d5df553ab59cb,Marjariasana,Wrong,Wrong,0.5027004635742256,91,True,True,True,False,False,False,False,76-100
+f595eec048a35e7390840a5bae97d4c3a8c879a7d5464709f870b1e4695914c2,Parvatasana,Wrong,Wrong,0.7884294427419404,37,True,True,True,False,False,False,False,26-50
+f60637385e7424df01c1b4b9336050c879dcd97ec5670f5a1b4b6abe916871e0,Kati Chakrasana,Wrong,Right,0.8310533463192065,59,True,False,True,False,True,False,False,51-75
+f611dbb8100c09a6c9abe91e57576718f90fc2fcd13ef0ad94044ee4ae8c04aa,Parvatasana,Wrong,Wrong,0.6970275787348281,75,True,True,True,False,False,False,False,51-75
+f655afd4c4ec402a2dc430d73cdcc7be32d7c5383f5d7f1f50f2e9207b5494ea,Marjariasana,Wrong,Wrong,0.5011802432910104,49,True,True,True,False,False,False,False,26-50
+f69d69943f448ac6c54f16c920400152b61d39314d40966d586d56c30aacf4ce,Parvatasana,Wrong,Uncertain,0.6291709100733497,35,False,False,True,False,False,False,False,26-50
+f70cc19af12e59f7fbd1d7a31a7d1753de5560fa25ff96a765f3839c94ff3e54,Tadasana,Right,Right,0.8459617081811954,37,True,True,False,True,False,False,False,26-50
+f771eb35f53405e6cf328c8dc9578ff3b220875b44ab7e7dffcbb796abe682cc,Parvatasana,Wrong,Wrong,0.6942715901330749,103,True,True,True,False,False,False,False,101-125
+f78155511c0fef2501785c8a374f1c479a9b03aa83bd992c6d10968aed4fdb6a,Bhujangasana,Right,Right,0.7896713114865926,81,True,True,False,True,False,False,False,76-100
+f7ec919bb2ccadece91da21c7d25ac3a0d095dee33b8b9a5dd551b3d2d8b3b2b,Bhujangasana,Wrong,Wrong,0.8776580108110794,79,True,True,True,False,False,False,False,76-100
+f7ef0522a14231f3a62681bbcb2780ca1c5f56f45146b7c74bd1783e945fc5d2,Ardhakati Chakrasana,Right,Right,0.7007259489455784,77,True,True,False,True,False,False,False,76-100
+f8058d7b83c40e8e4e9fd7776bbb91acf61d7f8eab0b43f6a7cc187f2052f58a,Parvatasana,Right,Right,0.756420586925358,23,True,True,False,True,False,False,False,1-25
+f805e50f4ed00e8228ddf66b3e17568f32a65fb6b992a29b05a335a5139df9bd,Anantasana,Wrong,Wrong,0.5424715021726255,101,True,True,True,False,False,False,False,101-125
+f842f2cc892be0fcc1c441dce6b75ce2fc284597267a17e2836234ad08f55536,Parvatasana,Right,Right,0.725301304451579,29,True,True,False,True,False,False,False,26-50
+f8936960f8599830a7ba0f57712b430c97c7080d56ee9a6b61c9956fd7e99240,Marjariasana,Wrong,Wrong,0.7890631294545208,45,True,True,True,False,False,False,False,26-50
+f899eeff5b83d3054ee9d55a56199ee58f6b6a38f2d91fc17c6f9fae0ace9861,Kati Chakrasana,Wrong,Right,0.7478305223870898,31,True,False,True,False,True,False,False,26-50
+f95217c50fe401857187e5eaab1e1a8b986523094e3f73078793cd831c87062e,Parvatasana,Right,Uncertain,0.6555219963142609,31,False,False,False,True,False,False,False,26-50
+f9bb2536a3765d32f84e2543540f1f02b00eeb8e28bf0dd1a56edca3bda7de59,Tadasana,Wrong,Wrong,0.6028006475673378,45,True,True,True,False,False,False,False,26-50
+f9c0caa3f31aaa92c5f8daf539d98d79049cc60e84115a22e631152a4da2bf4e,Ardhakati Chakrasana,Right,Right,0.9326828402461467,81,True,True,False,True,False,False,False,76-100
+f9dbf537c3a1f53e541d97e0ef323d78512d707bba415eddbe1cceb11a25d697,Parvatasana,Wrong,Wrong,0.6055066738696135,45,True,True,True,False,False,False,False,26-50
+fa1086c122fc563cf0f36b985e1003388f7fcf53e9ecfe7a71dbb9f9c34d3442,Parvatasana,Right,Wrong,0.5516440783852014,91,True,False,False,True,False,True,False,76-100
+fa29e12af9d8b6b4643b876b64c6222d2e10e62482ec77548369349a954b5835,Parvatasana,Wrong,Wrong,0.9275782164037147,77,True,True,True,False,False,False,False,76-100
+fa7addd9abe2f704295e954ec11ee59628f0d10aeee0fcd760f320b49f6ac675,Parvatasana,Right,Uncertain,0.5855906765680252,81,False,False,False,True,False,False,False,76-100
+fa9018f90d72b4b40f4da05a23bd1164947ada2883c17e5ca06d8542936d72cd,Parvatasana,Right,Wrong,0.6236468857738946,59,True,False,False,True,False,True,False,51-75
+faaf109acc36126105551a2e21d3009a4f94ad7c6a8ccd86f12ec3d7c6bae775,Tadasana,Right,Right,0.8449636394444936,61,True,True,False,True,False,False,False,51-75
+fb0898cb6482632eded1f9ca30589d83f82dcb00a76269f6c396410e12d5cfcb,Anantasana,Right,Right,0.7252178032058444,125,True,True,False,True,False,False,False,101-125
+fb3d49200b107490b1342e6ab1848480d8e93263b827de05ad33a960658c1468,Tadasana,Right,Uncertain,0.5392435868135397,31,False,False,False,True,False,False,False,26-50
+fb4bac19330499460a677f90a91ab15f23f261d483c97c10a992c9432c09b41e,Kati Chakrasana,Right,Wrong,0.8912713476762559,103,True,False,False,True,False,True,False,101-125
+fb940c61e672c3250aa37fe41921d211261538d962f98a833764390d8916bd56,Tadasana,Right,Right,0.9660342207507263,59,True,True,False,True,False,False,False,51-75
+fbdd4300da3d28b58314cf0663135d161ac942a44d910fad2793b67fed44f901,Parvatasana,Wrong,Wrong,0.769725894016053,63,True,True,True,False,False,False,False,51-75
+fc055655a9561bf5660551d68b727e269d475c186175020ffe5d09819b516399,Ardhakati Chakrasana,Right,Right,0.8012627063549423,41,True,True,False,True,False,False,False,26-50
+fc336c1ca6bcc4bb217f11b908cc81ae6a29599774e1d14a4372e883e3335fcc,Parvatasana,Right,Right,0.7498476035289796,49,True,True,False,True,False,False,False,26-50
+fc9136fa6be1559a0a3bc3b12733e053bdbc0fc4cff8add7fd8687d3133b750c,Bhujangasana,Wrong,Uncertain,0.6841865743201747,31,False,False,True,False,False,False,False,26-50
+fcb9bf6ce568639ca1e5b0a14f2935ee5abf8f2882063a2da9fda461b26dc9d3,Kati Chakrasana,Right,Uncertain,0.5894311307130808,91,False,False,False,True,False,False,False,76-100
+fcfde401d9fb6e0db0e76ac3191f3b885c24f8b353dc9dc33dee7fc767a99433,Marjariasana,Right,Wrong,0.6901829320048359,79,True,False,False,True,False,True,False,76-100
+fd19b7c26d53f76cfb631ab5a975298eaaa33a3c59384ca06eb79c4cd8973175,Parvatasana,Right,Wrong,0.9409159708409381,85,True,False,False,True,False,True,True,76-100
+fd22507178a5eaecd325f464af1362c858b2e40d94601ef045e2a2f19772ea6e,Parvatasana,Wrong,Wrong,0.7961457063703481,77,True,True,True,False,False,False,False,76-100
+fd4a2ca6df5f3568c16c7a1dfc39941d26dcefe821d70199bd87133bcc8a6b59,Anantasana,Wrong,Uncertain,0.5219042215575797,91,False,False,True,False,False,False,False,76-100
+fd72a120261ab8ae8b9dd3504bede69fb105ea571b1ecc2e4ffc5bfcb31b37a0,Marjariasana,Right,Uncertain,,79,False,False,False,True,False,False,False,76-100
+fd9e09abd2aa0ab6c9c110ef904287ce5a975610eee22f8f10237bb9056385ed,Parvatasana,Wrong,Wrong,0.7771343832837351,91,True,True,True,False,False,False,False,76-100
+fe3adc5784ce46beaf0f4f1704cc3acd5c6c66466a5114b1964c633ccf6fd072,Vajrasana,Wrong,Uncertain,0.6235245622323591,23,False,False,True,False,False,False,False,1-25
+fe968dfa86983f80098578835cd32191d98803d980433ddb692d51d9a972e84a,Marjariasana,Wrong,Right,0.8313731091611066,45,True,False,True,False,True,False,False,26-50
+ff399970d6c2ce16c265408dcc6fbfa2777d13bf4b15a1d39a867e1ffa214161,Tadasana,Wrong,Right,0.7992690020464124,37,True,False,True,False,True,False,False,26-50
+ffe01b7ecf1c76d32285c04efe728e27622dd3e3f7a7fbae9ed3861a2aabff4e,Parvatasana,Wrong,Wrong,0.6143396666269291,59,True,True,True,False,False,False,False,51-75

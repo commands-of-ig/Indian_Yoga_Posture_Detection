@@ -1,0 +1,398 @@
+{
+    "phase": "11.1",
+    "task": "supervised_correctness",
+    "random_state": 42,
+    "class_names": [
+        "Wrong",
+        "Right"
+    ],
+    "target_encoding": {
+        "Wrong": 0,
+        "Right": 1
+    },
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "dataset": {
+        "training_records": 4416,
+        "validation_records": 955,
+        "test_records": 915,
+        "training_groups": 3438,
+        "training_right_records": 2238,
+        "training_wrong_records": 2178
+    },
+    "features": {
+        "geometric_features": 125,
+        "availability_masks": 125,
+        "raw_predictors": 250,
+        "minimum_available_features": 1
+    },
+    "cross_validation": {
+        "folds": 3,
+        "preserve_frozen_assignments": true,
+        "fit_preprocessing_inside_folds": true,
+        "shared_per_asana_fold_assignments": true
+    },
+    "classifier_registry": {
+        "DUMMY": {
+            "name": "Dummy Classifier",
+            "native_nan_support": false,
+            "diagnostic_only": true
+        },
+        "LR": {
+            "name": "Logistic Regression",
+            "native_nan_support": false,
+            "diagnostic_only": false
+        },
+        "RF": {
+            "name": "Random Forest",
+            "native_nan_support": false,
+            "diagnostic_only": false
+        },
+        "ET": {
+            "name": "Extra Trees",
+            "native_nan_support": false,
+            "diagnostic_only": false
+        },
+        "SVM": {
+            "name": "Support Vector Machine",
+            "native_nan_support": false,
+            "diagnostic_only": false
+        },
+        "HGB": {
+            "name": "Histogram Gradient Boosting",
+            "native_nan_support": true,
+            "diagnostic_only": false
+        },
+        "XGB": {
+            "name": "XGBoost",
+            "native_nan_support": true,
+            "diagnostic_only": false
+        }
+    },
+    "experiments": [
+        {
+            "experiment_id": "CB001",
+            "phase": "11.3",
+            "family": "DUMMY",
+            "pipeline_id": "P03",
+            "parameters": {
+                "strategy": "most_frequent"
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": true,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CB002",
+            "phase": "11.3",
+            "family": "LR",
+            "pipeline_id": "P03",
+            "parameters": {
+                "C": 1.0,
+                "max_iter": 500
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": true,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CB003",
+            "phase": "11.3",
+            "family": "LR",
+            "pipeline_id": "P09",
+            "parameters": {
+                "C": 1.0,
+                "max_iter": 500
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CLR001",
+            "phase": "11.4",
+            "family": "LR",
+            "pipeline_id": "P05",
+            "parameters": {
+                "C": 0.1,
+                "max_iter": 500
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CLR002",
+            "phase": "11.4",
+            "family": "LR",
+            "pipeline_id": "P05",
+            "parameters": {
+                "C": 1.0,
+                "max_iter": 500
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CRF001",
+            "phase": "11.5",
+            "family": "RF",
+            "pipeline_id": "P04",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 15,
+                "min_samples_leaf": 1
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CRF002",
+            "phase": "11.5",
+            "family": "RF",
+            "pipeline_id": "P04",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 3
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CET001",
+            "phase": "11.5",
+            "family": "ET",
+            "pipeline_id": "P04",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 15,
+                "min_samples_leaf": 1
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CET002",
+            "phase": "11.5",
+            "family": "ET",
+            "pipeline_id": "P04",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 3
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CSVM001",
+            "phase": "11.6",
+            "family": "SVM",
+            "pipeline_id": "P05",
+            "parameters": {
+                "C": 1.0,
+                "kernel": "rbf",
+                "gamma": "scale",
+                "probability": false,
+                "cache_size": 128
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CSVM002",
+            "phase": "11.6",
+            "family": "SVM",
+            "pipeline_id": "P05",
+            "parameters": {
+                "C": 10.0,
+                "kernel": "rbf",
+                "gamma": "scale",
+                "probability": false,
+                "cache_size": 128
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CHGB001",
+            "phase": "11.7",
+            "family": "HGB",
+            "pipeline_id": "P02",
+            "parameters": {
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CHGB002",
+            "phase": "11.7",
+            "family": "HGB",
+            "pipeline_id": "P01",
+            "parameters": {
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "min_samples_leaf": 20,
+                "l2_regularization": 1.0,
+                "max_bins": 64,
+                "early_stopping": false
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CXGB001",
+            "phase": "11.8",
+            "family": "XGB",
+            "pipeline_id": "P02",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 4,
+                "learning_rate": 0.1,
+                "subsample": 0.9,
+                "colsample_bytree": 0.9,
+                "max_bin": 64,
+                "tree_method": "hist",
+                "objective": "binary:logistic",
+                "eval_metric": "logloss"
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        },
+        {
+            "experiment_id": "CXGB002",
+            "phase": "11.8",
+            "family": "XGB",
+            "pipeline_id": "P02",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 3,
+                "learning_rate": 0.1,
+                "subsample": 0.9,
+                "colsample_bytree": 0.9,
+                "max_bin": 64,
+                "tree_method": "hist",
+                "objective": "binary:logistic",
+                "eval_metric": "logloss"
+            },
+            "imbalance_strategy": "none",
+            "diagnostic_only": false,
+            "scope": "global",
+            "cv_folds": 3,
+            "expected_classifier_fits": 3,
+            "random_state": 42
+        }
+    ],
+    "evaluation_policy": {
+        "primary_metric": "full_macro_f1",
+        "secondary_metric": "full_balanced_accuracy",
+        "report_accuracy": true,
+        "report_wrong_recall": true,
+        "report_wrong_precision": true,
+        "report_right_recall": true,
+        "report_false_acceptance_rate": true,
+        "report_per_asana_metrics": true,
+        "report_prediction_coverage": true,
+        "report_abstentions": true,
+        "report_covered_record_metrics": true,
+        "report_roc_auc_when_available": true,
+        "cv_standard_deviation_ddof": 1,
+        "abstention_label": -1,
+        "test_model_selection_allowed": false
+    },
+    "computational_policy": {
+        "maximum_parallel_workers": 2,
+        "maximum_threads_per_sequential_fit": 2,
+        "parallel_experiment_execution": false,
+        "gpu_required": false,
+        "checkpointing_enabled": true,
+        "preprocessing_cache_enabled": true,
+        "permanent_resampling_allowed": false,
+        "default_imbalance_strategy": "none",
+        "reuse_existing_feature_matrices": true,
+        "maximum_global_experiments": 15,
+        "planned_global_cv_fits": 45,
+        "additional_conditioned_experiments_deferred": true
+    },
+    "conditioned_classification": {
+        "enabled_for_future_comparison": true,
+        "configuration_deferred_until_global_cv": true,
+        "reference_only_supervised_prediction_allowed": false
+    },
+    "local_fold_class_coverage_complete": true,
+    "source_phase10_summary_sha256": "32a3b63bfee6f00864c877f503b487be97fe22b68e27d5b5fba32bf7e69978df",
+    "source_correctness_policy_sha256": "958fa77d83ae847a3bca4127f7299afb5a46676a4ea6d88d8c1259cdf104c42d"
+}

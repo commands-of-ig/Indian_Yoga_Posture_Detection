@@ -1,0 +1,239 @@
+{
+    "configuration_version": "1.0",
+    "source_phase": "12.1",
+    "random_state": 42,
+    "maximum_threads": 2,
+    "asana_candidate_id": "SC001",
+    "correctness_candidate_id": "CH001",
+    "correctness_conditioning_mode": "pooled",
+    "raw_predictors": 250,
+    "geometric_features": 125,
+    "availability_masks": 125,
+    "asana_classes": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Sarvangasana",
+        "Tadasana",
+        "Vajrasana",
+        "Viparita Karani"
+    ],
+    "correctness_classes": [
+        "Wrong",
+        "Right"
+    ],
+    "supported_asanas": [
+        "Anantasana",
+        "Ardhakati Chakrasana",
+        "Bhujangasana",
+        "Kati Chakrasana",
+        "Marjariasana",
+        "Parvatasana",
+        "Tadasana",
+        "Vajrasana"
+    ],
+    "reference_only_asanas": [
+        "Sarvangasana",
+        "Viparita Karani"
+    ],
+    "target_encoding": {
+        "Wrong": 0,
+        "Right": 1
+    },
+    "dataset_counts": {
+        "asana": {
+            "train": 4515,
+            "validation": 975,
+            "test_reserved": 939
+        },
+        "supervised_correctness": {
+            "train": 4416,
+            "validation": 955,
+            "test_reserved": 915
+        }
+    },
+    "historical_baseline": {
+        "asana_validation_accuracy": 0.8646153846153846,
+        "asana_validation_macro_f1": 0.7708836644170617,
+        "asana_validation_balanced_accuracy": 0.7439338234472532,
+        "correctness_validation_accuracy": 0.7214659685863875,
+        "correctness_validation_macro_f1": 0.7213304074123332,
+        "correctness_validation_balanced_accuracy": 0.7197448594356354,
+        "correctness_validation_false_acceptance_rate": 0.3369330453563715,
+        "joint_validation_accuracy": 0.6450261780104712
+    },
+    "calibration_policy": {
+        "candidate_methods": [
+            "uncalibrated",
+            "temperature_scaling"
+        ],
+        "calibration_folds": 3,
+        "group_column": "similarity_group_id",
+        "group_aware_cross_fitting": true,
+        "temperature_bounds": [
+            0.25,
+            5.0
+        ],
+        "probability_clip_epsilon": 1e-12,
+        "maximum_optimizer_iterations": 100,
+        "primary_selection_metric": "negative_log_likelihood",
+        "secondary_selection_metric": "brier_score",
+        "additional_reporting_metrics": [
+            "expected_calibration_error",
+            "maximum_calibration_error",
+            "accuracy",
+            "macro_f1"
+        ],
+        "calibration_bins": 10,
+        "preserve_base_classifier": true,
+        "preserve_preprocessing_pipeline": true,
+        "fit_on_validation_only": true,
+        "test_calibration_allowed": false,
+        "evaluate_only_available_probabilities": true,
+        "abstained_records_remain_abstained": true,
+        "refit_selected_calibrator_on_full_validation": true,
+        "threshold_selection_uses_cross_fitted_scores": true
+    },
+    "threshold_policy": {
+        "minimum_available_features": [
+            1,
+            10,
+            20,
+            30,
+            40,
+            50
+        ],
+        "asana_confidence_thresholds": [
+            0.0,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+        ],
+        "correctness_right_thresholds": [
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+        ],
+        "correctness_wrong_thresholds": [
+            0.5,
+            0.6,
+            0.7,
+            0.8
+        ],
+        "minimum_asana_coverage": 0.85,
+        "minimum_correctness_coverage": 0.65,
+        "target_false_acceptance_rate": 0.15,
+        "maximum_preferred_asana_accuracy_drop": 0.05,
+        "primary_objective": "minimize_false_acceptance_rate",
+        "secondary_objective": "maximize_full_cohort_macro_f1",
+        "tertiary_objective": "maximize_prediction_coverage",
+        "require_supported_predicted_asana": true,
+        "reference_only_asana_correctness": "Unavailable",
+        "insufficient_features_output": "Unavailable",
+        "low_confidence_output": "Unavailable",
+        "report_full_and_covered_metrics": true,
+        "report_false_acceptance_and_wrong_abstention": true,
+        "force_target_if_infeasible": false,
+        "infeasible_policy": "report_constraint_tradeoffs",
+        "test_threshold_selection_allowed": false
+    },
+    "feature_availability_bins": [
+        [
+            0,
+            0
+        ],
+        [
+            1,
+            9
+        ],
+        [
+            10,
+            19
+        ],
+        [
+            20,
+            29
+        ],
+        [
+            30,
+            39
+        ],
+        [
+            40,
+            49
+        ],
+        [
+            50,
+            74
+        ],
+        [
+            75,
+            99
+        ],
+        [
+            100,
+            125
+        ]
+    ],
+    "evaluation_policy": {
+        "abstention_id": -1,
+        "asana_class_count": 10,
+        "correctness_class_count": 2,
+        "primary_classification_metric": "full_cohort_macro_f1",
+        "secondary_classification_metric": "balanced_accuracy",
+        "report_full_cohort_accuracy": true,
+        "report_covered_accuracy": true,
+        "report_prediction_coverage": true,
+        "report_per_asana_metrics": true,
+        "report_joint_accuracy": true,
+        "report_confusion_matrices": true,
+        "report_false_acceptance_rate": true,
+        "false_acceptance_denominator": "all_actual_wrong_records",
+        "report_covered_false_acceptance_rate": true,
+        "report_wrong_recall": true,
+        "report_right_recall": true,
+        "report_class_specific_abstentions": true,
+        "zero_division": 0,
+        "test_used_for_model_selection": false,
+        "validation_results_are_development_estimates": true,
+        "webcam_predictions_are_ground_truth": false,
+        "clinical_safety_validated": false
+    },
+    "computational_policy": {
+        "maximum_threads": 2,
+        "maximum_parallel_workers": 2,
+        "reuse_existing_classifiers": true,
+        "reuse_fitted_preprocessing": true,
+        "cache_validation_probabilities": true,
+        "reuse_cached_validation_probabilities": true,
+        "extensive_hyperparameter_search": false,
+        "additional_classifier_fits_planned": 0,
+        "additional_preprocessing_fits_planned": 0,
+        "gpu_required": false,
+        "mediapipe_reprocessing_required": false,
+        "checkpointing_enabled": true,
+        "preserve_historical_artifacts": true
+    },
+    "final_freeze_policy": {
+        "freeze_base_models": true,
+        "freeze_calibration_parameters": true,
+        "freeze_feature_threshold": true,
+        "freeze_confidence_thresholds": true,
+        "freeze_target_encoding": true,
+        "freeze_supported_asana_policy": true,
+        "freeze_evaluation_protocol": true,
+        "freeze_before_test_evaluation": true,
+        "modify_after_test_results": false,
+        "independent_subject_validation_required": true
+    },
+    "threshold_candidates": 720,
+    "final_models_frozen": false,
+    "test_records_analyzed": 0
+}

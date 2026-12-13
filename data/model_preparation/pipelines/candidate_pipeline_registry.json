@@ -1,0 +1,98 @@
+{
+    "registry_version": "1.0",
+    "source_phase": "9.10",
+    "candidate_pipelines": {
+        "P01": {
+            "representation": "combined",
+            "missing_strategy": "native",
+            "scaling_strategy": "none",
+            "top_k": null,
+            "requires_native_nan_support": true
+        },
+        "P02": {
+            "representation": "geometry",
+            "missing_strategy": "native",
+            "scaling_strategy": "none",
+            "top_k": null,
+            "requires_native_nan_support": true
+        },
+        "P03": {
+            "representation": "masks",
+            "missing_strategy": "native",
+            "scaling_strategy": "none",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P04": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "none",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P05": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "standard",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P06": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "robust",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P07": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "minmax",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P08": {
+            "representation": "combined",
+            "missing_strategy": "mean",
+            "scaling_strategy": "standard",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P09": {
+            "representation": "geometry",
+            "missing_strategy": "median",
+            "scaling_strategy": "standard",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P10": {
+            "representation": "geometry",
+            "missing_strategy": "median",
+            "scaling_strategy": "robust",
+            "top_k": null,
+            "requires_native_nan_support": false
+        },
+        "P11": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "standard",
+            "top_k": 100,
+            "requires_native_nan_support": false
+        },
+        "P12": {
+            "representation": "combined",
+            "missing_strategy": "median",
+            "scaling_strategy": "standard",
+            "top_k": 50,
+            "requires_native_nan_support": false
+        }
+    },
+    "imbalance_strategies": [
+        "none",
+        "balanced_weights",
+        "random_oversampling"
+    ],
+    "candidate_zero_feature_threshold": 1,
+    "zero_feature_threshold_frozen": false,
+    "final_pipeline_selected": false
+}

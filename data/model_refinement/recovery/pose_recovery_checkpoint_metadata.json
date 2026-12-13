@@ -1,0 +1,13 @@
+{
+    "sample_sha256": "a1632d6e3961a34f7450571f726a7366f8ff1ccc5c91514a9bc4ebfa268e4101",
+    "candidate_sha256": "2b87b7ed414a3f5dcf086108c91f62fa4e42253e8fa21cfdd3f73d023ddccfc2",
+    "protected_artifacts": {
+        "models/asana/asana_candidate_SC001.joblib": "0c881ef6b992e274733c76a041a8d5539d2711b6c5f5ef1716f08e6047775aad",
+        "models/correctness/correctness_candidate_CH001.joblib": "829e2cb386f695a333baefe748226731d9f9f2bb805231a3d7c2de1e787f8316",
+        "models/optimized/probability_calibration_parameters.json": "aef54597bdf46f0143e77bb9cfa441b01988c09ca23175cfcf138a80b7e54829",
+        "models/optimized/optimized_decision_policy.json": "e6546196ef3d9fd01c45a77f2961db5d22d79f030ab330643360a9c696451eda"
+    },
+    "recovery_engine_sha256": "fe119e4b23b22e138e4ba1a1dbb0e1209bc5bb73f363435241ecc1bd007fbf31",
+    "evaluation_script_sha256": "60621e6d327d38d288295dce251b1ea73a096e9ca004040cd507fe6b565bcd43",
+    "pose_model_sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
+}
